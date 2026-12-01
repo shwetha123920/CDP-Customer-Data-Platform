@@ -8,7 +8,7 @@ import numpy as np
 app = FastAPI(title="CDP Customer Data Platform")
 
 BASE = Path(__file__).resolve().parent
-OUTPUT = BASE / "data" / "output"
+OUTPUT = BASE
 
 GOLDEN_FILE = OUTPUT / "golden_customer_records.csv"
 CUSTOMER_FILE = OUTPUT / "customer_360_segmented.csv"
