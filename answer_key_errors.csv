@@ -1,0 +1,161 @@
+error_id,table_name,record_id,column_name,error_type,original_value,corrupted_value,expected_fix
+ERR0001,customer_source_records,SRC00457,phone_raw,PHONE_FORMAT,9543270434,9543270434,9543270434
+ERR0002,customer_source_records,SRC00103,phone_raw,MISSING_PHONE,9382800087,,9382800087
+ERR0003,customer_source_records,SRC01127,full_name_raw,NAME_VARIANT,Lipika Madan,Lipika Madan.,Lipika Madan
+ERR0004,customer_source_records,SRC01004,email_raw,EMAIL_TYPO,customer649@gmail.com,customer649@gmal.com,customer649@gmail.com
+ERR0005,customer_source_records,SRC00915,email_raw,MISSING_EMAIL,customer585@gmail.com,,customer585@gmail.com
+ERR0006,customer_source_records,SRC00572,address_raw,ADDRESS_VARIANT,Indiranagar,Indiranagar,Indiranagar
+ERR0007,customer_source_records,SRC00420,pincode_raw,BAD_PINCODE,560076,000000,560076
+ERR0008,customer_source_records,SRC02234,phone_raw,PHONE_FORMAT,9000266438,9000266438,9000266438
+ERR0009,customer_source_records,SRC00357,phone_raw,MISSING_PHONE,9819610074,,9819610074
+ERR0010,customer_source_records,SRC01729,full_name_raw,NAME_VARIANT,Ganga Buch,Ganga Buch.,Ganga Buch
+ERR0011,customer_source_records,SRC00131,email_raw,EMAIL_TYPO,customer83@gmail.com,customer83@gmal.com,customer83@gmail.com
+ERR0012,customer_source_records,SRC00123,email_raw,MISSING_EMAIL,customer78@gmail.com,,customer78@gmail.com
+ERR0013,customer_source_records,SRC00384,address_raw,ADDRESS_VARIANT,BTM Layout,BTM Layout,BTM Layout
+ERR0014,customer_source_records,SRC00896,pincode_raw,BAD_PINCODE,560038,000000,560038
+ERR0015,customer_source_records,SRC00953,phone_raw,PHONE_FORMAT,9373464961,9373464961,9373464961
+ERR0016,customer_source_records,SRC02070,phone_raw,MISSING_PHONE,9334731107,,9334731107
+ERR0017,customer_source_records,SRC00109,full_name_raw,NAME_VARIANT,Abhiram Mistry,Abhiram Mistry.,Abhiram Mistry
+ERR0018,customer_source_records,SRC02299,email_raw,EMAIL_TYPO,customer1490@gmail.com,customer1490@gmal.com,customer1490@gmail.com
+ERR0019,customer_source_records,SRC00815,email_raw,MISSING_EMAIL,customer525@gmail.com,,customer525@gmail.com
+ERR0020,customer_source_records,SRC02233,address_raw,ADDRESS_VARIANT,Indiranagar,Indiranagar,Indiranagar
+ERR0021,customer_source_records,SRC01719,pincode_raw,BAD_PINCODE,560102,000000,560102
+ERR0022,customer_source_records,SRC00903,phone_raw,PHONE_FORMAT,9059476325,9059476325,9059476325
+ERR0023,customer_source_records,SRC01840,phone_raw,MISSING_PHONE,9526412438,,9526412438
+ERR0024,customer_source_records,SRC01140,full_name_raw,NAME_VARIANT,Ayaan Pandey,Ayaan Pandey.,Ayaan Pandey
+ERR0025,customer_source_records,SRC00027,email_raw,EMAIL_TYPO,customer15@gmail.com,customer15@gmal.com,customer15@gmail.com
+ERR0026,customer_source_records,SRC00654,email_raw,MISSING_EMAIL,customer427@gmail.com,,customer427@gmail.com
+ERR0027,customer_source_records,SRC01732,address_raw,ADDRESS_VARIANT,Marathahalli,Marathahalli,Marathahalli
+ERR0028,customer_source_records,SRC01394,pincode_raw,BAD_PINCODE,560102,000000,560102
+ERR0029,customer_source_records,SRC01139,phone_raw,PHONE_FORMAT,9714199931,9714199931,9714199931
+ERR0030,customer_source_records,SRC00637,phone_raw,MISSING_PHONE,9862354400,,9862354400
+ERR0031,customer_source_records,SRC00882,full_name_raw,NAME_VARIANT,Frederick Merchant,Frederick Merchant.,Frederick Merchant
+ERR0032,customer_source_records,SRC01379,email_raw,EMAIL_TYPO,customer896@gmail.com,customer896@gmal.com,customer896@gmail.com
+ERR0033,customer_source_records,SRC00419,email_raw,MISSING_EMAIL,customer269@gmail.com,,customer269@gmail.com
+ERR0034,customer_source_records,SRC00380,address_raw,ADDRESS_VARIANT,Indiranagar,Indiranagar,Indiranagar
+ERR0035,customer_source_records,SRC01557,pincode_raw,BAD_PINCODE,560076,000000,560076
+ERR0036,customer_source_records,SRC00397,phone_raw,PHONE_FORMAT,9392010271,9392010271,9392010271
+ERR0037,customer_source_records,SRC01471,phone_raw,MISSING_PHONE,9936752215,,9936752215
+ERR0038,customer_source_records,SRC01409,full_name_raw,NAME_VARIANT,Yamini Rajagopalan,Yamini Rajagopalan.,Yamini Rajagopalan
+ERR0039,customer_source_records,SRC01084,email_raw,EMAIL_TYPO,customer710@gmail.com,customer710@gmal.com,customer710@gmail.com
+ERR0040,customer_source_records,SRC00178,email_raw,MISSING_EMAIL,customer108@gmail.com,,customer108@gmail.com
+ERR0041,customer_source_records,SRC01882,address_raw,ADDRESS_VARIANT,BTM Layout,BTM Layout,BTM Layout
+ERR0042,customer_source_records,SRC02197,pincode_raw,BAD_PINCODE,560103,000000,560103
+ERR0043,customer_source_records,SRC00512,phone_raw,PHONE_FORMAT,9407680663,9407680663,9407680663
+ERR0044,customer_source_records,SRC01551,phone_raw,MISSING_PHONE,9629453876,,9629453876
+ERR0045,customer_source_records,SRC00323,full_name_raw,NAME_VARIANT,Manthan Sekhon,Manthan Sekhon.,Manthan Sekhon
+ERR0046,customer_source_records,SRC02262,email_raw,EMAIL_TYPO,customer1467@gmail.com,customer1467@gmal.com,customer1467@gmail.com
+ERR0047,customer_source_records,SRC01201,email_raw,MISSING_EMAIL,customer779@gmail.com,,customer779@gmail.com
+ERR0048,customer_source_records,SRC01482,address_raw,ADDRESS_VARIANT,BTM Layout,BTM Layout,BTM Layout
+ERR0049,customer_source_records,SRC00788,pincode_raw,BAD_PINCODE,560037,000000,560037
+ERR0050,customer_source_records,SRC00285,phone_raw,PHONE_FORMAT,9461672073,9461672073,9461672073
+ERR0051,customer_source_records,SRC00188,phone_raw,MISSING_PHONE,9200743161,,9200743161
+ERR0052,customer_source_records,SRC00934,full_name_raw,NAME_VARIANT,Hemani Bakshi,Hemani Bakshi.,Hemani Bakshi
+ERR0053,customer_source_records,SRC01186,email_raw,EMAIL_TYPO,customer770@gmail.com,customer770@gmal.com,customer770@gmail.com
+ERR0054,customer_source_records,SRC00327,email_raw,MISSING_EMAIL,customer208@gmail.com,,customer208@gmail.com
+ERR0055,customer_source_records,SRC00954,address_raw,ADDRESS_VARIANT,Koramangala,Koramangala,Koramangala
+ERR0056,customer_source_records,SRC00414,pincode_raw,BAD_PINCODE,560076,000000,560076
+ERR0057,customer_source_records,SRC01858,phone_raw,PHONE_FORMAT,9533034031,9533034031,9533034031
+ERR0058,customer_source_records,SRC01495,phone_raw,MISSING_PHONE,9432887996,,9432887996
+ERR0059,customer_source_records,SRC00667,full_name_raw,NAME_VARIANT,Maanas Issac,Maanas Issac.,Maanas Issac
+ERR0060,customer_source_records,SRC01517,email_raw,EMAIL_TYPO,customer984@gmail.com,customer984@gmal.com,customer984@gmail.com
+ERR0061,customer_source_records,SRC01456,email_raw,MISSING_EMAIL,customer942@gmail.com,,customer942@gmail.com
+ERR0062,customer_source_records,SRC00859,address_raw,ADDRESS_VARIANT,Koramangala,Koramangala,Koramangala
+ERR0063,customer_source_records,SRC01094,pincode_raw,BAD_PINCODE,560037,000000,560037
+ERR0064,customer_source_records,SRC00293,phone_raw,PHONE_FORMAT,9093470633,9093470633,9093470633
+ERR0065,customer_source_records,SRC00701,phone_raw,MISSING_PHONE,9816381783,,9816381783
+ERR0066,customer_source_records,SRC02188,full_name_raw,NAME_VARIANT,Reva Kohli,Reva Kohli.,Reva Kohli
+ERR0067,customer_source_records,SRC01003,email_raw,EMAIL_TYPO,customer648@gmail.com,customer648@gmal.com,customer648@gmail.com
+ERR0068,customer_source_records,SRC00670,email_raw,MISSING_EMAIL,customer439@gmail.com,,customer439@gmail.com
+ERR0069,customer_source_records,SRC01894,address_raw,ADDRESS_VARIANT,HSR Layout,HSR Layout,HSR Layout
+ERR0070,customer_source_records,SRC01555,pincode_raw,BAD_PINCODE,560066,000000,560066
+ERR0071,customer_source_records,SRC01106,phone_raw,PHONE_FORMAT,9753881721,9753881721,9753881721
+ERR0072,customer_source_records,SRC02282,phone_raw,MISSING_PHONE,9348561443,,9348561443
+ERR0073,customer_source_records,SRC00900,full_name_raw,NAME_VARIANT,Radhika Majumdar,Radhika Majumdar.,Radhika Majumdar
+ERR0074,customer_source_records,SRC01329,email_raw,EMAIL_TYPO,customer861@gmail.com,customer861@gmal.com,customer861@gmail.com
+ERR0075,customer_source_records,SRC00230,email_raw,MISSING_EMAIL,customer141@gmail.com,,customer141@gmail.com
+ERR0076,customer_source_records,SRC00939,address_raw,ADDRESS_VARIANT,HSR Layout,HSR Layout,HSR Layout
+ERR0077,customer_source_records,SRC00132,pincode_raw,BAD_PINCODE,560100,000000,560100
+ERR0078,customer_source_records,SRC01293,phone_raw,PHONE_FORMAT,9214804078,9214804078,9214804078
+ERR0079,customer_source_records,SRC01644,phone_raw,MISSING_PHONE,9994141104,,9994141104
+ERR0080,customer_source_records,SRC01097,full_name_raw,NAME_VARIANT,Banjeet Kale,Banjeet Kale.,Banjeet Kale
+ERR0081,customer_source_records,SRC00272,email_raw,EMAIL_TYPO,customer174@gmail.com,customer174@gmal.com,customer174@gmail.com
+ERR0082,customer_source_records,SRC00865,email_raw,MISSING_EMAIL,customer555@gmail.com,,customer555@gmail.com
+ERR0083,customer_source_records,SRC01289,address_raw,ADDRESS_VARIANT,HSR Layout,HSR Layout,HSR Layout
+ERR0084,customer_source_records,SRC00871,pincode_raw,BAD_PINCODE,560066,000000,560066
+ERR0085,customer_source_records,SRC02045,phone_raw,PHONE_FORMAT,9443552824,9443552824,9443552824
+ERR0086,customer_source_records,SRC01621,phone_raw,MISSING_PHONE,9711899471,,9711899471
+ERR0087,customer_source_records,SRC01880,full_name_raw,NAME_VARIANT,Vincent Kashyap,Vincent Kashyap.,Vincent Kashyap
+ERR0088,customer_source_records,SRC00586,email_raw,EMAIL_TYPO,customer377@gmail.com,customer377@gmal.com,customer377@gmail.com
+ERR0089,customer_source_records,SRC01085,email_raw,MISSING_EMAIL,customer710@gmail.com,,customer710@gmail.com
+ERR0090,customer_source_records,SRC01011,address_raw,ADDRESS_VARIANT,BTM Layout,BTM Layout,BTM Layout
+ERR0091,customer_source_records,SRC02300,pincode_raw,BAD_PINCODE,560102,000000,560102
+ERR0092,customer_source_records,SRC02208,phone_raw,PHONE_FORMAT,9867680714,9867680714,9867680714
+ERR0093,customer_source_records,SRC01077,phone_raw,MISSING_PHONE,9529850745,,9529850745
+ERR0094,customer_source_records,SRC01755,full_name_raw,NAME_VARIANT,Idika Sarna,Idika Sarna.,Idika Sarna
+ERR0095,customer_source_records,SRC01636,email_raw,EMAIL_TYPO,customer1054@gmail.com,customer1054@gmal.com,customer1054@gmail.com
+ERR0096,customer_source_records,SRC01483,email_raw,MISSING_EMAIL,customer963@gmail.com,,customer963@gmail.com
+ERR0097,customer_source_records,SRC00899,address_raw,ADDRESS_VARIANT,Bellandur,Bellandur,Bellandur
+ERR0098,customer_source_records,SRC00567,pincode_raw,BAD_PINCODE,560066,000000,560066
+ERR0099,customer_source_records,SRC02088,phone_raw,PHONE_FORMAT,9502144557,9502144557,9502144557
+ERR0100,customer_source_records,SRC02022,phone_raw,MISSING_PHONE,9031192099,,9031192099
+ERR0101,customer_source_records,SRC00373,full_name_raw,NAME_VARIANT,Ojasvi Gill,Ojasvi Gill.,Ojasvi Gill
+ERR0102,customer_source_records,SRC00193,email_raw,EMAIL_TYPO,customer117@gmail.com,customer117@gmal.com,customer117@gmail.com
+ERR0103,customer_source_records,SRC00450,email_raw,MISSING_EMAIL,customer288@gmail.com,,customer288@gmail.com
+ERR0104,customer_source_records,SRC00627,address_raw,ADDRESS_VARIANT,BTM Layout,BTM Layout,BTM Layout
+ERR0105,customer_source_records,SRC00656,pincode_raw,BAD_PINCODE,560038,000000,560038
+ERR0106,customer_source_records,SRC01730,phone_raw,PHONE_FORMAT,9997359142,9997359142,9997359142
+ERR0107,customer_source_records,SRC00261,phone_raw,MISSING_PHONE,9554553485,,9554553485
+ERR0108,customer_source_records,SRC01577,full_name_raw,NAME_VARIANT,Aarav Sankar,Aarav Sankar.,Aarav Sankar
+ERR0109,customer_source_records,SRC01564,email_raw,EMAIL_TYPO,customer1007@gmail.com,customer1007@gmal.com,customer1007@gmail.com
+ERR0110,customer_source_records,SRC01918,email_raw,MISSING_EMAIL,customer1248@gmail.com,,customer1248@gmail.com
+ERR0111,customer_source_records,SRC02168,address_raw,ADDRESS_VARIANT,Bellandur,Bellandur,Bellandur
+ERR0112,customer_source_records,SRC01030,pincode_raw,BAD_PINCODE,560066,000000,560066
+ERR0113,customer_source_records,SRC02267,phone_raw,PHONE_FORMAT,9454234383,9454234383,9454234383
+ERR0114,customer_source_records,SRC00048,phone_raw,MISSING_PHONE,9250824319,,9250824319
+ERR0115,customer_source_records,SRC00470,full_name_raw,NAME_VARIANT,Bimala Contractor,Bimala Contractor.,Bimala Contractor
+ERR0116,customer_source_records,SRC02200,email_raw,EMAIL_TYPO,customer1425@gmail.com,customer1425@gmal.com,customer1425@gmail.com
+ERR0117,customer_source_records,SRC01093,email_raw,MISSING_EMAIL,customer716@gmail.com,,customer716@gmail.com
+ERR0118,customer_source_records,SRC01203,address_raw,ADDRESS_VARIANT,Indiranagar,Indiranagar,Indiranagar
+ERR0119,customer_source_records,SRC01781,pincode_raw,BAD_PINCODE,560100,000000,560100
+ERR0120,customer_source_records,SRC00648,phone_raw,PHONE_FORMAT,9912314334,9912314334,9912314334
+ERR0121,customer_source_records,SRC01859,phone_raw,MISSING_PHONE,9420325887,,9420325887
+ERR0122,customer_source_records,SRC00014,full_name_raw,NAME_VARIANT,Hemangini Lalla,Hemangini Lalla.,Hemangini Lalla
+ERR0123,customer_source_records,SRC01079,email_raw,EMAIL_TYPO,customer706@gmail.com,customer706@gmal.com,customer706@gmail.com
+ERR0124,customer_source_records,SRC02051,email_raw,MISSING_EMAIL,customer1335@gmail.com,,customer1335@gmail.com
+ERR0125,customer_source_records,SRC00732,address_raw,ADDRESS_VARIANT,Electronic City,Electronic City,Electronic City
+ERR0126,customer_source_records,SRC02080,pincode_raw,BAD_PINCODE,560103,000000,560103
+ERR0127,customer_source_records,SRC00436,phone_raw,PHONE_FORMAT,9062145918,9062145918,9062145918
+ERR0128,customer_source_records,SRC01223,phone_raw,MISSING_PHONE,9581327746,,9581327746
+ERR0129,customer_source_records,SRC01532,full_name_raw,NAME_VARIANT,Lipika Singh,Lipika Singh.,Lipika Singh
+ERR0130,customer_source_records,SRC00662,email_raw,EMAIL_TYPO,customer432@gmail.com,customer432@gmal.com,customer432@gmail.com
+ERR0131,customer_source_records,SRC02210,email_raw,MISSING_EMAIL,customer1433@gmail.com,,customer1433@gmail.com
+ERR0132,customer_source_records,SRC02173,address_raw,ADDRESS_VARIANT,Indiranagar,Indiranagar,Indiranagar
+ERR0133,customer_source_records,SRC00003,pincode_raw,BAD_PINCODE,560102,000000,560102
+ERR0134,customer_source_records,SRC01328,phone_raw,PHONE_FORMAT,9819881440,9819881440,9819881440
+ERR0135,customer_source_records,SRC02002,phone_raw,MISSING_PHONE,9955042798,,9955042798
+ERR0136,customer_source_records,SRC00080,full_name_raw,NAME_VARIANT,Ladli Agate,Ladli Agate.,Ladli Agate
+ERR0137,customer_source_records,SRC00459,email_raw,EMAIL_TYPO,customer294@gmail.com,customer294@gmal.com,customer294@gmail.com
+ERR0138,customer_source_records,SRC01487,email_raw,MISSING_EMAIL,customer966@gmail.com,,customer966@gmail.com
+ERR0139,customer_source_records,SRC01260,address_raw,ADDRESS_VARIANT,Whitefield,Whitefield,Whitefield
+ERR0140,customer_source_records,SRC00981,pincode_raw,BAD_PINCODE,560103,000000,560103
+ERR0141,customer_source_records,SRC00238,phone_raw,PHONE_FORMAT,9553608464,9553608464,9553608464
+ERR0142,customer_source_records,SRC00987,phone_raw,MISSING_PHONE,9598372134,,9598372134
+ERR0143,customer_source_records,SRC00351,full_name_raw,NAME_VARIANT,Wridesh Tank,Wridesh Tank.,Wridesh Tank
+ERR0144,customer_source_records,SRC01991,email_raw,EMAIL_TYPO,customer1293@gmail.com,customer1293@gmal.com,customer1293@gmail.com
+ERR0145,customer_source_records,SRC00284,email_raw,MISSING_EMAIL,customer182@gmail.com,,customer182@gmail.com
+ERR0146,customer_source_records,SRC02182,address_raw,ADDRESS_VARIANT,Whitefield,Whitefield,Whitefield
+ERR0147,customer_source_records,SRC00516,pincode_raw,BAD_PINCODE,560102,000000,560102
+ERR0148,customer_source_records,SRC00526,phone_raw,PHONE_FORMAT,9447835707,9447835707,9447835707
+ERR0149,customer_source_records,SRC01947,phone_raw,MISSING_PHONE,9632664044,,9632664044
+ERR0150,customer_source_records,SRC02252,full_name_raw,NAME_VARIANT,Qasim Prabhakar,Qasim Prabhakar.,Qasim Prabhakar
+ERR0151,customer_source_records,SRC00677,email_raw,EMAIL_TYPO,customer443@gmail.com,customer443@gmal.com,customer443@gmail.com
+ERR0152,customer_source_records,SRC01086,email_raw,MISSING_EMAIL,customer710@gmail.com,,customer710@gmail.com
+ERR0153,customer_source_records,SRC02162,address_raw,ADDRESS_VARIANT,Whitefield,Whitefield,Whitefield
+ERR0154,customer_source_records,SRC01734,pincode_raw,BAD_PINCODE,560037,000000,560037
+ERR0155,customer_source_records,SRC00868,phone_raw,PHONE_FORMAT,9672090028,9672090028,9672090028
+ERR0156,customer_source_records,SRC02209,phone_raw,MISSING_PHONE,9663657903,,9663657903
+ERR0157,customer_source_records,SRC00824,full_name_raw,NAME_VARIANT,Unnati Chaudhari,Unnati Chaudhari.,Unnati Chaudhari
+ERR0158,customer_source_records,SRC01277,email_raw,EMAIL_TYPO,customer827@gmail.com,customer827@gmal.com,customer827@gmail.com
+ERR0159,customer_source_records,SRC01635,email_raw,MISSING_EMAIL,customer1054@gmail.com,,customer1054@gmail.com
+ERR0160,customer_source_records,SRC01530,address_raw,ADDRESS_VARIANT,Koramangala,Koramangala,Koramangala

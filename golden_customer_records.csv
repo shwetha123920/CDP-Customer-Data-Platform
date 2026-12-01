@@ -1,0 +1,1543 @@
+golden_customer_id,full_name,phone,email,address,pincode,primary_source_record_id,source_record_count,source_systems,source_record_ids,needs_review
+GCR00001,udant dewan,9301491913,customer1@gmail.com,bellandur,560103,SRC00001,1,POS,SRC00001,False
+GCR00002,pahal balay,9446338186,customer2@gmail.com,whitefield,560066,SRC00002,1,POS,SRC00002,False
+GCR00003,viraj tiwari,9344761637,customer3@gmail.com,hsr layout,000000,SRC00003,1,POS,SRC00003,False
+GCR00004,oni kannan,9022775753,customer4@gmail.com,hsr layout,560102,SRC00004,3,"AGGREGATOR, CRM, ECOM","SRC00004, SRC00005, SRC00006",False
+GCR00005,abeer dutta,9649333134,customer5@gmail.com,whitefield,560066,SRC00007,1,ECOM,SRC00007,False
+GCR00006,arunima dugal,9321313554,customer6@gmail.com,bellandur,560103,SRC00008,3,"AGGREGATOR, ECOM, POS","SRC00008, SRC00009, SRC00010",False
+GCR00007,harsh chanda,9413403018,customer7@gmail.com,bellandur,560103,SRC00011,3,"AGGREGATOR, ECOM, POS","SRC00011, SRC00012, SRC00013",False
+GCR00008,hemangini lalla,9741572022,customer8@gmail.com,bellandur,560103,SRC00014,1,POS,SRC00014,False
+GCR00009,jeet radhakrishnan,9525957742,customer9@gmail.com,marathahalli,560037,SRC00015,3,"ECOM, POS","SRC00015, SRC00016, SRC00017",False
+GCR00010,janaki handa,9802808182,customer10@gmail.com,btm layout,560076,SRC00018,2,"AGGREGATOR, CRM","SRC00018, SRC00019",False
+GCR00011,vedant mann,9678855519,customer11@gmail.com,electronic city,560100,SRC00020,3,"CRM, ECOM","SRC00020, SRC00021, SRC00022",False
+GCR00012,harrison rai,9174026711,customer12@gmail.com,btm layout,560076,SRC00023,1,AGGREGATOR,SRC00023,False
+GCR00013,nicholas prabhakar,9166307747,customer13@gmail.com,btm layout,560076,SRC00024,2,"AGGREGATOR, ECOM","SRC00024, SRC00025",False
+GCR00014,ekbal garg,9588096687,customer14@gmail.com,marathahalli,560037,SRC00026,1,ECOM,SRC00026,False
+GCR00015,nihal shere,9432518787,customer15@gmal.com,koramangala,560034,SRC00027,1,POS,SRC00027,False
+GCR00016,ekta bhalla,9184092616,customer16@gmail.com,whitefield,560066,SRC00028,1,POS,SRC00028,False
+GCR00017,diya rattan,9239133626,customer17@gmail.com,indiranagar,560038,SRC00029,1,AGGREGATOR,SRC00029,False
+GCR00018,divya kala,9055403186,customer18@gmail.com,bellandur,560103,SRC00030,1,POS,SRC00030,False
+GCR00019,tara dhar,9081323886,customer19@gmail.com,whitefield,560066,SRC00031,1,AGGREGATOR,SRC00031,False
+GCR00020,adya sangha,9476146801,customer20@gmail.com,indiranagar,560038,SRC00032,1,ECOM,SRC00032,False
+GCR00021,janaki kanda,9931205667,customer21@gmail.com,koramangala,560034,SRC00033,1,AGGREGATOR,SRC00033,False
+GCR00022,yashodhara tak,9720894145,customer22@gmail.com,koramangala,560034,SRC00034,2,POS,"SRC00034, SRC00035",False
+GCR00023,imaran dua,9384514905,customer23@gmail.com,koramangala,560034,SRC00036,1,POS,SRC00036,False
+GCR00024,devansh rajan,9993277446,customer24@gmail.com,whitefield,560066,SRC00037,4,"AGGREGATOR, CRM, ECOM","SRC00037, SRC00038, SRC00039, SRC00040",False
+GCR00025,zayan apte,9099135766,customer25@gmail.com,electronic city,560100,SRC00041,1,ECOM,SRC00041,False
+GCR00026,amara oak,9291606610,customer26@gmail.com,whitefield,560066,SRC00042,2,"AGGREGATOR, CRM","SRC00042, SRC00043",False
+GCR00027,nakul setty,9957711728,customer27@gmail.com,koramangala,560034,SRC00044,1,ECOM,SRC00044,False
+GCR00028,xiti gokhale,9529645081,customer28@gmail.com,whitefield,560066,SRC00045,3,"AGGREGATOR, CRM, ECOM","SRC00045, SRC00046, SRC00047",False
+GCR00029,chanchal tripathi,,customer29@gmail.com,koramangala,560034,SRC00048,1,POS,SRC00048,False
+GCR00030,kashvi edwin,9347203591,customer30@gmail.com,koramangala,560034,SRC00049,2,AGGREGATOR,"SRC00049, SRC00050",False
+GCR00031,ekiya suresh,9873043277,customer31@gmail.com,hsr layout,560102,SRC00051,1,ECOM,SRC00051,False
+GCR00032,damyanti khatri,9977571905,customer32@gmail.com,koramangala,560034,SRC00052,1,POS,SRC00052,False
+GCR00033,frederick sunder,9871524097,customer33@gmail.com,indiranagar,560038,SRC00053,2,CRM,"SRC00053, SRC00054",False
+GCR00034,kabir soman,9739001805,customer34@gmail.com,marathahalli,560037,SRC00055,2,"CRM, POS","SRC00055, SRC00056",False
+GCR00035,alka wable,9238773202,customer35@gmail.com,indiranagar,560038,SRC00057,1,ECOM,SRC00057,False
+GCR00036,siddharth zacharia,9431374480,customer36@gmail.com,electronic city,560100,SRC00058,2,ECOM,"SRC00058, SRC00059",False
+GCR00037,devika rastogi,9830235629,customer37@gmail.com,koramangala,560034,SRC00060,1,POS,SRC00060,False
+GCR00038,raksha varughese,9017107214,customer38@gmail.com,indiranagar,560038,SRC00061,1,POS,SRC00061,False
+GCR00039,umang bhatt,9009419830,customer39@gmail.com,bellandur,560103,SRC00062,1,ECOM,SRC00062,False
+GCR00040,thomas amble,9830612128,customer40@gmail.com,koramangala,560034,SRC00063,1,CRM,SRC00063,False
+GCR00041,veer bir,9484034672,customer41@gmail.com,koramangala,560034,SRC00064,1,POS,SRC00064,False
+GCR00042,ekavir varkey,9549531328,customer42@gmail.com,electronic city,560100,SRC00065,2,"AGGREGATOR, POS","SRC00065, SRC00066",False
+GCR00043,tanish zacharia,9799162890,customer43@gmail.com,hsr layout,560102,SRC00067,1,AGGREGATOR,SRC00067,False
+GCR00044,xavier solanki,9991237357,customer44@gmail.com,btm layout,560076,SRC00068,1,ECOM,SRC00068,False
+GCR00045,girindra chatterjee,9889510060,customer45@gmail.com,bellandur,560103,SRC00069,1,ECOM,SRC00069,False
+GCR00046,pallavi roy,9831880171,customer46@gmail.com,indiranagar,560038,SRC00070,1,AGGREGATOR,SRC00070,False
+GCR00047,guneet bhat,9393131197,customer47@gmail.com,bellandur,560103,SRC00071,2,ECOM,"SRC00071, SRC00072",False
+GCR00048,ikbal kothari,9251361799,customer48@gmail.com,marathahalli,560037,SRC00073,1,AGGREGATOR,SRC00073,False
+GCR00049,logan sami,9699259172,customer49@gmail.com,btm layout,560076,SRC00074,1,POS,SRC00074,False
+GCR00050,zaid borra,9422021037,customer50@gmail.com,whitefield,560066,SRC00075,1,POS,SRC00075,False
+GCR00051,chandresh zachariah,9338757247,customer51@gmail.com,koramangala,560034,SRC00076,1,ECOM,SRC00076,False
+GCR00052,warjas ganesan,9213810993,customer52@gmail.com,bellandur,560103,SRC00077,2,"ECOM, POS","SRC00077, SRC00078",False
+GCR00053,tanay rattan,9640394595,customer53@gmail.com,electronic city,560100,SRC00079,1,POS,SRC00079,False
+GCR00054,ladli agate,9058134266,customer54@gmail.com,hsr layout,560102,SRC00080,1,POS,SRC00080,False
+GCR00055,suhani mangal,9120833460,customer55@gmail.com,marathahalli,560037,SRC00081,3,"ECOM, POS","SRC00081, SRC00082, SRC00083",False
+GCR00056,mohammed gupta,9342422076,customer56@gmail.com,indiranagar,560038,SRC00084,2,"AGGREGATOR, ECOM","SRC00084, SRC00085",False
+GCR00057,darsh murthy,9588458484,customer57@gmail.com,indiranagar,560038,SRC00086,1,CRM,SRC00086,False
+GCR00058,yadavi wali,9171998149,customer58@gmail.com,marathahalli,560037,SRC00087,1,AGGREGATOR,SRC00087,False
+GCR00059,quincy biswas,9378055859,customer59@gmail.com,koramangala,560034,SRC00088,1,ECOM,SRC00088,False
+GCR00060,netra dar,9415799512,customer60@gmail.com,btm layout,560076,SRC00089,2,"AGGREGATOR, ECOM","SRC00089, SRC00090",False
+GCR00061,balveer bumb,9654146643,customer61@gmail.com,btm layout,560076,SRC00091,2,"AGGREGATOR, ECOM","SRC00091, SRC00092",False
+GCR00062,advika jayaraman,9980832460,customer62@gmail.com,hsr layout,560102,SRC00093,3,"CRM, ECOM, POS","SRC00093, SRC00094, SRC00095",False
+GCR00063,william lanka,9737604944,customer63@gmail.com,btm layout,560076,SRC00096,2,"AGGREGATOR, CRM","SRC00096, SRC00097",False
+GCR00064,tanvi mutti,9351880188,customer64@gmail.com,hsr layout,560102,SRC00098,4,"AGGREGATOR, ECOM, POS","SRC00098, SRC00099, SRC00100, SRC00101",False
+GCR00065,aditya shanker,9972856103,customer65@gmail.com,bellandur,560103,SRC00102,1,ECOM,SRC00102,False
+GCR00066,ethan yogi,,customer66@gmail.com,hsr layout,560102,SRC00103,1,POS,SRC00103,False
+GCR00067,kevin palla,9240770966,customer67@gmail.com,koramangala,560034,SRC00104,1,POS,SRC00104,False
+GCR00068,kala mane,9772884235,customer68@gmail.com,marathahalli,560037,SRC00105,2,CRM,"SRC00105, SRC00106",False
+GCR00069,abhiram mistry,9568366210,customer69@gmail.com,electronic city,560100,SRC00107,3,"AGGREGATOR, POS","SRC00107, SRC00108, SRC00109",False
+GCR00070,krish lalla,9696152088,customer70@gmail.com,marathahalli,560037,SRC00110,1,AGGREGATOR,SRC00110,False
+GCR00071,nachiket magar,9692430751,customer71@gmail.com,hsr layout,560102,SRC00111,3,"AGGREGATOR, ECOM","SRC00111, SRC00112, SRC00113",False
+GCR00072,hemal jani,9588810128,customer72@gmail.com,whitefield,560066,SRC00114,1,AGGREGATOR,SRC00114,False
+GCR00073,yashasvi suresh,9373732284,customer73@gmail.com,indiranagar,560038,SRC00115,2,"AGGREGATOR, ECOM","SRC00115, SRC00116",False
+GCR00074,george sampath,9832081245,customer74@gmail.com,bellandur,560103,SRC00117,3,"AGGREGATOR, POS","SRC00117, SRC00118, SRC00119",False
+GCR00075,aarush nath,9746160271,customer75@gmail.com,whitefield,560066,SRC00120,1,CRM,SRC00120,False
+GCR00076,neel sathe,9664930130,customer76@gmail.com,btm layout,560076,SRC00121,1,ECOM,SRC00121,False
+GCR00077,aditya choudhury,9662631351,customer77@gmail.com,koramangala,560034,SRC00122,1,AGGREGATOR,SRC00122,False
+GCR00078,balendra pingle,9753893931,,marathahalli,560037,SRC00123,1,AGGREGATOR,SRC00123,True
+GCR00079,balendra pingle,9753893931,customer78@gmail.com,marathahalli,560037,SRC00124,2,"AGGREGATOR, ECOM","SRC00124, SRC00125",True
+GCR00080,qushi datta,9717513608,customer79@gmail.com,electronic city,560100,SRC00126,1,CRM,SRC00126,False
+GCR00081,balveer parmar,9660643541,customer80@gmail.com,koramangala,560034,SRC00127,1,POS,SRC00127,False
+GCR00082,harshil pandya,9626181711,customer81@gmail.com,indiranagar,560038,SRC00128,2,"CRM, ECOM","SRC00128, SRC00129",False
+GCR00083,mohammed khalsa,9789341596,customer82@gmail.com,bellandur,560103,SRC00130,1,ECOM,SRC00130,False
+GCR00084,nitara bakshi,9001549707,customer83@gmal.com,electronic city,560100,SRC00131,1,POS,SRC00131,True
+GCR00085,nitara bakshi,9001549707,customer83@gmail.com,electronic city,000000,SRC00132,2,ECOM,"SRC00132, SRC00133",True
+GCR00086,nisha kothari,9208883641,customer84@gmail.com,koramangala,560034,SRC00134,3,"CRM, POS","SRC00134, SRC00135, SRC00136",False
+GCR00087,lavanya barad,9389273314,customer85@gmail.com,bellandur,560103,SRC00137,1,AGGREGATOR,SRC00137,False
+GCR00088,ryan sharma,9767160914,customer86@gmail.com,bellandur,560103,SRC00138,1,ECOM,SRC00138,False
+GCR00089,udant bajwa,9676887844,customer87@gmail.com,marathahalli,560037,SRC00139,4,"AGGREGATOR, ECOM","SRC00139, SRC00140, SRC00141, SRC00142",False
+GCR00090,falguni mallick,9237675596,customer88@gmail.com,btm layout,560076,SRC00143,3,"ECOM, POS","SRC00143, SRC00144, SRC00145",False
+GCR00091,indali upadhyay,9623638590,customer89@gmail.com,whitefield,560066,SRC00146,1,AGGREGATOR,SRC00146,False
+GCR00092,ayaan dalia,9804290264,customer90@gmail.com,hsr layout,560102,SRC00147,2,"AGGREGATOR, POS","SRC00147, SRC00148",False
+GCR00093,pranav lanka,9848414614,customer91@gmail.com,koramangala,560034,SRC00149,1,ECOM,SRC00149,False
+GCR00094,hemani murthy,9643888375,customer92@gmail.com,btm layout,560076,SRC00150,1,AGGREGATOR,SRC00150,False
+GCR00095,lekha gupta,9723892570,customer93@gmail.com,whitefield,560066,SRC00151,2,"CRM, ECOM","SRC00151, SRC00152",False
+GCR00096,aarav venkatesh,9161934771,customer94@gmail.com,marathahalli,560037,SRC00153,1,CRM,SRC00153,False
+GCR00097,januja sankar,9455907545,customer95@gmail.com,whitefield,560066,SRC00154,4,"AGGREGATOR, CRM, ECOM","SRC00154, SRC00155, SRC00156, SRC00157",False
+GCR00098,dipta dash,9166384662,customer96@gmail.com,marathahalli,560037,SRC00158,2,"AGGREGATOR, ECOM","SRC00158, SRC00159",False
+GCR00099,yashica more,9816858537,customer97@gmail.com,hsr layout,560102,SRC00160,1,AGGREGATOR,SRC00160,False
+GCR00100,neha merchant,9691791567,customer98@gmail.com,btm layout,560076,SRC00161,3,"AGGREGATOR, POS","SRC00161, SRC00162, SRC00163",False
+GCR00101,osha raghavan,9685840130,customer99@gmail.com,koramangala,560034,SRC00164,2,ECOM,"SRC00164, SRC00165",False
+GCR00102,charvi ravi,9961072534,customer100@gmail.com,hsr layout,560102,SRC00166,1,POS,SRC00166,False
+GCR00103,daksha mangat,9576603476,customer101@gmail.com,koramangala,560034,SRC00167,1,ECOM,SRC00167,False
+GCR00104,udyati sathe,9678897675,customer102@gmail.com,hsr layout,560102,SRC00168,2,"AGGREGATOR, ECOM","SRC00168, SRC00169",False
+GCR00105,yasti solanki,9161153451,customer103@gmail.com,electronic city,560100,SRC00170,2,"CRM, ECOM","SRC00170, SRC00171",False
+GCR00106,frado mander,9711309664,customer104@gmail.com,btm layout,560076,SRC00172,2,"CRM, ECOM","SRC00172, SRC00173",False
+GCR00107,girik keer,9957154386,customer105@gmail.com,btm layout,560076,SRC00174,1,ECOM,SRC00174,False
+GCR00108,rushil din,9964576132,customer106@gmail.com,hsr layout,560102,SRC00175,1,POS,SRC00175,False
+GCR00109,vaishnavi bora,9993529838,customer107@gmail.com,bellandur,560103,SRC00176,2,"AGGREGATOR, ECOM","SRC00176, SRC00177",False
+GCR00110,leena talwar,9815919500,,hsr layout,560102,SRC00178,1,CRM,SRC00178,False
+GCR00111,abdul chhabra,9579769714,customer109@gmail.com,btm layout,560076,SRC00179,2,"ECOM, POS","SRC00179, SRC00180",False
+GCR00112,patrick vasa,9075522364,customer110@gmail.com,koramangala,560034,SRC00181,1,POS,SRC00181,False
+GCR00113,jairaj shan,9667570917,customer111@gmail.com,electronic city,560100,SRC00182,2,CRM,"SRC00182, SRC00183",False
+GCR00114,edhitha savant,9743645137,customer112@gmail.com,electronic city,560100,SRC00184,1,AGGREGATOR,SRC00184,False
+GCR00115,sanaya dutt,9908105350,customer113@gmail.com,hsr layout,560102,SRC00185,1,AGGREGATOR,SRC00185,False
+GCR00116,shivani lad,9981162165,customer114@gmail.com,koramangala,560034,SRC00186,1,POS,SRC00186,False
+GCR00117,vedhika khare,9200743161,customer115@gmail.com,indiranagar,560038,SRC00187,1,AGGREGATOR,SRC00187,True
+GCR00118,vedhika khare,,customer115@gmail.com,indiranagar,560038,SRC00188,1,AGGREGATOR,SRC00188,True
+GCR00119,bhavika keer,9463553340,customer116@gmail.com,hsr layout,560102,SRC00189,1,AGGREGATOR,SRC00189,False
+GCR00120,faris devi,9817843351,customer117@gmail.com,indiranagar,560038,SRC00190,3,"ECOM, POS","SRC00190, SRC00191, SRC00192",True
+GCR00121,faris devi,9817843351,customer117@gmal.com,indiranagar,560038,SRC00193,1,CRM,SRC00193,True
+GCR00122,michael kala,9280005054,customer118@gmail.com,hsr layout,560102,SRC00194,1,AGGREGATOR,SRC00194,False
+GCR00123,ganga shukla,9613858150,customer119@gmail.com,btm layout,560076,SRC00195,1,ECOM,SRC00195,False
+GCR00124,osha ramachandran,9886154196,customer120@gmail.com,whitefield,560066,SRC00196,2,"CRM, ECOM","SRC00196, SRC00197",False
+GCR00125,lajita sood,9240302934,customer121@gmail.com,bellandur,560103,SRC00198,1,POS,SRC00198,False
+GCR00126,chanchal ramakrishnan,9196275533,customer122@gmail.com,indiranagar,560038,SRC00199,3,"CRM, ECOM","SRC00199, SRC00200, SRC00201",False
+GCR00127,thomas sura,9924837808,customer123@gmail.com,bellandur,560103,SRC00202,4,"AGGREGATOR, ECOM, POS","SRC00202, SRC00203, SRC00204, SRC00205",False
+GCR00128,vedika balakrishnan,9521168643,customer124@gmail.com,indiranagar,560038,SRC00206,1,CRM,SRC00206,False
+GCR00129,noah sibal,9218005160,customer125@gmail.com,whitefield,560066,SRC00207,1,AGGREGATOR,SRC00207,False
+GCR00130,meera bala,9954968789,customer126@gmail.com,hsr layout,560102,SRC00208,3,"AGGREGATOR, CRM, ECOM","SRC00208, SRC00209, SRC00210",False
+GCR00131,krishna shenoy,9186781627,customer127@gmail.com,btm layout,560076,SRC00211,1,AGGREGATOR,SRC00211,False
+GCR00132,ladli narang,9310596861,customer128@gmail.com,koramangala,560034,SRC00212,1,ECOM,SRC00212,False
+GCR00133,geetika raghavan,9416887653,customer129@gmail.com,koramangala,560034,SRC00213,1,POS,SRC00213,False
+GCR00134,zayyan bumb,9947389854,customer130@gmail.com,electronic city,560100,SRC00214,1,POS,SRC00214,False
+GCR00135,inaya kapur,9284177510,customer131@gmail.com,hsr layout,560102,SRC00215,1,ECOM,SRC00215,False
+GCR00136,azaan kota,9145255693,customer132@gmail.com,hsr layout,560102,SRC00216,1,POS,SRC00216,False
+GCR00137,michael khare,9352337786,customer133@gmail.com,hsr layout,560102,SRC00217,1,POS,SRC00217,False
+GCR00138,tejas shroff,9243567190,customer134@gmail.com,indiranagar,560038,SRC00218,1,POS,SRC00218,False
+GCR00139,oliver contractor,9023679462,customer135@gmail.com,koramangala,560034,SRC00219,2,"ECOM, POS","SRC00219, SRC00220",False
+GCR00140,deepa chokshi,9089517566,customer136@gmail.com,koramangala,560034,SRC00221,1,POS,SRC00221,False
+GCR00141,keya ranganathan,9902364207,customer137@gmail.com,indiranagar,560038,SRC00222,1,POS,SRC00222,False
+GCR00142,faqid kibe,9382944015,customer138@gmail.com,indiranagar,560038,SRC00223,1,AGGREGATOR,SRC00223,False
+GCR00143,jai barman,9989885695,customer139@gmail.com,hsr layout,560102,SRC00224,1,AGGREGATOR,SRC00224,False
+GCR00144,kamala biswas,9884237278,customer140@gmail.com,marathahalli,560037,SRC00225,2,"CRM, ECOM","SRC00225, SRC00226",False
+GCR00145,advik salvi,9206809438,customer141@gmail.com,electronic city,560100,SRC00227,3,"CRM, POS","SRC00227, SRC00228, SRC00229",True
+GCR00146,advik salvi,9206809438,,electronic city,560100,SRC00230,1,POS,SRC00230,True
+GCR00147,rachita pathak,9722228837,customer142@gmail.com,indiranagar,560038,SRC00231,1,POS,SRC00231,False
+GCR00148,michael saran,9750464988,customer143@gmail.com,bellandur,560103,SRC00232,1,POS,SRC00232,False
+GCR00149,veda shroff,9250745536,customer144@gmail.com,whitefield,560066,SRC00233,2,ECOM,"SRC00233, SRC00234",False
+GCR00150,ekantika korpal,9306313812,customer145@gmail.com,electronic city,560100,SRC00235,1,AGGREGATOR,SRC00235,False
+GCR00151,arya seshadri,9144734459,customer146@gmail.com,hsr layout,560102,SRC00236,1,AGGREGATOR,SRC00236,False
+GCR00152,ladli nayar,9581874041,customer147@gmail.com,btm layout,560076,SRC00237,1,POS,SRC00237,False
+GCR00153,qabil sura,9553608464,customer148@gmail.com,btm layout,560076,SRC00238,1,ECOM,SRC00238,False
+GCR00154,harini mammen,9592018915,customer149@gmail.com,whitefield,560066,SRC00239,1,AGGREGATOR,SRC00239,False
+GCR00155,advaith varughese,9647832611,customer150@gmail.com,btm layout,560076,SRC00240,1,AGGREGATOR,SRC00240,False
+GCR00156,wyatt ray,9033676387,customer151@gmail.com,btm layout,560076,SRC00241,1,AGGREGATOR,SRC00241,False
+GCR00157,vamakshi swaminathan,9181227723,customer152@gmail.com,indiranagar,560038,SRC00242,1,AGGREGATOR,SRC00242,False
+GCR00158,girik menon,9037021683,customer153@gmail.com,hsr layout,560102,SRC00243,1,ECOM,SRC00243,False
+GCR00159,damini pillay,9180683495,customer154@gmail.com,electronic city,560100,SRC00244,1,ECOM,SRC00244,False
+GCR00160,pavani narayanan,9961566556,customer155@gmail.com,electronic city,560100,SRC00245,1,POS,SRC00245,False
+GCR00161,anika mohan,9843230883,customer156@gmail.com,bellandur,560103,SRC00246,1,ECOM,SRC00246,False
+GCR00162,reyansh mutti,9940422034,customer157@gmail.com,marathahalli,560037,SRC00247,1,ECOM,SRC00247,False
+GCR00163,rehaan kalita,9768206576,customer158@gmail.com,electronic city,560100,SRC00248,1,CRM,SRC00248,False
+GCR00164,barkha chaudhry,9101144743,customer159@gmail.com,whitefield,560066,SRC00249,2,ECOM,"SRC00249, SRC00250",False
+GCR00165,utkarsh patel,9921400024,customer160@gmail.com,bellandur,560103,SRC00251,1,POS,SRC00251,False
+GCR00166,jonathan mahal,9389070418,customer161@gmail.com,marathahalli,560037,SRC00252,1,ECOM,SRC00252,False
+GCR00167,brinda date,9392917062,customer162@gmail.com,marathahalli,560037,SRC00253,1,ECOM,SRC00253,False
+GCR00168,harshil arora,9609526188,customer163@gmail.com,hsr layout,560102,SRC00254,1,POS,SRC00254,False
+GCR00169,varenya sastry,9312170074,customer164@gmail.com,whitefield,560066,SRC00255,3,ECOM,"SRC00255, SRC00256, SRC00257",False
+GCR00170,zayyan sridhar,9106996067,customer165@gmail.com,indiranagar,560038,SRC00258,1,POS,SRC00258,False
+GCR00171,nandini swamy,9356387037,customer166@gmail.com,electronic city,560100,SRC00259,2,"AGGREGATOR, POS","SRC00259, SRC00260",False
+GCR00172,max dixit,,customer167@gmail.com,whitefield,560066,SRC00261,1,ECOM,SRC00261,False
+GCR00173,frederick kothari,9223063108,customer168@gmail.com,hsr layout,560102,SRC00262,1,POS,SRC00262,False
+GCR00174,upkaar virk,9167124306,customer169@gmail.com,koramangala,560034,SRC00263,2,POS,"SRC00263, SRC00264",False
+GCR00175,chameli sanghvi,9240586572,customer170@gmail.com,btm layout,560076,SRC00265,3,"CRM, ECOM, POS","SRC00265, SRC00266, SRC00267",False
+GCR00176,hardik johal,9924808059,customer171@gmail.com,marathahalli,560037,SRC00268,1,CRM,SRC00268,False
+GCR00177,finn dugar,9578025123,customer172@gmail.com,hsr layout,560102,SRC00269,2,"AGGREGATOR, ECOM","SRC00269, SRC00270",False
+GCR00178,naksh agate,9557756741,customer173@gmail.com,whitefield,560066,SRC00271,1,POS,SRC00271,False
+GCR00179,bishakha bali,9655995984,customer174@gmal.com,marathahalli,560037,SRC00272,1,POS,SRC00272,True
+GCR00180,bishakha bali,9655995984,customer174@gmail.com,marathahalli,560037,SRC00273,1,POS,SRC00273,True
+GCR00181,sudiksha bobal,9357349002,customer175@gmail.com,koramangala,560034,SRC00274,2,POS,"SRC00274, SRC00275",False
+GCR00182,rudra sandal,9092379895,customer176@gmail.com,whitefield,560066,SRC00276,1,ECOM,SRC00276,False
+GCR00183,manthan lata,9313528039,customer177@gmail.com,indiranagar,560038,SRC00277,1,POS,SRC00277,False
+GCR00184,darpan gandhi,9487806083,customer178@gmail.com,koramangala,560034,SRC00278,1,ECOM,SRC00278,False
+GCR00185,reva dash,9488266073,customer179@gmail.com,electronic city,560100,SRC00279,2,"CRM, POS","SRC00279, SRC00280",False
+GCR00186,neha magar,9515207345,customer180@gmail.com,indiranagar,560038,SRC00281,1,AGGREGATOR,SRC00281,False
+GCR00187,raksha buch,9713475234,customer181@gmail.com,whitefield,560066,SRC00282,2,"AGGREGATOR, POS","SRC00282, SRC00283",False
+GCR00188,ekantika krishna,9461672073,,indiranagar,560038,SRC00284,1,ECOM,SRC00284,True
+GCR00189,ekantika krishna,9461672073,customer182@gmail.com,indiranagar,560038,SRC00285,2,"AGGREGATOR, POS","SRC00285, SRC00286",True
+GCR00190,ansh luthra,9313671388,customer183@gmail.com,whitefield,560066,SRC00287,2,POS,"SRC00287, SRC00288",False
+GCR00191,upma venkataraman,9137810998,customer184@gmail.com,electronic city,560100,SRC00289,1,POS,SRC00289,False
+GCR00192,pratyush sarin,9343725756,customer185@gmail.com,whitefield,560066,SRC00290,1,CRM,SRC00290,False
+GCR00193,gavin singhal,9202624906,customer186@gmail.com,btm layout,560076,SRC00291,1,CRM,SRC00291,False
+GCR00194,ekani cheema,9862390385,customer187@gmail.com,whitefield,560066,SRC00292,1,CRM,SRC00292,False
+GCR00195,nisha tandon,9093470633,customer188@gmail.com,electronic city,560100,SRC00293,4,"AGGREGATOR, ECOM","SRC00293, SRC00294, SRC00295, SRC00296",False
+GCR00196,balhaar sha,9880521860,customer189@gmail.com,marathahalli,560037,SRC00297,2,POS,"SRC00297, SRC00298",False
+GCR00197,ekiya dalia,9219935215,customer190@gmail.com,hsr layout,560102,SRC00299,1,POS,SRC00299,False
+GCR00198,yoshita agarwal,9497651057,customer191@gmail.com,whitefield,560066,SRC00300,1,CRM,SRC00300,False
+GCR00199,odika bhagat,9784449892,customer192@gmail.com,hsr layout,560102,SRC00301,1,ECOM,SRC00301,False
+GCR00200,wishi sathe,9096665200,customer193@gmail.com,bellandur,560103,SRC00302,1,ECOM,SRC00302,False
+GCR00201,amara deep,9134124999,customer194@gmail.com,hsr layout,560102,SRC00303,3,"AGGREGATOR, CRM, POS","SRC00303, SRC00304, SRC00305",False
+GCR00202,vedhika dara,9194668847,customer195@gmail.com,marathahalli,560037,SRC00306,1,AGGREGATOR,SRC00306,False
+GCR00203,nathan mukhopadhyay,9548095375,customer196@gmail.com,koramangala,560034,SRC00307,2,"CRM, POS","SRC00307, SRC00308",False
+GCR00204,girik kar,9338446051,customer197@gmail.com,bellandur,560103,SRC00309,1,AGGREGATOR,SRC00309,False
+GCR00205,triya dalal,9796144157,customer198@gmail.com,hsr layout,560102,SRC00310,3,"CRM, POS","SRC00310, SRC00311, SRC00312",False
+GCR00206,wishi manne,9367170760,customer199@gmail.com,marathahalli,560037,SRC00313,1,CRM,SRC00313,False
+GCR00207,ojasvi subramanian,9501388117,customer200@gmail.com,koramangala,560034,SRC00314,2,POS,"SRC00314, SRC00315",False
+GCR00208,tanmayi dhillon,9792189070,customer201@gmail.com,bellandur,560103,SRC00316,1,ECOM,SRC00316,False
+GCR00209,ekaraj majumdar,9254406256,customer202@gmail.com,hsr layout,560102,SRC00317,1,POS,SRC00317,False
+GCR00210,harini tripathi,9031056301,customer203@gmail.com,whitefield,560066,SRC00318,2,"AGGREGATOR, ECOM","SRC00318, SRC00319",False
+GCR00211,barkha misra,9973073887,customer204@gmail.com,indiranagar,560038,SRC00320,3,"AGGREGATOR, CRM","SRC00320, SRC00321, SRC00322",False
+GCR00212,manthan sekhon,9183422059,customer205@gmail.com,indiranagar,560038,SRC00323,1,CRM,SRC00323,False
+GCR00213,gaurangi purohit,9635931556,customer206@gmail.com,bellandur,560103,SRC00324,2,"CRM, POS","SRC00324, SRC00325",False
+GCR00214,ranbir khare,9900618794,customer207@gmail.com,btm layout,560076,SRC00326,1,POS,SRC00326,False
+GCR00215,nirja bassi,9662035713,,marathahalli,560037,SRC00327,1,POS,SRC00327,False
+GCR00216,lakshmi raju,9189440114,customer209@gmail.com,btm layout,560076,SRC00328,1,POS,SRC00328,False
+GCR00217,warhi bansal,9827352678,customer210@gmail.com,btm layout,560076,SRC00329,1,ECOM,SRC00329,False
+GCR00218,harish sarraf,9833516117,customer211@gmail.com,electronic city,560100,SRC00330,1,CRM,SRC00330,False
+GCR00219,alexander dhawan,9442492317,customer212@gmail.com,hsr layout,560102,SRC00331,2,"CRM, ECOM","SRC00331, SRC00332",False
+GCR00220,falan singh,9791348337,customer213@gmail.com,indiranagar,560038,SRC00333,4,"CRM, ECOM, POS","SRC00333, SRC00334, SRC00335, SRC00336",False
+GCR00221,hamsini rao,9747509650,customer214@gmail.com,bellandur,560103,SRC00337,2,"AGGREGATOR, POS","SRC00337, SRC00338",False
+GCR00222,lajita nadig,9076222576,customer215@gmail.com,electronic city,560100,SRC00339,1,CRM,SRC00339,False
+GCR00223,balendra biswas,9195155298,customer216@gmail.com,hsr layout,560102,SRC00340,1,CRM,SRC00340,False
+GCR00224,utkarsh chana,9634146104,customer217@gmail.com,whitefield,560066,SRC00341,1,AGGREGATOR,SRC00341,False
+GCR00225,harish sawhney,9387659741,customer218@gmail.com,bellandur,560103,SRC00342,2,"AGGREGATOR, ECOM","SRC00342, SRC00343",False
+GCR00226,ayush batra,9674228693,customer219@gmail.com,btm layout,560076,SRC00344,1,AGGREGATOR,SRC00344,False
+GCR00227,chaaya parmer,9043417611,customer220@gmail.com,indiranagar,560038,SRC00345,1,ECOM,SRC00345,False
+GCR00228,yash wali,9544659338,customer221@gmail.com,marathahalli,560037,SRC00346,2,"CRM, POS","SRC00346, SRC00347",False
+GCR00229,onkar gill,9167781530,customer222@gmail.com,bellandur,560103,SRC00348,1,AGGREGATOR,SRC00348,False
+GCR00230,wridesh tank,9018734608,customer223@gmail.com,koramangala,560034,SRC00349,3,ECOM,"SRC00349, SRC00350, SRC00351",False
+GCR00231,vincent shenoy,9535163593,customer224@gmail.com,marathahalli,560037,SRC00352,2,CRM,"SRC00352, SRC00353",False
+GCR00232,aadhya andra,9658809905,customer225@gmail.com,btm layout,560076,SRC00354,1,AGGREGATOR,SRC00354,False
+GCR00233,bhavna dugar,9273333564,customer226@gmail.com,hsr layout,560102,SRC00355,2,"AGGREGATOR, ECOM","SRC00355, SRC00356",False
+GCR00234,chandani samra,,customer227@gmail.com,marathahalli,560037,SRC00357,1,AGGREGATOR,SRC00357,True
+GCR00235,chandani samra,9819610074,customer227@gmail.com,marathahalli,560037,SRC00358,1,ECOM,SRC00358,True
+GCR00236,chasmum issac,9644764155,customer228@gmail.com,bellandur,560103,SRC00359,2,"ECOM, POS","SRC00359, SRC00360",False
+GCR00237,hredhaan khalsa,9165825453,customer229@gmail.com,koramangala,560034,SRC00361,1,CRM,SRC00361,False
+GCR00238,chakrika merchant,9146179974,customer230@gmail.com,indiranagar,560038,SRC00362,1,CRM,SRC00362,False
+GCR00239,anvi anand,9479067303,customer231@gmail.com,koramangala,560034,SRC00363,1,CRM,SRC00363,False
+GCR00240,watika mangat,9533921653,customer232@gmail.com,electronic city,560100,SRC00364,2,"AGGREGATOR, CRM","SRC00364, SRC00365",False
+GCR00241,indira kanda,9562704107,customer233@gmail.com,electronic city,560100,SRC00366,2,AGGREGATOR,"SRC00366, SRC00367",False
+GCR00242,laksh chatterjee,9801151482,customer234@gmail.com,hsr layout,560102,SRC00368,2,"AGGREGATOR, CRM","SRC00368, SRC00369",False
+GCR00243,dayamai sastry,9301914972,customer235@gmail.com,bellandur,560103,SRC00370,2,"AGGREGATOR, ECOM","SRC00370, SRC00371",False
+GCR00244,karan chana,9028044499,customer236@gmail.com,hsr layout,560102,SRC00372,1,POS,SRC00372,False
+GCR00245,ojasvi gill,9254273359,customer237@gmail.com,indiranagar,560038,SRC00373,2,AGGREGATOR,"SRC00373, SRC00374",False
+GCR00246,yachana mahajan,9662282546,customer238@gmail.com,hsr layout,560102,SRC00375,2,POS,"SRC00375, SRC00376",False
+GCR00247,vasatika merchant,9693000456,customer239@gmail.com,btm layout,560076,SRC00377,1,AGGREGATOR,SRC00377,False
+GCR00248,ishwar sidhu,9100968967,customer240@gmail.com,indiranagar,560038,SRC00378,1,AGGREGATOR,SRC00378,False
+GCR00249,upkaar ranganathan,9685986249,customer241@gmail.com,bellandur,560103,SRC00379,1,POS,SRC00379,False
+GCR00250,gautam rana,9272039281,customer242@gmail.com,indiranagar,560038,SRC00380,2,"AGGREGATOR, ECOM","SRC00380, SRC00381",False
+GCR00251,suhani pillay,9141726971,customer243@gmail.com,indiranagar,560038,SRC00382,1,POS,SRC00382,False
+GCR00252,lakshmi prabhu,9046003133,customer244@gmail.com,koramangala,560034,SRC00383,1,CRM,SRC00383,False
+GCR00253,urishilla bakshi,9487750984,customer245@gmail.com,btm layout,560076,SRC00384,1,POS,SRC00384,False
+GCR00254,timothy bhatnagar,9096383872,customer246@gmail.com,hsr layout,560102,SRC00385,1,POS,SRC00385,False
+GCR00255,chasmum rege,9623164841,customer247@gmail.com,koramangala,560034,SRC00386,4,AGGREGATOR,"SRC00386, SRC00387, SRC00388, SRC00389",False
+GCR00256,baljiwan modi,9405358490,customer248@gmail.com,koramangala,560034,SRC00390,1,ECOM,SRC00390,False
+GCR00257,gunbir keer,9186468159,customer249@gmail.com,koramangala,560034,SRC00391,2,"CRM, ECOM","SRC00391, SRC00392",False
+GCR00258,lipika setty,9490711037,customer250@gmail.com,bellandur,560103,SRC00393,3,"AGGREGATOR, ECOM, POS","SRC00393, SRC00394, SRC00395",False
+GCR00259,mohammed sachdeva,9814728489,customer251@gmail.com,marathahalli,560037,SRC00396,1,AGGREGATOR,SRC00396,False
+GCR00260,nikita mammen,9392010271,customer252@gmail.com,btm layout,560076,SRC00397,1,CRM,SRC00397,False
+GCR00261,teerth sawhney,9251763180,customer253@gmail.com,koramangala,560034,SRC00398,1,CRM,SRC00398,False
+GCR00262,janani chaudhary,9487626549,customer254@gmail.com,koramangala,560034,SRC00399,1,AGGREGATOR,SRC00399,False
+GCR00263,jagrati bhat,9608345199,customer255@gmail.com,btm layout,560076,SRC00400,1,ECOM,SRC00400,False
+GCR00264,jason sha,9762176941,customer256@gmail.com,koramangala,560034,SRC00401,1,POS,SRC00401,False
+GCR00265,ansh bedi,9226841051,customer257@gmail.com,koramangala,560034,SRC00402,2,POS,"SRC00402, SRC00403",False
+GCR00266,jeremiah jha,9875316373,customer258@gmail.com,indiranagar,560038,SRC00404,1,AGGREGATOR,SRC00404,False
+GCR00267,tarak kaul,9324481943,customer259@gmail.com,whitefield,560066,SRC00405,2,"AGGREGATOR, POS","SRC00405, SRC00406",False
+GCR00268,aarnav malhotra,9921601841,customer260@gmail.com,btm layout,560076,SRC00407,1,AGGREGATOR,SRC00407,False
+GCR00269,kalpit zachariah,9766198084,customer261@gmail.com,hsr layout,560102,SRC00408,1,AGGREGATOR,SRC00408,False
+GCR00270,imaran bal,9277235851,customer262@gmail.com,koramangala,560034,SRC00409,2,"AGGREGATOR, POS","SRC00409, SRC00410",False
+GCR00271,wazir naik,9975438604,customer263@gmail.com,indiranagar,560038,SRC00411,2,AGGREGATOR,"SRC00411, SRC00412",False
+GCR00272,charles date,9912604378,customer264@gmail.com,koramangala,560034,SRC00413,1,POS,SRC00413,False
+GCR00273,devansh soni,9847346808,customer265@gmail.com,btm layout,000000,SRC00414,1,AGGREGATOR,SRC00414,False
+GCR00274,yochana chopra,9429577087,customer266@gmail.com,koramangala,560034,SRC00415,1,POS,SRC00415,False
+GCR00275,caleb verma,9136315072,customer267@gmail.com,btm layout,560076,SRC00416,2,POS,"SRC00416, SRC00417",False
+GCR00276,darsh srinivas,9778777385,customer268@gmail.com,marathahalli,560037,SRC00418,1,ECOM,SRC00418,False
+GCR00277,hritik swaminathan,9345845884,,btm layout,560076,SRC00419,1,POS,SRC00419,True
+GCR00278,hritik swaminathan,9345845884,customer269@gmail.com,btm layout,000000,SRC00420,1,POS,SRC00420,True
+GCR00279,ethan buch,9031901111,customer270@gmail.com,hsr layout,560102,SRC00421,1,POS,SRC00421,False
+GCR00280,dominic date,9469447010,customer271@gmail.com,hsr layout,560102,SRC00422,1,AGGREGATOR,SRC00422,False
+GCR00281,lakshmi wali,9567465545,customer272@gmail.com,electronic city,560100,SRC00423,1,POS,SRC00423,False
+GCR00282,hardik contractor,9497034197,customer273@gmail.com,electronic city,560100,SRC00424,1,POS,SRC00424,False
+GCR00283,qushi seth,9119543276,customer274@gmail.com,btm layout,560076,SRC00425,1,ECOM,SRC00425,False
+GCR00284,harinakshi setty,9513944143,customer275@gmail.com,koramangala,560034,SRC00426,1,ECOM,SRC00426,False
+GCR00285,dhriti sane,9429951594,customer276@gmail.com,indiranagar,560038,SRC00427,2,"AGGREGATOR, ECOM","SRC00427, SRC00428",False
+GCR00286,kavya dua,9610623361,customer277@gmail.com,hsr layout,560102,SRC00429,2,POS,"SRC00429, SRC00430",False
+GCR00287,ekalinga chand,9086993465,customer278@gmail.com,koramangala,560034,SRC00431,1,POS,SRC00431,False
+GCR00288,rachana char,9743033452,customer279@gmail.com,bellandur,560103,SRC00432,1,POS,SRC00432,False
+GCR00289,kalpit bhasin,9178748513,customer280@gmail.com,btm layout,560076,SRC00433,3,"AGGREGATOR, CRM, ECOM","SRC00433, SRC00434, SRC00435",False
+GCR00290,jason roy,9062145918,customer281@gmail.com,electronic city,560100,SRC00436,2,"AGGREGATOR, POS","SRC00436, SRC00437",False
+GCR00291,charan mani,9835472713,customer282@gmail.com,bellandur,560103,SRC00438,1,AGGREGATOR,SRC00438,False
+GCR00292,hemang tripathi,9196074953,customer283@gmail.com,bellandur,560103,SRC00439,3,"CRM, ECOM, POS","SRC00439, SRC00440, SRC00441",False
+GCR00293,udarsh chokshi,9646155810,customer284@gmail.com,btm layout,560076,SRC00442,1,CRM,SRC00442,False
+GCR00294,ishwar mallick,9124932595,customer285@gmail.com,whitefield,560066,SRC00443,2,"AGGREGATOR, POS","SRC00443, SRC00444",False
+GCR00295,atharv loke,9886366058,customer286@gmail.com,koramangala,560034,SRC00445,2,"ECOM, POS","SRC00445, SRC00446",False
+GCR00296,dayamai nori,9749125875,customer287@gmail.com,indiranagar,560038,SRC00447,1,CRM,SRC00447,False
+GCR00297,luke rattan,9110361495,customer288@gmail.com,btm layout,560076,SRC00448,2,POS,"SRC00448, SRC00449",True
+GCR00298,luke rattan,9110361495,,btm layout,560076,SRC00450,1,POS,SRC00450,True
+GCR00299,gavin wali,9711663294,customer289@gmail.com,indiranagar,560038,SRC00451,1,ECOM,SRC00451,False
+GCR00300,sudiksha om,9701750120,customer290@gmail.com,koramangala,560034,SRC00452,1,ECOM,SRC00452,False
+GCR00301,ekta chad,9526017253,customer291@gmail.com,hsr layout,560102,SRC00453,2,"AGGREGATOR, ECOM","SRC00453, SRC00454",False
+GCR00302,nakul bawa,9875791707,customer292@gmail.com,hsr layout,560102,SRC00455,1,AGGREGATOR,SRC00455,False
+GCR00303,saanvi samra,9616189454,customer293@gmail.com,btm layout,560076,SRC00456,1,ECOM,SRC00456,False
+GCR00304,oeshi mahajan,9543270434,customer294@gmail.com,electronic city,560100,SRC00457,2,"ECOM, POS","SRC00457, SRC00458",True
+GCR00305,oeshi mahajan,9543270434,customer294@gmal.com,electronic city,560100,SRC00459,1,POS,SRC00459,True
+GCR00306,hemani sani,9281084619,customer295@gmail.com,bellandur,560103,SRC00460,1,POS,SRC00460,False
+GCR00307,darika bath,9561369781,customer296@gmail.com,btm layout,560076,SRC00461,1,ECOM,SRC00461,False
+GCR00308,abhimanyu jayaraman,9591872752,customer297@gmail.com,marathahalli,560037,SRC00462,2,"AGGREGATOR, POS","SRC00462, SRC00463",False
+GCR00309,laksh kumer,9951414290,customer298@gmail.com,koramangala,560034,SRC00464,1,POS,SRC00464,False
+GCR00310,abhimanyu tank,9936160077,customer299@gmail.com,bellandur,560103,SRC00465,1,CRM,SRC00465,False
+GCR00311,kai rai,9423859049,customer300@gmail.com,marathahalli,560037,SRC00466,1,AGGREGATOR,SRC00466,False
+GCR00312,xiti pandya,9401678143,customer301@gmail.com,marathahalli,560037,SRC00467,1,ECOM,SRC00467,False
+GCR00313,rajata bahl,9665485349,customer302@gmail.com,btm layout,560076,SRC00468,1,POS,SRC00468,False
+GCR00314,dhriti sanghvi,9008370830,customer303@gmail.com,btm layout,560076,SRC00469,1,ECOM,SRC00469,False
+GCR00315,bimala contractor,9022306811,customer304@gmail.com,btm layout,560076,SRC00470,1,POS,SRC00470,False
+GCR00316,onveer sharma,9592659335,customer305@gmail.com,bellandur,560103,SRC00471,1,POS,SRC00471,False
+GCR00317,gaurang sarkar,9486129269,customer306@gmail.com,indiranagar,560038,SRC00472,2,"AGGREGATOR, POS","SRC00472, SRC00473",False
+GCR00318,rajata rattan,9225869755,customer307@gmail.com,electronic city,560100,SRC00474,1,ECOM,SRC00474,False
+GCR00319,dayita nori,9276384524,customer308@gmail.com,bellandur,560103,SRC00475,1,POS,SRC00475,False
+GCR00320,faraj uppal,9651468926,customer309@gmail.com,marathahalli,560037,SRC00476,3,"CRM, POS","SRC00476, SRC00477, SRC00478",False
+GCR00321,ikshita panchal,9311634380,customer310@gmail.com,hsr layout,560102,SRC00479,1,ECOM,SRC00479,False
+GCR00322,warinder chauhan,9626411284,customer311@gmail.com,marathahalli,560037,SRC00480,4,"AGGREGATOR, POS","SRC00480, SRC00481, SRC00482, SRC00483",False
+GCR00323,oscar dua,9112861894,customer312@gmail.com,koramangala,560034,SRC00484,1,POS,SRC00484,False
+GCR00324,peter tak,9689436097,customer313@gmail.com,whitefield,560066,SRC00485,4,"AGGREGATOR, ECOM, POS","SRC00485, SRC00486, SRC00487, SRC00488",False
+GCR00325,ekantika mutti,9589928218,customer314@gmail.com,btm layout,560076,SRC00489,2,"ECOM, POS","SRC00489, SRC00490",False
+GCR00326,upasna sathe,9921224805,customer315@gmail.com,indiranagar,560038,SRC00491,2,"AGGREGATOR, ECOM","SRC00491, SRC00492",False
+GCR00327,daksh pandey,9698937809,customer316@gmail.com,koramangala,560034,SRC00493,1,ECOM,SRC00493,False
+GCR00328,triya seth,9539381883,customer317@gmail.com,marathahalli,560037,SRC00494,1,ECOM,SRC00494,False
+GCR00329,bhavini bose,9972814386,customer318@gmail.com,koramangala,560034,SRC00495,1,POS,SRC00495,False
+GCR00330,yashica rajagopalan,9448788865,customer319@gmail.com,btm layout,560076,SRC00496,1,POS,SRC00496,False
+GCR00331,shivani guha,9676146023,customer320@gmail.com,indiranagar,560038,SRC00497,1,POS,SRC00497,False
+GCR00332,yachana dora,9598786734,customer321@gmail.com,whitefield,560066,SRC00498,2,"CRM, ECOM","SRC00498, SRC00499",False
+GCR00333,harshil oza,9714189829,customer322@gmail.com,hsr layout,560102,SRC00500,2,"ECOM, POS","SRC00500, SRC00501",False
+GCR00334,yamini gera,9280661915,customer323@gmail.com,koramangala,560034,SRC00502,1,CRM,SRC00502,False
+GCR00335,reva viswanathan,9842298273,customer324@gmail.com,marathahalli,560037,SRC00503,1,POS,SRC00503,False
+GCR00336,januja pradhan,9711709242,customer325@gmail.com,bellandur,560103,SRC00504,1,ECOM,SRC00504,False
+GCR00337,nilima nigam,9136677720,customer326@gmail.com,koramangala,560034,SRC00505,1,POS,SRC00505,False
+GCR00338,gaurika bhatti,9436687805,customer327@gmail.com,marathahalli,560037,SRC00506,1,POS,SRC00506,False
+GCR00339,bhanumati krishnan,9180114340,customer328@gmail.com,marathahalli,560037,SRC00507,1,POS,SRC00507,False
+GCR00340,gauri bumb,9394923492,customer329@gmail.com,electronic city,560100,SRC00508,1,POS,SRC00508,False
+GCR00341,inaya mukherjee,9839718670,customer330@gmail.com,whitefield,560066,SRC00509,1,AGGREGATOR,SRC00509,False
+GCR00342,kai chad,9027499037,customer331@gmail.com,bellandur,560103,SRC00510,1,ECOM,SRC00510,False
+GCR00343,falguni datta,9881081152,customer332@gmail.com,hsr layout,560102,SRC00511,1,ECOM,SRC00511,False
+GCR00344,pallavi trivedi,9407680663,customer333@gmail.com,indiranagar,560038,SRC00512,1,AGGREGATOR,SRC00512,False
+GCR00345,dayamai gole,9086495096,customer334@gmail.com,bellandur,560103,SRC00513,3,"AGGREGATOR, ECOM","SRC00513, SRC00514, SRC00515",False
+GCR00346,vedika handa,9882775602,customer335@gmail.com,hsr layout,000000,SRC00516,1,CRM,SRC00516,False
+GCR00347,mohammed brahmbhatt,9817276144,customer336@gmail.com,electronic city,560100,SRC00517,3,"AGGREGATOR, ECOM, POS","SRC00517, SRC00518, SRC00519",False
+GCR00348,yashica zacharia,9685484547,customer337@gmail.com,btm layout,560076,SRC00520,3,"AGGREGATOR, POS","SRC00520, SRC00521, SRC00522",False
+GCR00349,gayathri deep,9605966795,customer338@gmail.com,indiranagar,560038,SRC00523,2,ECOM,"SRC00523, SRC00524",False
+GCR00350,nicholas golla,9083963245,customer339@gmail.com,indiranagar,560038,SRC00525,1,ECOM,SRC00525,False
+GCR00351,raksha bassi,9447835707,customer340@gmail.com,bellandur,560103,SRC00526,2,"AGGREGATOR, POS","SRC00526, SRC00527",False
+GCR00352,sachi mane,9047377483,customer341@gmail.com,whitefield,560066,SRC00528,2,"AGGREGATOR, ECOM","SRC00528, SRC00529",False
+GCR00353,vivaan walla,9768150114,customer342@gmail.com,marathahalli,560037,SRC00530,1,POS,SRC00530,False
+GCR00354,rishi pillai,9693663310,customer343@gmail.com,indiranagar,560038,SRC00531,1,POS,SRC00531,False
+GCR00355,triya manda,9266467134,customer344@gmail.com,bellandur,560103,SRC00532,1,ECOM,SRC00532,False
+GCR00356,neel iyengar,9117948525,customer345@gmail.com,marathahalli,560037,SRC00533,3,"CRM, POS","SRC00533, SRC00534, SRC00535",False
+GCR00357,zashil ben,9184445790,customer346@gmail.com,marathahalli,560037,SRC00536,1,AGGREGATOR,SRC00536,False
+GCR00358,harshil varty,9754308444,customer347@gmail.com,btm layout,560076,SRC00537,1,POS,SRC00537,False
+GCR00359,fiyaz dyal,9174455698,customer348@gmail.com,bellandur,560103,SRC00538,3,"CRM, ECOM, POS","SRC00538, SRC00539, SRC00540",False
+GCR00360,rajeshri chand,9986777862,customer349@gmail.com,indiranagar,560038,SRC00541,2,POS,"SRC00541, SRC00542",False
+GCR00361,shravya palla,9161493200,customer350@gmail.com,electronic city,560100,SRC00543,1,CRM,SRC00543,False
+GCR00362,chatresh randhawa,9880046122,customer351@gmail.com,btm layout,560076,SRC00544,1,ECOM,SRC00544,False
+GCR00363,libni bumb,9888610979,customer352@gmail.com,indiranagar,560038,SRC00545,1,CRM,SRC00545,False
+GCR00364,eiravati chaudhary,9511237774,customer353@gmail.com,indiranagar,560038,SRC00546,1,CRM,SRC00546,False
+GCR00365,madhav devan,9812970842,customer354@gmail.com,whitefield,560066,SRC00547,1,ECOM,SRC00547,False
+GCR00366,liam singh,9746275714,customer355@gmail.com,marathahalli,560037,SRC00548,1,ECOM,SRC00548,False
+GCR00367,fariq bahl,9477503474,customer356@gmail.com,marathahalli,560037,SRC00549,2,POS,"SRC00549, SRC00550",False
+GCR00368,pallavi choudhry,9997894878,customer357@gmail.com,btm layout,560076,SRC00551,2,"CRM, ECOM","SRC00551, SRC00552",False
+GCR00369,charvi dara,9961468664,customer358@gmail.com,btm layout,560076,SRC00553,2,POS,"SRC00553, SRC00554",False
+GCR00370,tanvi bhatnagar,9053785525,customer359@gmail.com,electronic city,560100,SRC00555,1,AGGREGATOR,SRC00555,False
+GCR00371,amol varma,9085283457,customer360@gmail.com,btm layout,560076,SRC00556,1,POS,SRC00556,False
+GCR00372,bishakha sanghvi,9061274989,customer361@gmail.com,hsr layout,560102,SRC00557,2,"CRM, POS","SRC00557, SRC00558",False
+GCR00373,wridesh saha,9685137151,customer362@gmail.com,btm layout,560076,SRC00559,1,CRM,SRC00559,False
+GCR00374,jalsa bir,9780084435,customer363@gmail.com,marathahalli,560037,SRC00560,4,"AGGREGATOR, CRM, ECOM","SRC00560, SRC00561, SRC00562, SRC00563",False
+GCR00375,madhavi singhal,9969741544,customer364@gmail.com,indiranagar,560038,SRC00564,1,POS,SRC00564,False
+GCR00376,kashvi kulkarni,9015918132,customer365@gmail.com,whitefield,560066,SRC00565,1,AGGREGATOR,SRC00565,False
+GCR00377,ekansh pai,9934715088,customer366@gmail.com,hsr layout,560102,SRC00566,1,CRM,SRC00566,False
+GCR00378,gaurangi deol,9138455974,customer367@gmail.com,whitefield,000000,SRC00567,1,ECOM,SRC00567,False
+GCR00379,parth shetty,9617066393,customer368@gmail.com,koramangala,560034,SRC00568,1,CRM,SRC00568,False
+GCR00380,qabil deshmukh,9875775151,customer369@gmail.com,koramangala,560034,SRC00569,2,"AGGREGATOR, POS","SRC00569, SRC00570",False
+GCR00381,balhaar memon,9506592288,customer370@gmail.com,bellandur,560103,SRC00571,1,ECOM,SRC00571,False
+GCR00382,benjamin mutti,9549310530,customer371@gmail.com,indiranagar,560038,SRC00572,3,"ECOM, POS","SRC00572, SRC00573, SRC00574",False
+GCR00383,urvashi kulkarni,9120341630,customer372@gmail.com,koramangala,560034,SRC00575,3,"AGGREGATOR, ECOM","SRC00575, SRC00576, SRC00577",False
+GCR00384,bhavika parikh,9343381275,customer373@gmail.com,bellandur,560103,SRC00578,2,ECOM,"SRC00578, SRC00579",False
+GCR00385,garima mahajan,9235006905,customer374@gmail.com,indiranagar,560038,SRC00580,1,ECOM,SRC00580,False
+GCR00386,rajeshri ratta,9548571512,customer375@gmail.com,marathahalli,560037,SRC00581,1,ECOM,SRC00581,False
+GCR00387,harinakshi grover,9048290945,customer376@gmail.com,marathahalli,560037,SRC00582,2,POS,"SRC00582, SRC00583",False
+GCR00388,jhalak venkataraman,9075331152,customer377@gmail.com,marathahalli,560037,SRC00584,2,"AGGREGATOR, POS","SRC00584, SRC00585",True
+GCR00389,jhalak venkataraman,9075331152,customer377@gmal.com,marathahalli,560037,SRC00586,1,POS,SRC00586,True
+GCR00390,panini brar,9697263293,customer378@gmail.com,whitefield,560066,SRC00587,1,POS,SRC00587,False
+GCR00391,chaaya nagi,9964877576,customer379@gmail.com,indiranagar,560038,SRC00588,1,CRM,SRC00588,False
+GCR00392,chakrika mohan,9638831760,customer380@gmail.com,bellandur,560103,SRC00589,1,ECOM,SRC00589,False
+GCR00393,ojas sawhney,9077671868,customer381@gmail.com,hsr layout,560102,SRC00590,2,CRM,"SRC00590, SRC00591",False
+GCR00394,ira saran,9047609612,customer382@gmail.com,bellandur,560103,SRC00592,2,POS,"SRC00592, SRC00593",False
+GCR00395,falan ravi,9010252571,customer383@gmail.com,koramangala,560034,SRC00594,1,AGGREGATOR,SRC00594,False
+GCR00396,azaan dhar,9046683841,customer384@gmail.com,bellandur,560103,SRC00595,1,CRM,SRC00595,False
+GCR00397,bakhshi date,9822440105,customer385@gmail.com,koramangala,560034,SRC00596,1,ECOM,SRC00596,False
+GCR00398,janaki rajagopal,9913060407,customer386@gmail.com,btm layout,560076,SRC00597,2,"AGGREGATOR, POS","SRC00597, SRC00598",False
+GCR00399,mitesh sengupta,9498852054,customer387@gmail.com,indiranagar,560038,SRC00599,2,"AGGREGATOR, POS","SRC00599, SRC00600",False
+GCR00400,sachi bose,9993867080,customer388@gmail.com,marathahalli,560037,SRC00601,1,POS,SRC00601,False
+GCR00401,mitali murthy,9523072560,customer389@gmail.com,marathahalli,560037,SRC00602,2,"CRM, POS","SRC00602, SRC00603",False
+GCR00402,ishaan bal,9397431150,customer390@gmail.com,hsr layout,560102,SRC00604,1,CRM,SRC00604,False
+GCR00403,zarna ram,9346110155,customer391@gmail.com,btm layout,560076,SRC00605,1,CRM,SRC00605,False
+GCR00404,adweta lad,9462956128,customer392@gmail.com,koramangala,560034,SRC00606,1,AGGREGATOR,SRC00606,False
+GCR00405,bhavika swaminathan,9962014646,customer393@gmail.com,btm layout,560076,SRC00607,1,CRM,SRC00607,False
+GCR00406,ethan seth,9318949664,customer394@gmail.com,hsr layout,560102,SRC00608,1,AGGREGATOR,SRC00608,False
+GCR00407,gagan nagarajan,9834800351,customer395@gmail.com,bellandur,560103,SRC00609,1,POS,SRC00609,False
+GCR00408,bina mital,9912221821,customer396@gmail.com,whitefield,560066,SRC00610,2,POS,"SRC00610, SRC00611",False
+GCR00409,janaki trivedi,9816832433,customer397@gmail.com,whitefield,560066,SRC00612,1,CRM,SRC00612,False
+GCR00410,liam khalsa,9181156346,customer398@gmail.com,koramangala,560034,SRC00613,1,AGGREGATOR,SRC00613,False
+GCR00411,jalsa pillay,9730788982,customer399@gmail.com,indiranagar,560038,SRC00614,2,"ECOM, POS","SRC00614, SRC00615",False
+GCR00412,gabriel bhatti,9576544336,customer400@gmail.com,bellandur,560103,SRC00616,2,POS,"SRC00616, SRC00617",False
+GCR00413,nirja rout,9676284224,customer401@gmail.com,marathahalli,560037,SRC00618,1,AGGREGATOR,SRC00618,False
+GCR00414,jeremiah nadig,9207252053,customer402@gmail.com,bellandur,560103,SRC00619,2,"AGGREGATOR, ECOM","SRC00619, SRC00620",False
+GCR00415,unnati varughese,9342042092,customer403@gmail.com,indiranagar,560038,SRC00621,1,POS,SRC00621,False
+GCR00416,kai sant,9135362778,customer404@gmail.com,hsr layout,560102,SRC00622,1,CRM,SRC00622,False
+GCR00417,jeet vasa,9028744564,customer405@gmail.com,whitefield,560066,SRC00623,1,ECOM,SRC00623,False
+GCR00418,neel naidu,9722554830,customer406@gmail.com,hsr layout,560102,SRC00624,1,ECOM,SRC00624,False
+GCR00419,hiral venkataraman,9480183746,customer407@gmail.com,btm layout,560076,SRC00625,2,"AGGREGATOR, ECOM","SRC00625, SRC00626",False
+GCR00420,zashil hegde,9477625501,customer408@gmail.com,btm layout,560076,SRC00627,2,ECOM,"SRC00627, SRC00628",False
+GCR00421,jeremiah mitter,9235115480,customer409@gmail.com,indiranagar,560038,SRC00629,1,POS,SRC00629,False
+GCR00422,yadavi ganguly,9860193225,customer410@gmail.com,bellandur,560103,SRC00630,1,CRM,SRC00630,False
+GCR00423,onveer nazareth,9184115409,customer411@gmail.com,hsr layout,560102,SRC00631,4,"AGGREGATOR, ECOM, POS","SRC00631, SRC00632, SRC00633, SRC00634",False
+GCR00424,ayush bumb,9474695562,customer412@gmail.com,koramangala,560034,SRC00635,2,POS,"SRC00635, SRC00636",False
+GCR00425,shivansh saha,,customer413@gmail.com,bellandur,560103,SRC00637,1,ECOM,SRC00637,False
+GCR00426,widisha mann,9681287491,customer414@gmail.com,indiranagar,560038,SRC00638,2,"CRM, POS","SRC00638, SRC00639",False
+GCR00427,vasudha konda,9818560799,customer415@gmail.com,marathahalli,560037,SRC00640,1,ECOM,SRC00640,False
+GCR00428,chameli setty,9017342540,customer416@gmail.com,bellandur,560103,SRC00641,1,AGGREGATOR,SRC00641,False
+GCR00429,nakul sarraf,9830193740,customer417@gmail.com,hsr layout,560102,SRC00642,1,POS,SRC00642,False
+GCR00430,samar oak,9881012530,customer418@gmail.com,koramangala,560034,SRC00643,1,ECOM,SRC00643,False
+GCR00431,eiravati pai,9320626886,customer419@gmail.com,indiranagar,560038,SRC00644,1,ECOM,SRC00644,False
+GCR00432,kamala varma,9007793204,customer420@gmail.com,koramangala,560034,SRC00645,2,"ECOM, POS","SRC00645, SRC00646",False
+GCR00433,wyatt shukla,9287811413,customer421@gmail.com,hsr layout,560102,SRC00647,1,ECOM,SRC00647,False
+GCR00434,yug dhaliwal,9912314334,customer422@gmail.com,indiranagar,560038,SRC00648,1,ECOM,SRC00648,False
+GCR00435,leena sahota,9023591598,customer423@gmail.com,whitefield,560066,SRC00649,1,ECOM,SRC00649,False
+GCR00436,falak munshi,9966963683,customer424@gmail.com,bellandur,560103,SRC00650,1,CRM,SRC00650,False
+GCR00437,wishi varma,9653625926,customer425@gmail.com,indiranagar,560038,SRC00651,1,CRM,SRC00651,False
+GCR00438,widisha bajaj,9760321209,customer426@gmail.com,bellandur,560103,SRC00652,2,"AGGREGATOR, POS","SRC00652, SRC00653",False
+GCR00439,yashasvi shankar,9370748727,,btm layout,560076,SRC00654,1,ECOM,SRC00654,False
+GCR00440,ira bava,9962676334,customer428@gmail.com,koramangala,560034,SRC00655,1,AGGREGATOR,SRC00655,False
+GCR00441,upma mangal,9909911572,customer429@gmail.com,indiranagar,000000,SRC00656,2,AGGREGATOR,"SRC00656, SRC00657",False
+GCR00442,raagini desai,9114635928,customer430@gmail.com,bellandur,560103,SRC00658,1,POS,SRC00658,False
+GCR00443,neha pau,9344641947,customer431@gmail.com,marathahalli,560037,SRC00659,2,"AGGREGATOR, ECOM","SRC00659, SRC00660",False
+GCR00444,robert patil,9513325437,customer432@gmail.com,hsr layout,560102,SRC00661,1,POS,SRC00661,True
+GCR00445,robert patil,9513325437,customer432@gmal.com,hsr layout,560102,SRC00662,1,ECOM,SRC00662,True
+GCR00446,libni thaman,9057499934,customer433@gmail.com,indiranagar,560038,SRC00663,2,"ECOM, POS","SRC00663, SRC00664",False
+GCR00447,jagat dave,9351429754,customer434@gmail.com,btm layout,560076,SRC00665,1,POS,SRC00665,False
+GCR00448,kashvi nori,9720866662,customer435@gmail.com,bellandur,560103,SRC00666,1,POS,SRC00666,False
+GCR00449,maanas issac,9698076935,customer436@gmail.com,indiranagar,560038,SRC00667,1,AGGREGATOR,SRC00667,False
+GCR00450,xiti baria,9146558577,customer437@gmail.com,indiranagar,560038,SRC00668,1,ECOM,SRC00668,False
+GCR00451,gauri som,9227601407,customer438@gmail.com,marathahalli,560037,SRC00669,1,POS,SRC00669,False
+GCR00452,yutika dey,9713711948,,whitefield,560066,SRC00670,1,CRM,SRC00670,True
+GCR00453,yutika dey,9713711948,customer439@gmail.com,whitefield,560066,SRC00671,2,"CRM, ECOM","SRC00671, SRC00672",True
+GCR00454,nicholas ramaswamy,9819849160,customer440@gmail.com,indiranagar,560038,SRC00673,1,AGGREGATOR,SRC00673,False
+GCR00455,gayathri tripathi,9002470296,customer441@gmail.com,koramangala,560034,SRC00674,2,"AGGREGATOR, CRM","SRC00674, SRC00675",False
+GCR00456,chandani soman,9359247636,customer442@gmail.com,btm layout,560076,SRC00676,1,POS,SRC00676,False
+GCR00457,garima choudhary,9630331467,customer443@gmal.com,whitefield,560066,SRC00677,1,POS,SRC00677,True
+GCR00458,garima choudhary,9630331467,customer443@gmail.com,whitefield,560066,SRC00678,1,ECOM,SRC00678,True
+GCR00459,avi som,9972468560,customer444@gmail.com,btm layout,560076,SRC00679,3,"AGGREGATOR, ECOM, POS","SRC00679, SRC00680, SRC00681",False
+GCR00460,charan srinivasan,9976247739,customer445@gmail.com,bellandur,560103,SRC00682,2,POS,"SRC00682, SRC00683",False
+GCR00461,manbir kibe,9678877040,customer446@gmail.com,bellandur,560103,SRC00684,1,ECOM,SRC00684,False
+GCR00462,rayaan bahl,9452196190,customer447@gmail.com,btm layout,560076,SRC00685,1,CRM,SRC00685,False
+GCR00463,max sachar,9769669647,customer448@gmail.com,btm layout,560076,SRC00686,1,ECOM,SRC00686,False
+GCR00464,yachana sinha,9377365882,customer449@gmail.com,indiranagar,560038,SRC00687,2,"AGGREGATOR, ECOM","SRC00687, SRC00688",False
+GCR00465,lakshit venkataraman,9079713895,customer450@gmail.com,koramangala,560034,SRC00689,3,"CRM, ECOM","SRC00689, SRC00690, SRC00691",False
+GCR00466,vanya vora,9893367562,customer451@gmail.com,marathahalli,560037,SRC00692,2,"AGGREGATOR, CRM","SRC00692, SRC00693",False
+GCR00467,tripti walia,9198446168,customer452@gmail.com,koramangala,560034,SRC00694,1,POS,SRC00694,False
+GCR00468,aishani sule,9562856229,customer453@gmail.com,koramangala,560034,SRC00695,1,AGGREGATOR,SRC00695,False
+GCR00469,arya misra,9892797872,customer454@gmail.com,whitefield,560066,SRC00696,2,AGGREGATOR,"SRC00696, SRC00697",False
+GCR00470,bhavya johal,9443307297,customer455@gmail.com,marathahalli,560037,SRC00698,1,ECOM,SRC00698,False
+GCR00471,edhitha srinivasan,9758874116,customer456@gmail.com,electronic city,560100,SRC00699,2,AGGREGATOR,"SRC00699, SRC00700",False
+GCR00472,bhavna dara,,customer457@gmail.com,marathahalli,560037,SRC00701,1,AGGREGATOR,SRC00701,True
+GCR00473,bhavna dara,9816381783,customer457@gmail.com,marathahalli,560037,SRC00702,1,POS,SRC00702,True
+GCR00474,megha pai,9349153417,customer458@gmail.com,hsr layout,560102,SRC00703,1,ECOM,SRC00703,False
+GCR00475,bina basak,9335177960,customer459@gmail.com,bellandur,560103,SRC00704,1,AGGREGATOR,SRC00704,False
+GCR00476,hiral sathe,9310465055,customer460@gmail.com,electronic city,560100,SRC00705,3,"AGGREGATOR, CRM, ECOM","SRC00705, SRC00706, SRC00707",False
+GCR00477,tanish jaggi,9464500971,customer461@gmail.com,koramangala,560034,SRC00708,1,ECOM,SRC00708,False
+GCR00478,anita devan,9557717981,customer462@gmail.com,whitefield,560066,SRC00709,1,AGGREGATOR,SRC00709,False
+GCR00479,xavier bedi,9112158095,customer463@gmail.com,btm layout,560076,SRC00710,1,AGGREGATOR,SRC00710,False
+GCR00480,viraj ben,9962099251,customer464@gmail.com,bellandur,560103,SRC00711,4,"AGGREGATOR, CRM, POS","SRC00711, SRC00712, SRC00713, SRC00714",False
+GCR00481,urmi chaudhry,9660018215,customer465@gmail.com,btm layout,560076,SRC00715,2,"CRM, POS","SRC00715, SRC00716",False
+GCR00482,abdul dugar,9023940246,customer466@gmail.com,hsr layout,560102,SRC00717,3,"AGGREGATOR, POS","SRC00717, SRC00718, SRC00719",False
+GCR00483,vansha iyengar,9756518373,customer467@gmail.com,hsr layout,560102,SRC00720,2,"CRM, ECOM","SRC00720, SRC00721",False
+GCR00484,ekani mangal,9564309717,customer468@gmail.com,electronic city,560100,SRC00722,3,"ECOM, POS","SRC00722, SRC00723, SRC00724",False
+GCR00485,vincent warrior,9929715858,customer469@gmail.com,indiranagar,560038,SRC00725,4,"CRM, ECOM, POS","SRC00725, SRC00726, SRC00727, SRC00728",False
+GCR00486,parth sahni,9568193379,customer470@gmail.com,marathahalli,560037,SRC00729,2,AGGREGATOR,"SRC00729, SRC00730",False
+GCR00487,balhaar ranganathan,9051137079,customer471@gmail.com,hsr layout,560102,SRC00731,1,ECOM,SRC00731,False
+GCR00488,bimala barad,9197524988,customer472@gmail.com,electronic city,560100,SRC00732,2,"ECOM, POS","SRC00732, SRC00733",False
+GCR00489,gautami mane,9786020502,customer473@gmail.com,bellandur,560103,SRC00734,3,"CRM, ECOM","SRC00734, SRC00735, SRC00736",False
+GCR00490,krish thaman,9459864697,customer474@gmail.com,marathahalli,560037,SRC00737,1,CRM,SRC00737,False
+GCR00491,isaiah narayanan,9969996041,customer475@gmail.com,hsr layout,560102,SRC00738,1,ECOM,SRC00738,False
+GCR00492,aarini grewal,9859433192,customer476@gmail.com,indiranagar,560038,SRC00739,1,ECOM,SRC00739,False
+GCR00493,chakrika hans,9227523968,customer477@gmail.com,koramangala,560034,SRC00740,2,ECOM,"SRC00740, SRC00741",False
+GCR00494,prisha varma,9363308131,customer478@gmail.com,bellandur,560103,SRC00742,3,"CRM, ECOM","SRC00742, SRC00743, SRC00744",False
+GCR00495,girish goyal,9490724338,customer479@gmail.com,electronic city,560100,SRC00745,1,POS,SRC00745,False
+GCR00496,ekiya kothari,9134381103,customer480@gmail.com,btm layout,560076,SRC00746,2,"AGGREGATOR, ECOM","SRC00746, SRC00747",False
+GCR00497,warinder sekhon,9999144617,customer481@gmail.com,marathahalli,560037,SRC00748,2,"ECOM, POS","SRC00748, SRC00749",False
+GCR00498,chasmum apte,9110157263,customer482@gmail.com,koramangala,560034,SRC00750,1,CRM,SRC00750,False
+GCR00499,warinder bhatia,9204671212,customer483@gmail.com,hsr layout,560102,SRC00751,2,"AGGREGATOR, ECOM","SRC00751, SRC00752",False
+GCR00500,damyanti dutta,9787519562,customer484@gmail.com,whitefield,560066,SRC00753,2,"AGGREGATOR, ECOM","SRC00753, SRC00754",False
+GCR00501,jacob merchant,9994600436,customer485@gmail.com,hsr layout,560102,SRC00755,2,"AGGREGATOR, ECOM","SRC00755, SRC00756",False
+GCR00502,theodore deol,9456322343,customer486@gmail.com,koramangala,560034,SRC00757,1,AGGREGATOR,SRC00757,False
+GCR00503,kashvi sagar,9072491193,customer487@gmail.com,electronic city,560100,SRC00758,1,CRM,SRC00758,False
+GCR00504,tejas kota,9671387562,customer488@gmail.com,electronic city,560100,SRC00759,1,CRM,SRC00759,False
+GCR00505,sanya wable,9817159617,customer489@gmail.com,indiranagar,560038,SRC00760,1,ECOM,SRC00760,False
+GCR00506,isaac bhatia,9792701528,customer490@gmail.com,btm layout,560076,SRC00761,1,AGGREGATOR,SRC00761,False
+GCR00507,mason gala,9904950561,customer491@gmail.com,koramangala,560034,SRC00762,1,AGGREGATOR,SRC00762,False
+GCR00508,jackson jha,9736891737,customer492@gmail.com,marathahalli,560037,SRC00763,3,"ECOM, POS","SRC00763, SRC00764, SRC00765",False
+GCR00509,gavin uppal,9112687475,customer493@gmail.com,electronic city,560100,SRC00766,1,ECOM,SRC00766,False
+GCR00510,sudiksha deo,9510201892,customer494@gmail.com,koramangala,560034,SRC00767,1,CRM,SRC00767,False
+GCR00511,dalbir shere,9036307574,customer495@gmail.com,electronic city,560100,SRC00768,4,"AGGREGATOR, CRM, POS","SRC00768, SRC00769, SRC00770, SRC00771",False
+GCR00512,anthony randhawa,9829195977,customer496@gmail.com,indiranagar,560038,SRC00772,1,AGGREGATOR,SRC00772,False
+GCR00513,tejas bora,9822587127,customer497@gmail.com,btm layout,560076,SRC00773,1,CRM,SRC00773,False
+GCR00514,devansh bhasin,9448159123,customer498@gmail.com,whitefield,560066,SRC00774,1,AGGREGATOR,SRC00774,False
+GCR00515,urmi balay,9144647170,customer499@gmail.com,indiranagar,560038,SRC00775,1,POS,SRC00775,False
+GCR00516,krishna salvi,9108917295,customer500@gmail.com,koramangala,560034,SRC00776,1,POS,SRC00776,False
+GCR00517,saumya purohit,9245413106,customer501@gmail.com,indiranagar,560038,SRC00777,3,"AGGREGATOR, ECOM","SRC00777, SRC00778, SRC00779",False
+GCR00518,ijaya dani,9518402233,customer502@gmail.com,electronic city,560100,SRC00780,3,"ECOM, POS","SRC00780, SRC00781, SRC00782",False
+GCR00519,joshua kapoor,9492920339,customer503@gmail.com,indiranagar,560038,SRC00783,2,"ECOM, POS","SRC00783, SRC00784",False
+GCR00520,chanchal sheth,9431486628,customer504@gmail.com,electronic city,560100,SRC00785,2,"CRM, POS","SRC00785, SRC00786",False
+GCR00521,ladli karpe,9870091633,customer505@gmail.com,bellandur,560103,SRC00787,1,CRM,SRC00787,False
+GCR00522,mohammed majumdar,9920913346,customer506@gmail.com,marathahalli,000000,SRC00788,2,"ECOM, POS","SRC00788, SRC00789",False
+GCR00523,azad saini,9862445583,customer507@gmail.com,marathahalli,560037,SRC00790,1,ECOM,SRC00790,False
+GCR00524,wridesh jhaveri,9209059903,customer508@gmail.com,whitefield,560066,SRC00791,1,ECOM,SRC00791,False
+GCR00525,sanya bava,9859422716,customer509@gmail.com,whitefield,560066,SRC00792,2,ECOM,"SRC00792, SRC00793",False
+GCR00526,neelima sarna,9376088030,customer510@gmail.com,indiranagar,560038,SRC00794,4,"AGGREGATOR, ECOM","SRC00794, SRC00795, SRC00796, SRC00797",False
+GCR00527,daksh dey,9741594746,customer511@gmail.com,koramangala,560034,SRC00798,1,AGGREGATOR,SRC00798,False
+GCR00528,vivaan nagar,9066113494,customer512@gmail.com,electronic city,560100,SRC00799,1,POS,SRC00799,False
+GCR00529,warjas mittal,9419591262,customer513@gmail.com,whitefield,560066,SRC00800,1,CRM,SRC00800,False
+GCR00530,odika mital,9464303421,customer514@gmail.com,btm layout,560076,SRC00801,1,CRM,SRC00801,False
+GCR00531,prisha tandon,9211209129,customer515@gmail.com,hsr layout,560102,SRC00802,1,AGGREGATOR,SRC00802,False
+GCR00532,lakshmi vohra,9570390323,customer516@gmail.com,hsr layout,560102,SRC00803,1,CRM,SRC00803,False
+GCR00533,nilima dixit,9970471815,customer517@gmail.com,marathahalli,560037,SRC00804,1,AGGREGATOR,SRC00804,False
+GCR00534,urvashi khosla,9160692261,customer518@gmail.com,whitefield,560066,SRC00805,1,CRM,SRC00805,False
+GCR00535,maanas sheth,9733848732,customer519@gmail.com,indiranagar,560038,SRC00806,1,AGGREGATOR,SRC00806,False
+GCR00536,omaja wagle,9818597003,customer520@gmail.com,electronic city,560100,SRC00807,2,"AGGREGATOR, ECOM","SRC00807, SRC00808",False
+GCR00537,aadhya jani,9530749974,customer521@gmail.com,whitefield,560066,SRC00809,1,ECOM,SRC00809,False
+GCR00538,shivani prabhakar,9324664563,customer522@gmail.com,indiranagar,560038,SRC00810,1,CRM,SRC00810,False
+GCR00539,charan loyal,9890907651,customer523@gmail.com,indiranagar,560038,SRC00811,1,ECOM,SRC00811,False
+GCR00540,elijah guha,9582863458,customer524@gmail.com,indiranagar,560038,SRC00812,2,"CRM, POS","SRC00812, SRC00813",False
+GCR00541,varenya joshi,9997133947,customer525@gmail.com,bellandur,560103,SRC00814,1,POS,SRC00814,True
+GCR00542,varenya joshi,9997133947,,bellandur,560103,SRC00815,1,CRM,SRC00815,True
+GCR00543,chavvi aurora,9014630639,customer526@gmail.com,btm layout,560076,SRC00816,1,AGGREGATOR,SRC00816,False
+GCR00544,jacob srinivas,9089626004,customer527@gmail.com,electronic city,560100,SRC00817,1,POS,SRC00817,False
+GCR00545,mekhala khatri,9628093713,customer528@gmail.com,marathahalli,560037,SRC00818,3,"AGGREGATOR, CRM, ECOM","SRC00818, SRC00819, SRC00820",False
+GCR00546,lajita shukla,9949585817,customer529@gmail.com,whitefield,560066,SRC00821,2,"AGGREGATOR, POS","SRC00821, SRC00822",False
+GCR00547,darika lal,9141819450,customer530@gmail.com,bellandur,560103,SRC00823,1,ECOM,SRC00823,False
+GCR00548,unnati chaudhari,9071676221,customer531@gmail.com,koramangala,560034,SRC00824,1,ECOM,SRC00824,False
+GCR00549,ekaja jani,9338149438,customer532@gmail.com,marathahalli,560037,SRC00825,1,ECOM,SRC00825,False
+GCR00550,chakradev kant,9943514266,customer533@gmail.com,electronic city,560100,SRC00826,1,POS,SRC00826,False
+GCR00551,advika sahni,9816644790,customer534@gmail.com,bellandur,560103,SRC00827,1,AGGREGATOR,SRC00827,False
+GCR00552,forum karpe,9827518937,customer535@gmail.com,bellandur,560103,SRC00828,1,ECOM,SRC00828,False
+GCR00553,xalak nazareth,9975263996,customer536@gmail.com,koramangala,560034,SRC00829,1,AGGREGATOR,SRC00829,False
+GCR00554,vritti sharma,9078573154,customer537@gmail.com,marathahalli,560037,SRC00830,1,POS,SRC00830,False
+GCR00555,omkaar dey,9851691954,customer538@gmail.com,indiranagar,560038,SRC00831,4,"CRM, POS","SRC00831, SRC00832, SRC00833, SRC00834",False
+GCR00556,qarin bhargava,9862592046,customer539@gmail.com,whitefield,560066,SRC00835,1,AGGREGATOR,SRC00835,False
+GCR00557,chanakya ahuja,9079671621,customer540@gmail.com,hsr layout,560102,SRC00836,1,CRM,SRC00836,False
+GCR00558,ekansh dora,9296651451,customer541@gmail.com,electronic city,560100,SRC00837,2,"CRM, POS","SRC00837, SRC00838",False
+GCR00559,kashvi bhasin,9089217446,customer542@gmail.com,hsr layout,560102,SRC00839,3,"AGGREGATOR, CRM, ECOM","SRC00839, SRC00840, SRC00841",False
+GCR00560,vinaya babu,9641296681,customer543@gmail.com,btm layout,560076,SRC00842,1,POS,SRC00842,False
+GCR00561,advik badal,9179100518,customer544@gmail.com,indiranagar,560038,SRC00843,1,ECOM,SRC00843,False
+GCR00562,bhavini badal,9106121076,customer545@gmail.com,bellandur,560103,SRC00844,3,"ECOM, POS","SRC00844, SRC00845, SRC00846",False
+GCR00563,praneel chhabra,9921879175,customer546@gmail.com,whitefield,560066,SRC00847,3,"AGGREGATOR, ECOM","SRC00847, SRC00848, SRC00849",False
+GCR00564,wridesh handa,9847866453,customer547@gmail.com,indiranagar,560038,SRC00850,1,POS,SRC00850,False
+GCR00565,irya loke,9924689531,customer548@gmail.com,btm layout,560076,SRC00851,1,ECOM,SRC00851,False
+GCR00566,kashvi ravi,9223130672,customer549@gmail.com,btm layout,560076,SRC00852,1,CRM,SRC00852,False
+GCR00567,upkaar mital,9222579865,customer550@gmail.com,marathahalli,560037,SRC00853,2,"AGGREGATOR, POS","SRC00853, SRC00854",False
+GCR00568,azad chander,9104021465,customer551@gmail.com,hsr layout,560102,SRC00855,3,"AGGREGATOR, ECOM","SRC00855, SRC00856, SRC00857",False
+GCR00569,vamakshi bhalla,9075041905,customer552@gmail.com,koramangala,560034,SRC00858,1,ECOM,SRC00858,False
+GCR00570,fitan tata,9484333074,customer553@gmail.com,koramangala,560034,SRC00859,2,ECOM,"SRC00859, SRC00860",False
+GCR00571,girish wable,9469891281,customer554@gmail.com,btm layout,560076,SRC00861,1,ECOM,SRC00861,False
+GCR00572,siddharth soman,9078850608,customer555@gmail.com,koramangala,560034,SRC00862,3,"AGGREGATOR, ECOM, POS","SRC00862, SRC00863, SRC00864",True
+GCR00573,siddharth soman,9078850608,,koramangala,560034,SRC00865,1,AGGREGATOR,SRC00865,True
+GCR00574,avni bali,9036821141,customer556@gmail.com,whitefield,560066,SRC00866,1,ECOM,SRC00866,False
+GCR00575,amol johal,9652442740,customer557@gmail.com,electronic city,560100,SRC00867,1,ECOM,SRC00867,False
+GCR00576,faraj mistry,9672090028,customer558@gmail.com,hsr layout,560102,SRC00868,2,"CRM, POS","SRC00868, SRC00869",False
+GCR00577,lopa zachariah,9255873415,customer559@gmail.com,whitefield,560066,SRC00870,3,"ECOM, POS","SRC00870, SRC00871, SRC00872",False
+GCR00578,farhan tella,9985712138,customer560@gmail.com,indiranagar,560038,SRC00873,1,AGGREGATOR,SRC00873,False
+GCR00579,chatresh chaudhari,9728106429,customer561@gmail.com,indiranagar,560038,SRC00874,1,POS,SRC00874,False
+GCR00580,harini ranganathan,9155020674,customer562@gmail.com,electronic city,560100,SRC00875,1,CRM,SRC00875,False
+GCR00581,ayushman mahajan,9554466920,customer563@gmail.com,koramangala,560034,SRC00876,3,"CRM, POS","SRC00876, SRC00877, SRC00878",False
+GCR00582,vritti kari,9012673178,customer564@gmail.com,electronic city,560100,SRC00879,1,ECOM,SRC00879,False
+GCR00583,rachana grewal,9732570574,customer565@gmail.com,electronic city,560100,SRC00880,1,POS,SRC00880,False
+GCR00584,frederick merchant,9613496409,customer566@gmail.com,indiranagar,560038,SRC00881,2,AGGREGATOR,"SRC00881, SRC00882",False
+GCR00585,fitan loyal,9954218598,customer567@gmail.com,whitefield,560066,SRC00883,1,CRM,SRC00883,False
+GCR00586,lopa nadig,9374792430,customer568@gmail.com,btm layout,560076,SRC00884,1,ECOM,SRC00884,False
+GCR00587,abdul morar,9167098614,customer569@gmail.com,hsr layout,560102,SRC00885,1,AGGREGATOR,SRC00885,False
+GCR00588,harsh deo,9209312659,customer570@gmail.com,whitefield,560066,SRC00886,1,CRM,SRC00886,False
+GCR00589,saumya vala,9349305364,customer571@gmail.com,bellandur,560103,SRC00887,1,ECOM,SRC00887,False
+GCR00590,gaurav pandya,9109165251,customer572@gmail.com,bellandur,560103,SRC00888,2,AGGREGATOR,"SRC00888, SRC00889",False
+GCR00591,lekha arora,9002503460,customer573@gmail.com,electronic city,560100,SRC00890,3,"AGGREGATOR, POS","SRC00890, SRC00891, SRC00892",False
+GCR00592,frado kibe,9759597174,customer574@gmail.com,indiranagar,560038,SRC00893,4,"AGGREGATOR, CRM, ECOM, POS","SRC00893, SRC00894, SRC00895, SRC00896",False
+GCR00593,lajita gara,9438649023,customer575@gmail.com,electronic city,560100,SRC00897,1,POS,SRC00897,False
+GCR00594,amrita tailor,9817241329,customer576@gmail.com,bellandur,560103,SRC00898,2,"CRM, ECOM","SRC00898, SRC00899",False
+GCR00595,radhika majumdar,9780565633,customer577@gmail.com,bellandur,560103,SRC00900,2,"AGGREGATOR, ECOM","SRC00900, SRC00901",False
+GCR00596,faraj patel,9059476325,customer578@gmail.com,whitefield,560066,SRC00902,2,"CRM, POS","SRC00902, SRC00903",False
+GCR00597,warhi hayre,9734088400,customer579@gmail.com,indiranagar,560038,SRC00904,3,"AGGREGATOR, ECOM, POS","SRC00904, SRC00905, SRC00906",False
+GCR00598,daksha ahuja,9568155775,customer580@gmail.com,bellandur,560103,SRC00907,3,"AGGREGATOR, CRM, POS","SRC00907, SRC00908, SRC00909",False
+GCR00599,lajita narayan,9339046106,customer581@gmail.com,indiranagar,560038,SRC00910,1,ECOM,SRC00910,False
+GCR00600,laban mital,9248401498,customer582@gmail.com,electronic city,560100,SRC00911,1,AGGREGATOR,SRC00911,False
+GCR00601,varenya murthy,9461861754,customer583@gmail.com,electronic city,560100,SRC00912,1,POS,SRC00912,False
+GCR00602,eiravati manne,9323748121,customer584@gmail.com,marathahalli,560037,SRC00913,1,AGGREGATOR,SRC00913,False
+GCR00603,xavier nanda,9686099472,customer585@gmail.com,whitefield,560066,SRC00914,1,POS,SRC00914,True
+GCR00604,xavier nanda,9686099472,,whitefield,560066,SRC00915,1,ECOM,SRC00915,True
+GCR00605,janya comar,9955116548,customer586@gmail.com,whitefield,560066,SRC00916,2,POS,"SRC00916, SRC00917",False
+GCR00606,pranit bala,9084961756,customer587@gmail.com,electronic city,560100,SRC00918,2,"CRM, ECOM","SRC00918, SRC00919",False
+GCR00607,shaurya sarma,9580072646,customer588@gmail.com,btm layout,560076,SRC00920,1,AGGREGATOR,SRC00920,False
+GCR00608,nilima tata,9818740618,customer589@gmail.com,indiranagar,560038,SRC00921,1,CRM,SRC00921,False
+GCR00609,wyatt krishnan,9936395124,customer590@gmail.com,electronic city,560100,SRC00922,1,POS,SRC00922,False
+GCR00610,krishna borah,9457009001,customer591@gmail.com,koramangala,560034,SRC00923,3,"AGGREGATOR, ECOM, POS","SRC00923, SRC00924, SRC00925",False
+GCR00611,nandini warrior,9369751285,customer592@gmail.com,btm layout,560076,SRC00926,1,AGGREGATOR,SRC00926,False
+GCR00612,balhaar parsa,9468515140,customer593@gmail.com,btm layout,560076,SRC00927,2,"AGGREGATOR, ECOM","SRC00927, SRC00928",False
+GCR00613,ikbal kothari,9927089058,customer594@gmail.com,electronic city,560100,SRC00929,1,CRM,SRC00929,False
+GCR00614,ojas basu,9599604280,customer595@gmail.com,hsr layout,560102,SRC00930,1,ECOM,SRC00930,False
+GCR00615,garima sani,9209977099,customer596@gmail.com,indiranagar,560038,SRC00931,1,AGGREGATOR,SRC00931,False
+GCR00616,aarna kapadia,9200564389,customer597@gmail.com,koramangala,560034,SRC00932,1,AGGREGATOR,SRC00932,False
+GCR00617,sanaya prasad,9586750764,customer598@gmail.com,marathahalli,560037,SRC00933,1,CRM,SRC00933,False
+GCR00618,hemani bakshi,9489314025,customer599@gmail.com,hsr layout,560102,SRC00934,2,"AGGREGATOR, POS","SRC00934, SRC00935",False
+GCR00619,ojasvi chada,9820042368,customer600@gmail.com,electronic city,560100,SRC00936,1,CRM,SRC00936,False
+GCR00620,ijaya muni,9660927888,customer601@gmail.com,bellandur,560103,SRC00937,1,AGGREGATOR,SRC00937,False
+GCR00621,vasudha pall,9828351349,customer602@gmail.com,bellandur,560103,SRC00938,1,POS,SRC00938,False
+GCR00622,sneha nagar,9985351770,customer603@gmail.com,hsr layout,560102,SRC00939,1,AGGREGATOR,SRC00939,False
+GCR00623,ishwar bajaj,9082539083,customer604@gmail.com,koramangala,560034,SRC00940,1,AGGREGATOR,SRC00940,False
+GCR00624,nitesh kohli,9021403530,customer605@gmail.com,btm layout,560076,SRC00941,3,"AGGREGATOR, POS","SRC00941, SRC00942, SRC00943",False
+GCR00625,ganga sandhu,9384477013,customer606@gmail.com,electronic city,560100,SRC00944,2,"AGGREGATOR, POS","SRC00944, SRC00945",False
+GCR00626,nidhi gour,9555137910,customer607@gmail.com,electronic city,560100,SRC00946,1,POS,SRC00946,False
+GCR00627,meghana balakrishnan,9336367861,customer608@gmail.com,btm layout,560076,SRC00947,1,AGGREGATOR,SRC00947,False
+GCR00628,shivani sanghvi,9444948209,customer609@gmail.com,electronic city,560100,SRC00948,1,POS,SRC00948,False
+GCR00629,samesh mallick,9427242186,customer610@gmail.com,hsr layout,560102,SRC00949,1,AGGREGATOR,SRC00949,False
+GCR00630,harsh yadav,9685070722,customer611@gmail.com,btm layout,560076,SRC00950,1,AGGREGATOR,SRC00950,False
+GCR00631,ronith shankar,9304523384,customer612@gmail.com,marathahalli,560037,SRC00951,1,ECOM,SRC00951,False
+GCR00632,dhriti rama,9373464961,customer613@gmail.com,koramangala,560034,SRC00952,2,"ECOM, POS","SRC00952, SRC00953",False
+GCR00633,ijaya pandey,9123777793,customer614@gmail.com,koramangala,560034,SRC00954,4,"ECOM, POS","SRC00954, SRC00955, SRC00956, SRC00957",False
+GCR00634,chameli chad,9999596751,customer615@gmail.com,koramangala,560034,SRC00958,1,CRM,SRC00958,False
+GCR00635,jacob khare,9315937923,customer616@gmail.com,indiranagar,560038,SRC00959,1,AGGREGATOR,SRC00959,False
+GCR00636,kashvi dhaliwal,9335966445,customer617@gmail.com,whitefield,560066,SRC00960,2,"ECOM, POS","SRC00960, SRC00961",False
+GCR00637,lakshit rajagopal,9666731451,customer618@gmail.com,bellandur,560103,SRC00962,1,AGGREGATOR,SRC00962,False
+GCR00638,oscar ganesan,9012597104,customer619@gmail.com,whitefield,560066,SRC00963,2,"AGGREGATOR, POS","SRC00963, SRC00964",False
+GCR00639,rachit murty,9934571885,customer620@gmail.com,indiranagar,560038,SRC00965,1,ECOM,SRC00965,False
+GCR00640,jagrati andra,9996747777,customer621@gmail.com,indiranagar,560038,SRC00966,1,AGGREGATOR,SRC00966,False
+GCR00641,leena tiwari,9643172724,customer622@gmail.com,koramangala,560034,SRC00967,2,CRM,"SRC00967, SRC00968",False
+GCR00642,vyanjana sagar,9331187925,customer623@gmail.com,btm layout,560076,SRC00969,1,POS,SRC00969,False
+GCR00643,vrinda ganesh,9124219261,customer624@gmail.com,hsr layout,560102,SRC00970,1,CRM,SRC00970,False
+GCR00644,thomas master,9287099570,customer625@gmail.com,koramangala,560034,SRC00971,1,ECOM,SRC00971,False
+GCR00645,bhavya ganguly,9957582178,customer626@gmail.com,bellandur,560103,SRC00972,1,POS,SRC00972,False
+GCR00646,yasti chowdhury,9012698720,customer627@gmail.com,whitefield,560066,SRC00973,1,POS,SRC00973,False
+GCR00647,jeevika barman,9476068017,customer628@gmail.com,btm layout,560076,SRC00974,2,POS,"SRC00974, SRC00975",False
+GCR00648,tejas sandal,9258214414,customer629@gmail.com,whitefield,560066,SRC00976,1,ECOM,SRC00976,False
+GCR00649,chameli bali,9005214235,customer630@gmail.com,btm layout,560076,SRC00977,1,ECOM,SRC00977,False
+GCR00650,gagan sarna,9886465522,customer631@gmail.com,electronic city,560100,SRC00978,1,POS,SRC00978,False
+GCR00651,warjas kadakia,9241963318,customer632@gmail.com,bellandur,560103,SRC00979,2,"CRM, POS","SRC00979, SRC00980",False
+GCR00652,priya gandhi,9022845364,customer633@gmail.com,bellandur,000000,SRC00981,1,ECOM,SRC00981,False
+GCR00653,samuel bhargava,9927383451,customer634@gmail.com,hsr layout,560102,SRC00982,2,"AGGREGATOR, POS","SRC00982, SRC00983",False
+GCR00654,om naik,9607807975,customer635@gmail.com,koramangala,560034,SRC00984,2,POS,"SRC00984, SRC00985",False
+GCR00655,bimala loke,9598372134,customer636@gmail.com,hsr layout,560102,SRC00986,1,AGGREGATOR,SRC00986,True
+GCR00656,bimala loke,,customer636@gmail.com,hsr layout,560102,SRC00987,1,CRM,SRC00987,True
+GCR00657,krishna sabharwal,9755702066,customer637@gmail.com,koramangala,560034,SRC00988,1,POS,SRC00988,False
+GCR00658,jonathan deo,9617200774,customer638@gmail.com,koramangala,560034,SRC00989,1,CRM,SRC00989,False
+GCR00659,yug ramaswamy,9771633502,customer639@gmail.com,hsr layout,560102,SRC00990,1,POS,SRC00990,False
+GCR00660,oeshi prashad,9342422753,customer640@gmail.com,bellandur,560103,SRC00991,1,POS,SRC00991,False
+GCR00661,neha varma,9450744131,customer641@gmail.com,indiranagar,560038,SRC00992,1,CRM,SRC00992,False
+GCR00662,suhani sura,9842164752,customer642@gmail.com,bellandur,560103,SRC00993,1,POS,SRC00993,False
+GCR00663,girik shanker,9780658225,customer643@gmail.com,bellandur,560103,SRC00994,2,AGGREGATOR,"SRC00994, SRC00995",False
+GCR00664,dev warrior,9924457794,customer644@gmail.com,indiranagar,560038,SRC00996,2,"CRM, POS","SRC00996, SRC00997",False
+GCR00665,siddharth talwar,9171490418,customer645@gmail.com,bellandur,560103,SRC00998,1,POS,SRC00998,False
+GCR00666,geetika de,9019782385,customer646@gmail.com,whitefield,560066,SRC00999,1,POS,SRC00999,False
+GCR00667,hemal bava,9893642379,customer647@gmail.com,whitefield,560066,SRC01000,2,AGGREGATOR,"SRC01000, SRC01001",False
+GCR00668,amol dash,9314907104,customer648@gmail.com,indiranagar,560038,SRC01002,1,POS,SRC01002,True
+GCR00669,amol dash,9314907104,customer648@gmal.com,indiranagar,560038,SRC01003,1,POS,SRC01003,True
+GCR00670,ridhi shan,9068301294,customer649@gmal.com,electronic city,560100,SRC01004,1,CRM,SRC01004,False
+GCR00671,samaksh deo,9562512151,customer650@gmail.com,marathahalli,560037,SRC01005,1,POS,SRC01005,False
+GCR00672,nathan mahal,9202296140,customer651@gmail.com,indiranagar,560038,SRC01006,1,AGGREGATOR,SRC01006,False
+GCR00673,zashil butala,9443723773,customer652@gmail.com,btm layout,560076,SRC01007,1,AGGREGATOR,SRC01007,False
+GCR00674,charles randhawa,9998785476,customer653@gmail.com,marathahalli,560037,SRC01008,1,POS,SRC01008,False
+GCR00675,pushti chand,9887346891,customer654@gmail.com,btm layout,560076,SRC01009,3,"AGGREGATOR, ECOM","SRC01009, SRC01010, SRC01011",False
+GCR00676,tanay sood,9450303296,customer655@gmail.com,koramangala,560034,SRC01012,1,POS,SRC01012,False
+GCR00677,zilmil saxena,9062698899,customer656@gmail.com,bellandur,560103,SRC01013,1,POS,SRC01013,False
+GCR00678,jai sami,9765136771,customer657@gmail.com,whitefield,560066,SRC01014,1,ECOM,SRC01014,False
+GCR00679,ekavir karnik,9060059160,customer658@gmail.com,btm layout,560076,SRC01015,1,POS,SRC01015,False
+GCR00680,harshil munshi,9948608570,customer659@gmail.com,bellandur,560103,SRC01016,1,POS,SRC01016,False
+GCR00681,laksh raja,9646893514,customer660@gmail.com,indiranagar,560038,SRC01017,1,CRM,SRC01017,False
+GCR00682,luke biswas,9107159772,customer661@gmail.com,btm layout,560076,SRC01018,1,CRM,SRC01018,False
+GCR00683,nitesh sarraf,9369877332,customer662@gmail.com,electronic city,560100,SRC01019,1,AGGREGATOR,SRC01019,False
+GCR00684,max sabharwal,9218126245,customer663@gmail.com,btm layout,560076,SRC01020,1,AGGREGATOR,SRC01020,False
+GCR00685,teerth chadha,9083527387,customer664@gmail.com,hsr layout,560102,SRC01021,1,POS,SRC01021,False
+GCR00686,jatin rajagopalan,9522295644,customer665@gmail.com,btm layout,560076,SRC01022,1,POS,SRC01022,False
+GCR00687,divya dey,9313914391,customer666@gmail.com,btm layout,560076,SRC01023,1,AGGREGATOR,SRC01023,False
+GCR00688,yuvraj mane,9574656742,customer667@gmail.com,btm layout,560076,SRC01024,3,"ECOM, POS","SRC01024, SRC01025, SRC01026",False
+GCR00689,charvi jha,9639879547,customer668@gmail.com,marathahalli,560037,SRC01027,1,POS,SRC01027,False
+GCR00690,manya merchant,9598991971,customer669@gmail.com,btm layout,560076,SRC01028,1,POS,SRC01028,False
+GCR00691,warda raju,9713346213,customer670@gmail.com,whitefield,000000,SRC01029,2,ECOM,"SRC01029, SRC01030",False
+GCR00692,ekavir wable,9026834346,customer671@gmail.com,hsr layout,560102,SRC01031,2,"AGGREGATOR, POS","SRC01031, SRC01032",False
+GCR00693,jalsa nadig,9770171788,customer672@gmail.com,marathahalli,560037,SRC01033,1,POS,SRC01033,False
+GCR00694,jasmit gera,9369081235,customer673@gmail.com,koramangala,560034,SRC01034,1,POS,SRC01034,False
+GCR00695,anay bir,9611243642,customer674@gmail.com,marathahalli,560037,SRC01035,1,ECOM,SRC01035,False
+GCR00696,balveer bhasin,9941684061,customer675@gmail.com,marathahalli,560037,SRC01036,1,AGGREGATOR,SRC01036,False
+GCR00697,yashawini mangat,9156066404,customer676@gmail.com,indiranagar,560038,SRC01037,1,POS,SRC01037,False
+GCR00698,pallavi ratti,9778911478,customer677@gmail.com,indiranagar,560038,SRC01038,1,AGGREGATOR,SRC01038,False
+GCR00699,arunima chacko,9972568440,customer678@gmail.com,bellandur,560103,SRC01039,1,POS,SRC01039,False
+GCR00700,nachiket yadav,9862328513,customer679@gmail.com,koramangala,560034,SRC01040,1,POS,SRC01040,False
+GCR00701,dayita sarkar,9653072007,customer680@gmail.com,bellandur,560103,SRC01041,1,ECOM,SRC01041,False
+GCR00702,dalbir konda,9962887540,customer681@gmail.com,btm layout,560076,SRC01042,2,"CRM, ECOM","SRC01042, SRC01043",False
+GCR00703,jack setty,9390974092,customer682@gmail.com,indiranagar,560038,SRC01044,1,AGGREGATOR,SRC01044,False
+GCR00704,dayamai gill,9596576052,customer683@gmail.com,marathahalli,560037,SRC01045,1,AGGREGATOR,SRC01045,False
+GCR00705,advay gade,9503120276,customer684@gmail.com,electronic city,560100,SRC01046,1,ECOM,SRC01046,False
+GCR00706,zansi lad,9027267644,customer685@gmail.com,btm layout,560076,SRC01047,3,"AGGREGATOR, CRM, POS","SRC01047, SRC01048, SRC01049",False
+GCR00707,amruta dalal,9903344726,customer686@gmail.com,marathahalli,560037,SRC01050,3,"CRM, ECOM","SRC01050, SRC01051, SRC01052",False
+GCR00708,gautami sanghvi,9650490753,customer687@gmail.com,btm layout,560076,SRC01053,1,CRM,SRC01053,False
+GCR00709,adya bose,9156547727,customer688@gmail.com,hsr layout,560102,SRC01054,4,"AGGREGATOR, CRM, ECOM","SRC01054, SRC01055, SRC01056, SRC01057",False
+GCR00710,christopher tata,9680295117,customer689@gmail.com,marathahalli,560037,SRC01058,2,AGGREGATOR,"SRC01058, SRC01059",False
+GCR00711,jhalak dugar,9745331897,customer690@gmail.com,btm layout,560076,SRC01060,1,ECOM,SRC01060,False
+GCR00712,jack kari,9844849125,customer691@gmail.com,btm layout,560076,SRC01061,1,POS,SRC01061,False
+GCR00713,chaitanya arora,9369466169,customer692@gmail.com,marathahalli,560037,SRC01062,1,POS,SRC01062,False
+GCR00714,januja rajagopal,9166906735,customer693@gmail.com,hsr layout,560102,SRC01063,1,AGGREGATOR,SRC01063,False
+GCR00715,balendra saini,9724711005,customer694@gmail.com,bellandur,560103,SRC01064,1,POS,SRC01064,False
+GCR00716,omaja nagarajan,9795163914,customer695@gmail.com,indiranagar,560038,SRC01065,1,ECOM,SRC01065,False
+GCR00717,kashish dar,9898042717,customer696@gmail.com,koramangala,560034,SRC01066,1,CRM,SRC01066,False
+GCR00718,praneel kapoor,9238737564,customer697@gmail.com,indiranagar,560038,SRC01067,1,AGGREGATOR,SRC01067,False
+GCR00719,nandini biswas,9757736124,customer698@gmail.com,electronic city,560100,SRC01068,1,POS,SRC01068,False
+GCR00720,deepa narang,9477736342,customer699@gmail.com,electronic city,560100,SRC01069,1,POS,SRC01069,False
+GCR00721,abhiram pillay,9122332916,customer700@gmail.com,bellandur,560103,SRC01070,1,ECOM,SRC01070,False
+GCR00722,xavier shetty,9761236023,customer701@gmail.com,koramangala,560034,SRC01071,1,AGGREGATOR,SRC01071,False
+GCR00723,rohan korpal,9499655539,customer702@gmail.com,whitefield,560066,SRC01072,1,ECOM,SRC01072,False
+GCR00724,arjun kaul,9436022167,customer703@gmail.com,indiranagar,560038,SRC01073,1,AGGREGATOR,SRC01073,False
+GCR00725,gautami agarwal,9499887522,customer704@gmail.com,koramangala,560034,SRC01074,1,POS,SRC01074,False
+GCR00726,damyanti chawla,9529850745,customer705@gmail.com,hsr layout,560102,SRC01075,3,"AGGREGATOR, CRM, POS","SRC01075, SRC01076, SRC01078",True
+GCR00727,damyanti chawla,,customer705@gmail.com,hsr layout,560102,SRC01077,1,AGGREGATOR,SRC01077,True
+GCR00728,oni swamy,9271922779,customer706@gmal.com,whitefield,560066,SRC01079,1,POS,SRC01079,False
+GCR00729,ati chander,9227408070,customer707@gmail.com,bellandur,560103,SRC01080,2,POS,"SRC01080, SRC01081",False
+GCR00730,zinal sachar,9405520497,customer708@gmail.com,bellandur,560103,SRC01082,1,POS,SRC01082,False
+GCR00731,tara chad,9242634262,customer709@gmail.com,hsr layout,560102,SRC01083,1,ECOM,SRC01083,False
+GCR00732,meera borde,9617108541,customer710@gmal.com,marathahalli,560037,SRC01084,1,AGGREGATOR,SRC01084,True
+GCR00733,meera borde,9617108541,,marathahalli,560037,SRC01085,1,POS,SRC01085,True
+GCR00734,meera borde,9617108541,,marathahalli,560037,SRC01086,1,POS,SRC01086,True
+GCR00735,radhika de,9368112337,customer711@gmail.com,bellandur,560103,SRC01087,1,POS,SRC01087,False
+GCR00736,divya ramaswamy,9511778619,customer712@gmail.com,bellandur,560103,SRC01088,1,ECOM,SRC01088,False
+GCR00737,eesha sethi,9229833783,customer713@gmail.com,electronic city,560100,SRC01089,2,"AGGREGATOR, CRM","SRC01089, SRC01090",False
+GCR00738,samaksh deshpande,9090461428,customer714@gmail.com,hsr layout,560102,SRC01091,1,AGGREGATOR,SRC01091,False
+GCR00739,nachiket cherian,9804357764,customer715@gmail.com,electronic city,560100,SRC01092,1,ECOM,SRC01092,False
+GCR00740,dipta ray,9179599739,,bellandur,560103,SRC01093,1,AGGREGATOR,SRC01093,False
+GCR00741,sarthak seth,9003542480,customer717@gmail.com,marathahalli,000000,SRC01094,2,POS,"SRC01094, SRC01095",False
+GCR00742,jagdish chana,9554356586,customer718@gmail.com,whitefield,560066,SRC01096,1,POS,SRC01096,False
+GCR00743,banjeet kale,9948144367,customer719@gmail.com,electronic city,560100,SRC01097,1,POS,SRC01097,False
+GCR00744,manbir chand,9143405950,customer720@gmail.com,marathahalli,560037,SRC01098,1,ECOM,SRC01098,False
+GCR00745,meghana varghese,9230005115,customer721@gmail.com,indiranagar,560038,SRC01099,3,"CRM, POS","SRC01099, SRC01100, SRC01101",False
+GCR00746,abha ghosh,9774248760,customer722@gmail.com,btm layout,560076,SRC01102,1,CRM,SRC01102,False
+GCR00747,sneha krish,9426303185,customer723@gmail.com,btm layout,560076,SRC01103,1,ECOM,SRC01103,False
+GCR00748,logan dara,9753881721,customer724@gmail.com,koramangala,560034,SRC01104,3,"AGGREGATOR, CRM, POS","SRC01104, SRC01105, SRC01106",False
+GCR00749,kalpit hora,9593322342,customer725@gmail.com,hsr layout,560102,SRC01107,1,ECOM,SRC01107,False
+GCR00750,frado lad,9891908820,customer726@gmail.com,bellandur,560103,SRC01108,1,AGGREGATOR,SRC01108,False
+GCR00751,anthony bhattacharyya,9751955512,customer727@gmail.com,bellandur,560103,SRC01109,2,"CRM, POS","SRC01109, SRC01110",False
+GCR00752,kabir chanda,9420545903,customer728@gmail.com,marathahalli,560037,SRC01111,1,AGGREGATOR,SRC01111,False
+GCR00753,jason basak,9330962768,customer729@gmail.com,bellandur,560103,SRC01112,1,POS,SRC01112,False
+GCR00754,om sant,9081051405,customer730@gmail.com,hsr layout,560102,SRC01113,1,ECOM,SRC01113,False
+GCR00755,watika balan,9841518639,customer731@gmail.com,whitefield,560066,SRC01114,1,AGGREGATOR,SRC01114,False
+GCR00756,orinder pandya,9369237380,customer732@gmail.com,whitefield,560066,SRC01115,1,POS,SRC01115,False
+GCR00757,anvi mammen,9771132409,customer733@gmail.com,bellandur,560103,SRC01116,1,AGGREGATOR,SRC01116,False
+GCR00758,bakhshi korpal,9880482359,customer734@gmail.com,indiranagar,560038,SRC01117,2,"CRM, ECOM","SRC01117, SRC01118",False
+GCR00759,nisha srinivas,9158167726,customer735@gmail.com,hsr layout,560102,SRC01119,1,CRM,SRC01119,False
+GCR00760,leela devan,9737455928,customer736@gmail.com,btm layout,560076,SRC01120,2,"AGGREGATOR, POS","SRC01120, SRC01121",False
+GCR00761,anirudh raja,9590930111,customer737@gmail.com,koramangala,560034,SRC01122,4,"AGGREGATOR, ECOM, POS","SRC01122, SRC01123, SRC01124, SRC01125",False
+GCR00762,varsha sundaram,9354368542,customer738@gmail.com,electronic city,560100,SRC01126,1,POS,SRC01126,False
+GCR00763,lipika madan,9765391387,customer739@gmail.com,bellandur,560103,SRC01127,1,CRM,SRC01127,False
+GCR00764,theodore balan,9036912415,customer740@gmail.com,electronic city,560100,SRC01128,2,POS,"SRC01128, SRC01129",False
+GCR00765,dalbir sodhi,9459991885,customer741@gmail.com,whitefield,560066,SRC01130,3,"AGGREGATOR, POS","SRC01130, SRC01131, SRC01132",False
+GCR00766,nathaniel chaudhry,9736185832,customer742@gmail.com,whitefield,560066,SRC01133,1,POS,SRC01133,False
+GCR00767,amaira walla,9668297594,customer743@gmail.com,hsr layout,560102,SRC01134,1,POS,SRC01134,False
+GCR00768,theodore rama,9299841902,customer744@gmail.com,electronic city,560100,SRC01135,4,"CRM, ECOM, POS","SRC01135, SRC01136, SRC01137, SRC01138",False
+GCR00769,patrick khalsa,9714199931,customer745@gmail.com,marathahalli,560037,SRC01139,1,ECOM,SRC01139,False
+GCR00770,ayaan pandey,9809281791,customer746@gmail.com,bellandur,560103,SRC01140,1,ECOM,SRC01140,False
+GCR00771,raghav tailor,9013164621,customer747@gmail.com,bellandur,560103,SRC01141,3,"AGGREGATOR, CRM","SRC01141, SRC01142, SRC01143",False
+GCR00772,vritti barad,9890826417,customer748@gmail.com,bellandur,560103,SRC01144,1,AGGREGATOR,SRC01144,False
+GCR00773,theodore bahri,9079828474,customer749@gmail.com,koramangala,560034,SRC01145,2,"CRM, POS","SRC01145, SRC01146",False
+GCR00774,garima jaggi,9963623074,customer750@gmail.com,bellandur,560103,SRC01147,2,"AGGREGATOR, ECOM","SRC01147, SRC01148",False
+GCR00775,peter naik,9177583593,customer751@gmail.com,indiranagar,560038,SRC01149,3,"CRM, ECOM, POS","SRC01149, SRC01150, SRC01151",False
+GCR00776,lucky choudhry,9173694373,customer752@gmail.com,bellandur,560103,SRC01152,3,POS,"SRC01152, SRC01153, SRC01154",False
+GCR00777,elijah prakash,9867605090,customer753@gmail.com,marathahalli,560037,SRC01155,2,ECOM,"SRC01155, SRC01156",False
+GCR00778,harrison nayar,9363927366,customer754@gmail.com,whitefield,560066,SRC01157,1,POS,SRC01157,False
+GCR00779,nakul sarkar,9771403589,customer755@gmail.com,btm layout,560076,SRC01158,2,"CRM, ECOM","SRC01158, SRC01159",False
+GCR00780,edhitha ghosh,9634132738,customer756@gmail.com,btm layout,560076,SRC01160,1,POS,SRC01160,False
+GCR00781,udant gill,9013562516,customer757@gmail.com,indiranagar,560038,SRC01161,1,POS,SRC01161,False
+GCR00782,joshua goel,9796813313,customer758@gmail.com,electronic city,560100,SRC01162,1,CRM,SRC01162,False
+GCR00783,bachittar gopal,9940562489,customer759@gmail.com,hsr layout,560102,SRC01163,1,AGGREGATOR,SRC01163,False
+GCR00784,hemang taneja,9129844591,customer760@gmail.com,whitefield,560066,SRC01164,3,"AGGREGATOR, CRM, ECOM","SRC01164, SRC01165, SRC01166",False
+GCR00785,wazir palan,9779823993,customer761@gmail.com,btm layout,560076,SRC01167,3,"CRM, ECOM, POS","SRC01167, SRC01168, SRC01169",False
+GCR00786,gaurang nayak,9892519754,customer762@gmail.com,btm layout,560076,SRC01170,2,"AGGREGATOR, ECOM","SRC01170, SRC01171",False
+GCR00787,shaurya krish,9765945064,customer763@gmail.com,marathahalli,560037,SRC01172,1,CRM,SRC01172,False
+GCR00788,aahana chokshi,9550381607,customer764@gmail.com,electronic city,560100,SRC01173,2,CRM,"SRC01173, SRC01174",False
+GCR00789,libni sarma,9799245635,customer765@gmail.com,marathahalli,560037,SRC01175,2,"ECOM, POS","SRC01175, SRC01176",False
+GCR00790,odika tailor,9907570041,customer766@gmail.com,hsr layout,560102,SRC01177,2,"CRM, POS","SRC01177, SRC01178",False
+GCR00791,keya chaudhuri,9097304768,customer767@gmail.com,marathahalli,560037,SRC01179,3,"AGGREGATOR, ECOM, POS","SRC01179, SRC01180, SRC01181",False
+GCR00792,nicholas seth,9131420223,customer768@gmail.com,indiranagar,560038,SRC01182,1,ECOM,SRC01182,False
+GCR00793,chaitaly bahri,9506903195,customer769@gmail.com,koramangala,560034,SRC01183,3,POS,"SRC01183, SRC01184, SRC01185",False
+GCR00794,ethan oommen,9095891612,customer770@gmal.com,btm layout,560076,SRC01186,1,AGGREGATOR,SRC01186,False
+GCR00795,naveen borde,9587811800,customer771@gmail.com,indiranagar,560038,SRC01187,1,AGGREGATOR,SRC01187,False
+GCR00796,hamsini subramanian,9315946999,customer772@gmail.com,marathahalli,560037,SRC01188,1,ECOM,SRC01188,False
+GCR00797,nitesh saraf,9332814399,customer773@gmail.com,indiranagar,560038,SRC01189,4,"CRM, ECOM, POS","SRC01189, SRC01190, SRC01191, SRC01192",False
+GCR00798,garima jha,9957576217,customer774@gmail.com,electronic city,560100,SRC01193,2,"AGGREGATOR, CRM","SRC01193, SRC01194",False
+GCR00799,alka manda,9344343472,customer775@gmail.com,koramangala,560034,SRC01195,1,ECOM,SRC01195,False
+GCR00800,chandran ramaswamy,9935956750,customer776@gmail.com,electronic city,560100,SRC01196,1,POS,SRC01196,False
+GCR00801,mitesh bhagat,9908875136,customer777@gmail.com,hsr layout,560102,SRC01197,3,"AGGREGATOR, POS","SRC01197, SRC01198, SRC01199",False
+GCR00802,gagan menon,9870226092,customer778@gmail.com,indiranagar,560038,SRC01200,1,AGGREGATOR,SRC01200,False
+GCR00803,ryan chatterjee,9693132941,,hsr layout,560102,SRC01201,1,POS,SRC01201,False
+GCR00804,bishakha bumb,9679396940,customer780@gmail.com,marathahalli,560037,SRC01202,1,AGGREGATOR,SRC01202,False
+GCR00805,darika rao,9846636462,customer781@gmail.com,indiranagar,560038,SRC01203,1,POS,SRC01203,False
+GCR00806,gavin ram,9051797622,customer782@gmail.com,electronic city,560100,SRC01204,1,ECOM,SRC01204,False
+GCR00807,kala grover,9889541941,customer783@gmail.com,hsr layout,560102,SRC01205,1,CRM,SRC01205,False
+GCR00808,ria shroff,9060437476,customer784@gmail.com,hsr layout,560102,SRC01206,2,POS,"SRC01206, SRC01207",False
+GCR00809,david dora,9593993263,customer785@gmail.com,whitefield,560066,SRC01208,1,POS,SRC01208,False
+GCR00810,frederick padmanabhan,9116480255,customer786@gmail.com,whitefield,560066,SRC01209,1,CRM,SRC01209,False
+GCR00811,utkarsh bhat,9105077309,customer787@gmail.com,hsr layout,560102,SRC01210,4,"AGGREGATOR, POS","SRC01210, SRC01211, SRC01212, SRC01213",False
+GCR00812,vaishnavi keer,9587126506,customer788@gmail.com,bellandur,560103,SRC01214,1,POS,SRC01214,False
+GCR00813,megha banerjee,9639242964,customer789@gmail.com,whitefield,560066,SRC01215,1,POS,SRC01215,False
+GCR00814,jai sen,9161998308,customer790@gmail.com,whitefield,560066,SRC01216,1,POS,SRC01216,False
+GCR00815,siddharth hans,9752483944,customer791@gmail.com,bellandur,560103,SRC01217,1,CRM,SRC01217,False
+GCR00816,farhan saran,9333722118,customer792@gmail.com,btm layout,560076,SRC01218,1,CRM,SRC01218,False
+GCR00817,aarna nagarajan,9621163876,customer793@gmail.com,koramangala,560034,SRC01219,2,"AGGREGATOR, ECOM","SRC01219, SRC01220",False
+GCR00818,gagan rama,9513514636,customer794@gmail.com,electronic city,560100,SRC01221,1,POS,SRC01221,False
+GCR00819,anya venkatesh,9581327746,customer795@gmail.com,koramangala,560034,SRC01222,2,"CRM, POS","SRC01222, SRC01224",True
+GCR00820,anya venkatesh,,customer795@gmail.com,koramangala,560034,SRC01223,1,ECOM,SRC01223,True
+GCR00821,oni chowdhury,9098309379,customer796@gmail.com,electronic city,560100,SRC01225,1,ECOM,SRC01225,False
+GCR00822,harish cherian,9584721591,customer797@gmail.com,marathahalli,560037,SRC01226,2,"AGGREGATOR, POS","SRC01226, SRC01227",False
+GCR00823,bhavika wason,9566282199,customer798@gmail.com,indiranagar,560038,SRC01228,1,ECOM,SRC01228,False
+GCR00824,aishani rajagopal,9447593454,customer799@gmail.com,koramangala,560034,SRC01229,1,CRM,SRC01229,False
+GCR00825,baljiwan gera,9980133197,customer800@gmail.com,hsr layout,560102,SRC01230,2,"CRM, POS","SRC01230, SRC01231",False
+GCR00826,neelima barad,9394659325,customer801@gmail.com,koramangala,560034,SRC01232,3,"AGGREGATOR, CRM, POS","SRC01232, SRC01233, SRC01234",False
+GCR00827,wazir bawa,9023440774,customer802@gmail.com,indiranagar,560038,SRC01235,4,"AGGREGATOR, ECOM, POS","SRC01235, SRC01236, SRC01237, SRC01238",False
+GCR00828,kashish bahri,9890531436,customer803@gmail.com,electronic city,560100,SRC01239,1,POS,SRC01239,False
+GCR00829,deepa mand,9887439754,customer804@gmail.com,electronic city,560100,SRC01240,2,"AGGREGATOR, ECOM","SRC01240, SRC01241",False
+GCR00830,vedant desai,9898801721,customer805@gmail.com,indiranagar,560038,SRC01242,2,ECOM,"SRC01242, SRC01243",False
+GCR00831,ekani luthra,9800886168,customer806@gmail.com,bellandur,560103,SRC01244,2,"ECOM, POS","SRC01244, SRC01245",False
+GCR00832,raghav sathe,9019917046,customer807@gmail.com,hsr layout,560102,SRC01246,1,POS,SRC01246,False
+GCR00833,vedhika varty,9354196126,customer808@gmail.com,koramangala,560034,SRC01247,1,AGGREGATOR,SRC01247,False
+GCR00834,yutika dutt,9092851171,customer809@gmail.com,btm layout,560076,SRC01248,1,AGGREGATOR,SRC01248,False
+GCR00835,krishna viswanathan,9656524875,customer810@gmail.com,electronic city,560100,SRC01249,2,"AGGREGATOR, ECOM","SRC01249, SRC01250",False
+GCR00836,oscar hans,9049074684,customer811@gmail.com,indiranagar,560038,SRC01251,1,AGGREGATOR,SRC01251,False
+GCR00837,dalbir krish,9573383345,customer812@gmail.com,hsr layout,560102,SRC01252,1,ECOM,SRC01252,False
+GCR00838,jalsa issac,9648379484,customer813@gmail.com,whitefield,560066,SRC01253,3,"ECOM, POS","SRC01253, SRC01254, SRC01255",False
+GCR00839,yashasvi ranganathan,9987381348,customer814@gmail.com,whitefield,560066,SRC01256,1,ECOM,SRC01256,False
+GCR00840,azaan khurana,9031303395,customer815@gmail.com,hsr layout,560102,SRC01257,1,ECOM,SRC01257,False
+GCR00841,peter som,9491909034,customer816@gmail.com,electronic city,560100,SRC01258,1,POS,SRC01258,False
+GCR00842,hemangini gade,9840316641,customer817@gmail.com,whitefield,560066,SRC01259,2,"ECOM, POS","SRC01259, SRC01260",False
+GCR00843,gautam mane,9788390442,customer818@gmail.com,btm layout,560076,SRC01261,2,"CRM, POS","SRC01261, SRC01262",False
+GCR00844,nicholas kala,9755311369,customer819@gmail.com,hsr layout,560102,SRC01263,2,"AGGREGATOR, POS","SRC01263, SRC01264",False
+GCR00845,samuel luthra,9440507604,customer820@gmail.com,electronic city,560100,SRC01265,1,CRM,SRC01265,False
+GCR00846,aditya som,9772180263,customer821@gmail.com,bellandur,560103,SRC01266,2,ECOM,"SRC01266, SRC01267",False
+GCR00847,abhiram kapur,9943828196,customer822@gmail.com,electronic city,560100,SRC01268,1,AGGREGATOR,SRC01268,False
+GCR00848,anvi sampath,9237822206,customer823@gmail.com,marathahalli,560037,SRC01269,1,ECOM,SRC01269,False
+GCR00849,tripti krishnan,9794314394,customer824@gmail.com,hsr layout,560102,SRC01270,1,ECOM,SRC01270,False
+GCR00850,mekhala chaudry,9119185337,customer825@gmail.com,koramangala,560034,SRC01271,1,ECOM,SRC01271,False
+GCR00851,barkha misra,9167637057,customer826@gmail.com,whitefield,560066,SRC01272,4,"CRM, ECOM, POS","SRC01272, SRC01273, SRC01274, SRC01275",False
+GCR00852,devansh nayar,9111703303,customer827@gmail.com,indiranagar,560038,SRC01276,2,"CRM, POS","SRC01276, SRC01278",True
+GCR00853,devansh nayar,9111703303,customer827@gmal.com,indiranagar,560038,SRC01277,1,CRM,SRC01277,True
+GCR00854,aradhana lal,9563188419,customer828@gmail.com,electronic city,560100,SRC01279,1,POS,SRC01279,False
+GCR00855,raghav doctor,9650820221,customer829@gmail.com,whitefield,560066,SRC01280,3,"ECOM, POS","SRC01280, SRC01281, SRC01282",False
+GCR00856,dakshesh raval,9363520740,customer830@gmail.com,hsr layout,560102,SRC01283,2,POS,"SRC01283, SRC01284",False
+GCR00857,atharv tank,9243085831,customer831@gmail.com,koramangala,560034,SRC01285,1,ECOM,SRC01285,False
+GCR00858,omya ravel,9551263321,customer832@gmail.com,electronic city,560100,SRC01286,1,ECOM,SRC01286,False
+GCR00859,ranveer oza,9665410878,customer833@gmail.com,hsr layout,560102,SRC01287,3,"AGGREGATOR, CRM, ECOM","SRC01287, SRC01288, SRC01289",False
+GCR00860,vamakshi parmer,9883065825,customer834@gmail.com,electronic city,560100,SRC01290,1,ECOM,SRC01290,False
+GCR00861,pratyush memon,9829339614,customer835@gmail.com,electronic city,560100,SRC01291,1,ECOM,SRC01291,False
+GCR00862,aarna goswami,9886899335,customer836@gmail.com,whitefield,560066,SRC01292,1,POS,SRC01292,False
+GCR00863,gaurav kapadia,9214804078,customer837@gmail.com,electronic city,560100,SRC01293,2,"CRM, ECOM","SRC01293, SRC01294",False
+GCR00864,osha narula,9988297609,customer838@gmail.com,bellandur,560103,SRC01295,2,ECOM,"SRC01295, SRC01296",False
+GCR00865,ubika dalal,9028552747,customer839@gmail.com,whitefield,560066,SRC01297,1,POS,SRC01297,False
+GCR00866,urmi hayer,9604849500,customer840@gmail.com,electronic city,560100,SRC01298,1,AGGREGATOR,SRC01298,False
+GCR00867,chanchal sachdev,9802824068,customer841@gmail.com,marathahalli,560037,SRC01299,1,ECOM,SRC01299,False
+GCR00868,laksh iyer,9772038539,customer842@gmail.com,whitefield,560066,SRC01300,2,CRM,"SRC01300, SRC01301",False
+GCR00869,luke mutti,9144328745,customer843@gmail.com,btm layout,560076,SRC01302,3,"CRM, ECOM","SRC01302, SRC01303, SRC01304",False
+GCR00870,faris sura,9833478105,customer844@gmail.com,whitefield,560066,SRC01305,2,"CRM, POS","SRC01305, SRC01306",False
+GCR00871,dhriti bhardwaj,9859783889,customer845@gmail.com,koramangala,560034,SRC01307,1,POS,SRC01307,False
+GCR00872,shaurya ganguly,9259767438,customer846@gmail.com,btm layout,560076,SRC01308,2,CRM,"SRC01308, SRC01309",False
+GCR00873,vrishti chakrabarti,9234716488,customer847@gmail.com,hsr layout,560102,SRC01310,1,ECOM,SRC01310,False
+GCR00874,pushti raval,9109248508,customer848@gmail.com,koramangala,560034,SRC01311,1,POS,SRC01311,False
+GCR00875,leela agrawal,9117029434,customer849@gmail.com,electronic city,560100,SRC01312,2,ECOM,"SRC01312, SRC01313",False
+GCR00876,kashvi atwal,9245460403,customer850@gmail.com,koramangala,560034,SRC01314,1,ECOM,SRC01314,False
+GCR00877,andrew agrawal,9774589693,customer851@gmail.com,bellandur,560103,SRC01315,1,AGGREGATOR,SRC01315,False
+GCR00878,upkaar padmanabhan,9507794729,customer852@gmail.com,koramangala,560034,SRC01316,2,"AGGREGATOR, CRM","SRC01316, SRC01317",False
+GCR00879,leela thakur,9240187945,customer853@gmail.com,bellandur,560103,SRC01318,2,"CRM, ECOM","SRC01318, SRC01319",False
+GCR00880,dhruv bath,9215148064,customer854@gmail.com,whitefield,560066,SRC01320,2,"AGGREGATOR, CRM","SRC01320, SRC01321",False
+GCR00881,tamanna venkatesh,9407897013,customer855@gmail.com,bellandur,560103,SRC01322,1,POS,SRC01322,False
+GCR00882,radha desai,9117954360,customer856@gmail.com,btm layout,560076,SRC01323,1,AGGREGATOR,SRC01323,False
+GCR00883,jagrati guha,9425402934,customer857@gmail.com,hsr layout,560102,SRC01324,2,"ECOM, POS","SRC01324, SRC01325",False
+GCR00884,anirudh kari,9156493207,customer858@gmail.com,whitefield,560066,SRC01326,1,ECOM,SRC01326,False
+GCR00885,siddharth bains,9521170071,customer859@gmail.com,electronic city,560100,SRC01327,1,POS,SRC01327,False
+GCR00886,jatin peri,9819881440,customer860@gmail.com,marathahalli,560037,SRC01328,1,POS,SRC01328,False
+GCR00887,keya kumer,9681749016,customer861@gmal.com,marathahalli,560037,SRC01329,1,ECOM,SRC01329,False
+GCR00888,chanakya chokshi,9470331734,customer862@gmail.com,hsr layout,560102,SRC01330,1,AGGREGATOR,SRC01330,False
+GCR00889,chanakya dalia,9671527400,customer863@gmail.com,indiranagar,560038,SRC01331,1,ECOM,SRC01331,False
+GCR00890,jatin krishnan,9226938698,customer864@gmail.com,bellandur,560103,SRC01332,1,POS,SRC01332,False
+GCR00891,samesh andra,9785565713,customer865@gmail.com,bellandur,560103,SRC01333,1,ECOM,SRC01333,False
+GCR00892,zinal madan,9698529321,customer866@gmail.com,electronic city,560100,SRC01334,1,POS,SRC01334,False
+GCR00893,omya cheema,9256167861,customer867@gmail.com,btm layout,560076,SRC01335,1,ECOM,SRC01335,False
+GCR00894,barkha comar,9751786278,customer868@gmail.com,whitefield,560066,SRC01336,1,CRM,SRC01336,False
+GCR00895,rushil iyengar,9379432013,customer869@gmail.com,marathahalli,560037,SRC01337,2,POS,"SRC01337, SRC01338",False
+GCR00896,ishita rout,9824958542,customer870@gmail.com,marathahalli,560037,SRC01339,1,CRM,SRC01339,False
+GCR00897,watika johal,9431179001,customer871@gmail.com,electronic city,560100,SRC01340,2,"AGGREGATOR, ECOM","SRC01340, SRC01341",False
+GCR00898,ganga keer,9285036242,customer872@gmail.com,electronic city,560100,SRC01342,1,CRM,SRC01342,False
+GCR00899,indrajit tak,9153288269,customer873@gmail.com,indiranagar,560038,SRC01343,2,"AGGREGATOR, ECOM","SRC01343, SRC01344",False
+GCR00900,yasti borde,9124268920,customer874@gmail.com,electronic city,560100,SRC01345,1,ECOM,SRC01345,False
+GCR00901,aahana kashyap,9210747363,customer875@gmail.com,electronic city,560100,SRC01346,1,AGGREGATOR,SRC01346,False
+GCR00902,aishani shetty,9753468637,customer876@gmail.com,marathahalli,560037,SRC01347,2,POS,"SRC01347, SRC01348",False
+GCR00903,balveer mannan,9232783896,customer877@gmail.com,hsr layout,560102,SRC01349,1,POS,SRC01349,False
+GCR00904,pooja dalia,9333479022,customer878@gmail.com,btm layout,560076,SRC01350,1,AGGREGATOR,SRC01350,False
+GCR00905,aditya devi,9186588937,customer879@gmail.com,indiranagar,560038,SRC01351,3,"AGGREGATOR, CRM, ECOM","SRC01351, SRC01352, SRC01353",False
+GCR00906,falguni parmar,9252114814,customer880@gmail.com,whitefield,560066,SRC01354,2,POS,"SRC01354, SRC01355",False
+GCR00907,girik pradhan,9865788724,customer881@gmail.com,marathahalli,560037,SRC01356,2,"CRM, ECOM","SRC01356, SRC01357",False
+GCR00908,ishaan rattan,9817018114,customer882@gmail.com,btm layout,560076,SRC01358,1,ECOM,SRC01358,False
+GCR00909,anita rajan,9208750501,customer883@gmail.com,koramangala,560034,SRC01359,2,"AGGREGATOR, POS","SRC01359, SRC01360",False
+GCR00910,oviya ganesan,9263744771,customer884@gmail.com,koramangala,560034,SRC01361,1,CRM,SRC01361,False
+GCR00911,nathaniel chawla,9047635459,customer885@gmail.com,btm layout,560076,SRC01362,1,POS,SRC01362,False
+GCR00912,raksha golla,9545482532,customer886@gmail.com,marathahalli,560037,SRC01363,3,"AGGREGATOR, ECOM, POS","SRC01363, SRC01364, SRC01365",False
+GCR00913,ayush de,9331046187,customer887@gmail.com,whitefield,560066,SRC01366,2,"ECOM, POS","SRC01366, SRC01367",False
+GCR00914,isaiah sabharwal,9199237321,customer888@gmail.com,koramangala,560034,SRC01368,1,CRM,SRC01368,False
+GCR00915,advika murthy,9204364535,customer889@gmail.com,bellandur,560103,SRC01369,1,AGGREGATOR,SRC01369,False
+GCR00916,hamsini venkataraman,9319191720,customer890@gmail.com,hsr layout,560102,SRC01370,1,CRM,SRC01370,False
+GCR00917,rachita kothari,9436333858,customer891@gmail.com,bellandur,560103,SRC01371,1,ECOM,SRC01371,False
+GCR00918,manthan bhagat,9918377617,customer892@gmail.com,hsr layout,560102,SRC01372,1,ECOM,SRC01372,False
+GCR00919,yashasvi singh,9303915481,customer893@gmail.com,electronic city,560100,SRC01373,3,"ECOM, POS","SRC01373, SRC01374, SRC01375",False
+GCR00920,falan swamy,9107729161,customer894@gmail.com,bellandur,560103,SRC01376,2,"CRM, ECOM","SRC01376, SRC01377",False
+GCR00921,arunima bedi,9925883656,customer895@gmail.com,electronic city,560100,SRC01378,1,CRM,SRC01378,False
+GCR00922,neha keer,9842939905,customer896@gmal.com,electronic city,560100,SRC01379,1,POS,SRC01379,False
+GCR00923,sara chakrabarti,9829410537,customer897@gmail.com,marathahalli,560037,SRC01380,2,"CRM, POS","SRC01380, SRC01381",False
+GCR00924,diya dani,9014903848,customer898@gmail.com,whitefield,560066,SRC01382,3,ECOM,"SRC01382, SRC01383, SRC01384",False
+GCR00925,harshil raval,9333499324,customer899@gmail.com,hsr layout,560102,SRC01385,1,ECOM,SRC01385,False
+GCR00926,gavin modi,9355810714,customer900@gmail.com,indiranagar,560038,SRC01386,1,AGGREGATOR,SRC01386,False
+GCR00927,tanmayi om,9402869660,customer901@gmail.com,whitefield,560066,SRC01387,2,"ECOM, POS","SRC01387, SRC01388",False
+GCR00928,udant sha,9059681139,customer902@gmail.com,indiranagar,560038,SRC01389,1,ECOM,SRC01389,False
+GCR00929,januja sethi,9820626606,customer903@gmail.com,electronic city,560100,SRC01390,3,POS,"SRC01390, SRC01391, SRC01392",False
+GCR00930,aarnav om,9668352748,customer904@gmail.com,hsr layout,560102,SRC01393,3,"AGGREGATOR, CRM, POS","SRC01393, SRC01394, SRC01395",False
+GCR00931,kashvi cherian,9211051141,customer905@gmail.com,indiranagar,560038,SRC01396,1,CRM,SRC01396,False
+GCR00932,waida dey,9574169559,customer906@gmail.com,hsr layout,560102,SRC01397,1,POS,SRC01397,False
+GCR00933,hredhaan kumar,9110082146,customer907@gmail.com,marathahalli,560037,SRC01398,3,"AGGREGATOR, ECOM, POS","SRC01398, SRC01399, SRC01400",False
+GCR00934,jai ramaswamy,9877697818,customer908@gmail.com,whitefield,560066,SRC01401,1,ECOM,SRC01401,False
+GCR00935,hamsini chokshi,9491826997,customer909@gmail.com,marathahalli,560037,SRC01402,2,"AGGREGATOR, ECOM","SRC01402, SRC01403",False
+GCR00936,jatin seshadri,9783048523,customer910@gmail.com,electronic city,560100,SRC01404,1,POS,SRC01404,False
+GCR00937,wishi agrawal,9498475570,customer911@gmail.com,btm layout,560076,SRC01405,1,AGGREGATOR,SRC01405,False
+GCR00938,rachita subramanian,9489962354,customer912@gmail.com,electronic city,560100,SRC01406,1,POS,SRC01406,False
+GCR00939,oscar dave,9302282000,customer913@gmail.com,electronic city,560100,SRC01407,1,CRM,SRC01407,False
+GCR00940,yamini rajagopalan,9597636092,customer914@gmail.com,electronic city,560100,SRC01408,2,AGGREGATOR,"SRC01408, SRC01409",False
+GCR00941,anusha rao,9535260690,customer915@gmail.com,whitefield,560066,SRC01410,1,CRM,SRC01410,False
+GCR00942,sneha deol,9649210935,customer916@gmail.com,indiranagar,560038,SRC01411,1,AGGREGATOR,SRC01411,False
+GCR00943,dipta kalla,9802779914,customer917@gmail.com,indiranagar,560038,SRC01412,2,ECOM,"SRC01412, SRC01413",False
+GCR00944,hemani deo,9467301852,customer918@gmail.com,koramangala,560034,SRC01414,3,"CRM, POS","SRC01414, SRC01415, SRC01416",False
+GCR00945,yahvi naidu,9135619733,customer919@gmail.com,marathahalli,560037,SRC01417,1,AGGREGATOR,SRC01417,False
+GCR00946,varsha sahni,9216770926,customer920@gmail.com,bellandur,560103,SRC01418,1,ECOM,SRC01418,False
+GCR00947,pahal arya,9338015063,customer921@gmail.com,btm layout,560076,SRC01419,2,"CRM, ECOM","SRC01419, SRC01420",False
+GCR00948,lakshmi dhillon,9808551149,customer922@gmail.com,btm layout,560076,SRC01421,2,AGGREGATOR,"SRC01421, SRC01422",False
+GCR00949,ryan loke,9254019696,customer923@gmail.com,marathahalli,560037,SRC01423,1,CRM,SRC01423,False
+GCR00950,bhavini krishna,9899347402,customer924@gmail.com,whitefield,560066,SRC01424,1,CRM,SRC01424,False
+GCR00951,chakrika jani,9302381282,customer925@gmail.com,electronic city,560100,SRC01425,2,"AGGREGATOR, POS","SRC01425, SRC01426",False
+GCR00952,jagrati sethi,9961493803,customer926@gmail.com,koramangala,560034,SRC01427,1,POS,SRC01427,False
+GCR00953,lopa khanna,9951443525,customer927@gmail.com,hsr layout,560102,SRC01428,2,"AGGREGATOR, POS","SRC01428, SRC01429",False
+GCR00954,champak raj,9197184717,customer928@gmail.com,hsr layout,560102,SRC01430,3,"AGGREGATOR, CRM, POS","SRC01430, SRC01431, SRC01432",False
+GCR00955,chatura arya,9578424638,customer929@gmail.com,electronic city,560100,SRC01433,3,POS,"SRC01433, SRC01434, SRC01435",False
+GCR00956,saanvi kar,9945268726,customer930@gmail.com,koramangala,560034,SRC01436,1,POS,SRC01436,False
+GCR00957,ronith hari,9765859272,customer931@gmail.com,hsr layout,560102,SRC01437,1,POS,SRC01437,False
+GCR00958,falan grover,9129567801,customer932@gmail.com,hsr layout,560102,SRC01438,1,CRM,SRC01438,False
+GCR00959,krishna baria,9778346642,customer933@gmail.com,whitefield,560066,SRC01439,2,"AGGREGATOR, POS","SRC01439, SRC01440",False
+GCR00960,kalpit dyal,9169242004,customer934@gmail.com,koramangala,560034,SRC01441,2,"AGGREGATOR, CRM","SRC01441, SRC01442",False
+GCR00961,abdul narayanan,9212217470,customer935@gmail.com,bellandur,560103,SRC01443,1,POS,SRC01443,False
+GCR00962,balveer dube,9462431290,customer936@gmail.com,hsr layout,560102,SRC01444,1,CRM,SRC01444,False
+GCR00963,charvi swaminathan,9956123208,customer937@gmail.com,electronic city,560100,SRC01445,2,"ECOM, POS","SRC01445, SRC01446",False
+GCR00964,elijah nadkarni,9582287656,customer938@gmail.com,whitefield,560066,SRC01447,2,POS,"SRC01447, SRC01448",False
+GCR00965,ekansh tiwari,9936550113,customer939@gmail.com,marathahalli,560037,SRC01449,2,"ECOM, POS","SRC01449, SRC01450",False
+GCR00966,george palla,9669533683,customer940@gmail.com,btm layout,560076,SRC01451,1,CRM,SRC01451,False
+GCR00967,garima narula,9544561828,customer941@gmail.com,hsr layout,560102,SRC01452,4,"AGGREGATOR, ECOM, POS","SRC01452, SRC01453, SRC01454, SRC01455",False
+GCR00968,vaishnavi andra,9195722300,,marathahalli,560037,SRC01456,1,CRM,SRC01456,False
+GCR00969,sanaya khosla,9809602579,customer943@gmail.com,hsr layout,560102,SRC01457,1,AGGREGATOR,SRC01457,False
+GCR00970,balveer nagi,9566088243,customer944@gmail.com,indiranagar,560038,SRC01458,1,CRM,SRC01458,False
+GCR00971,libni kunda,9069751795,customer945@gmail.com,electronic city,560100,SRC01459,1,POS,SRC01459,False
+GCR00972,aryan varughese,9201812046,customer946@gmail.com,koramangala,560034,SRC01460,1,ECOM,SRC01460,False
+GCR00973,yoshita trivedi,9682610940,customer947@gmail.com,btm layout,560076,SRC01461,1,AGGREGATOR,SRC01461,False
+GCR00974,chaman hans,9172112825,customer948@gmail.com,btm layout,560076,SRC01462,1,CRM,SRC01462,False
+GCR00975,gopal ganesh,9946722277,customer949@gmail.com,koramangala,560034,SRC01463,1,AGGREGATOR,SRC01463,False
+GCR00976,dominic kade,9359816927,customer950@gmail.com,indiranagar,560038,SRC01464,1,POS,SRC01464,False
+GCR00977,panini chawla,9957155219,customer951@gmail.com,indiranagar,560038,SRC01465,2,"ECOM, POS","SRC01465, SRC01466",False
+GCR00978,ekbal dube,9502580481,customer952@gmail.com,hsr layout,560102,SRC01467,1,AGGREGATOR,SRC01467,False
+GCR00979,baljiwan chahal,9075731280,customer953@gmail.com,koramangala,560034,SRC01468,1,AGGREGATOR,SRC01468,False
+GCR00980,zayan bobal,9017606484,customer954@gmail.com,btm layout,560076,SRC01469,1,CRM,SRC01469,False
+GCR00981,aarna reddy,9936752215,customer955@gmail.com,whitefield,560066,SRC01470,2,"ECOM, POS","SRC01470, SRC01472",True
+GCR00982,aarna reddy,,customer955@gmail.com,whitefield,560066,SRC01471,1,CRM,SRC01471,True
+GCR00983,rachita mutti,9490175734,customer956@gmail.com,marathahalli,560037,SRC01473,1,ECOM,SRC01473,False
+GCR00984,abeer bhatnagar,9502233355,customer957@gmail.com,marathahalli,560037,SRC01474,2,"CRM, ECOM","SRC01474, SRC01475",False
+GCR00985,elijah parmar,9475930315,customer958@gmail.com,koramangala,560034,SRC01476,1,CRM,SRC01476,False
+GCR00986,bimala mitra,9024856706,customer959@gmail.com,whitefield,560066,SRC01477,2,ECOM,"SRC01477, SRC01478",False
+GCR00987,raksha raj,9201381550,customer960@gmail.com,electronic city,560100,SRC01479,1,POS,SRC01479,False
+GCR00988,urvi dugar,9821716326,customer961@gmail.com,whitefield,560066,SRC01480,1,AGGREGATOR,SRC01480,False
+GCR00989,mahika merchant,9566320871,customer962@gmail.com,marathahalli,560037,SRC01481,1,POS,SRC01481,False
+GCR00990,chanchal prakash,9924039619,customer963@gmail.com,btm layout,560076,SRC01482,2,"CRM, POS","SRC01482, SRC01484",True
+GCR00991,chanchal prakash,9924039619,,btm layout,560076,SRC01483,1,AGGREGATOR,SRC01483,True
+GCR00992,lohit dasgupta,9426362990,customer964@gmail.com,indiranagar,560038,SRC01485,1,POS,SRC01485,False
+GCR00993,frederick mody,9422585977,customer965@gmail.com,btm layout,560076,SRC01486,1,POS,SRC01486,False
+GCR00994,siddharth sachar,9394806060,,electronic city,560100,SRC01487,1,ECOM,SRC01487,True
+GCR00995,siddharth sachar,9394806060,customer966@gmail.com,electronic city,560100,SRC01488,2,"ECOM, POS","SRC01488, SRC01489",True
+GCR00996,naveen gour,9273823732,customer967@gmail.com,whitefield,560066,SRC01490,1,ECOM,SRC01490,False
+GCR00997,rishi contractor,9744810920,customer968@gmail.com,hsr layout,560102,SRC01491,2,"CRM, POS","SRC01491, SRC01492",False
+GCR00998,triya bora,9432887996,customer969@gmail.com,bellandur,560103,SRC01493,2,POS,"SRC01493, SRC01494",True
+GCR00999,triya bora,,customer969@gmail.com,bellandur,560103,SRC01495,1,POS,SRC01495,True
+GCR01000,zashil chaudhari,9454588018,customer970@gmail.com,koramangala,560034,SRC01496,2,"CRM, POS","SRC01496, SRC01497",False
+GCR01001,ganga parikh,9711592347,customer971@gmail.com,electronic city,560100,SRC01498,1,AGGREGATOR,SRC01498,False
+GCR01002,harish mane,9986363806,customer972@gmail.com,indiranagar,560038,SRC01499,2,ECOM,"SRC01499, SRC01500",False
+GCR01003,eesha sunder,9523485741,customer973@gmail.com,whitefield,560066,SRC01501,1,ECOM,SRC01501,False
+GCR01004,michael patla,9223020771,customer974@gmail.com,marathahalli,560037,SRC01502,2,"ECOM, POS","SRC01502, SRC01503",False
+GCR01005,om agrawal,9734347061,customer975@gmail.com,whitefield,560066,SRC01504,1,ECOM,SRC01504,False
+GCR01006,rajata malhotra,9980833687,customer976@gmail.com,marathahalli,560037,SRC01505,1,AGGREGATOR,SRC01505,False
+GCR01007,garima srinivasan,9370128385,customer977@gmail.com,whitefield,560066,SRC01506,1,AGGREGATOR,SRC01506,False
+GCR01008,dalaja sur,9647612527,customer978@gmail.com,koramangala,560034,SRC01507,1,ECOM,SRC01507,False
+GCR01009,finn mand,9805412465,customer979@gmail.com,whitefield,560066,SRC01508,1,ECOM,SRC01508,False
+GCR01010,ronith lall,9237064660,customer980@gmail.com,btm layout,560076,SRC01509,2,"ECOM, POS","SRC01509, SRC01510",False
+GCR01011,faqid bahl,9210995177,customer981@gmail.com,marathahalli,560037,SRC01511,3,"AGGREGATOR, POS","SRC01511, SRC01512, SRC01513",False
+GCR01012,nidhi kala,9867767805,customer982@gmail.com,whitefield,560066,SRC01514,1,AGGREGATOR,SRC01514,False
+GCR01013,urmi dixit,9651527857,customer983@gmail.com,hsr layout,560102,SRC01515,2,ECOM,"SRC01515, SRC01516",False
+GCR01014,bina desai,9178219459,customer984@gmal.com,marathahalli,560037,SRC01517,1,AGGREGATOR,SRC01517,False
+GCR01015,mekhala patla,9164486125,customer985@gmail.com,hsr layout,560102,SRC01518,1,POS,SRC01518,False
+GCR01016,noah varkey,9663291878,customer986@gmail.com,electronic city,560100,SRC01519,3,"CRM, POS","SRC01519, SRC01520, SRC01521",False
+GCR01017,praneel dhingra,9811663581,customer987@gmail.com,btm layout,560076,SRC01522,1,AGGREGATOR,SRC01522,False
+GCR01018,jagrati baria,9605536925,customer988@gmail.com,marathahalli,560037,SRC01523,1,POS,SRC01523,False
+GCR01019,vincent bhatnagar,9833918731,customer989@gmail.com,electronic city,560100,SRC01524,4,"AGGREGATOR, ECOM, POS","SRC01524, SRC01525, SRC01526, SRC01527",False
+GCR01020,brijesh jhaveri,9881706569,customer990@gmail.com,marathahalli,560037,SRC01528,2,"AGGREGATOR, ECOM","SRC01528, SRC01529",False
+GCR01021,lipika singh,9875068398,customer991@gmail.com,koramangala,560034,SRC01530,3,"ECOM, POS","SRC01530, SRC01531, SRC01532",False
+GCR01022,balveer naik,9622683478,customer992@gmail.com,hsr layout,560102,SRC01533,2,"AGGREGATOR, POS","SRC01533, SRC01534",False
+GCR01023,adya ghosh,9603628453,customer993@gmail.com,koramangala,560034,SRC01535,3,"AGGREGATOR, ECOM","SRC01535, SRC01536, SRC01537",False
+GCR01024,jasmit brahmbhatt,9741107746,customer994@gmail.com,bellandur,560103,SRC01538,2,AGGREGATOR,"SRC01538, SRC01539",False
+GCR01025,udant varty,9590709629,customer995@gmail.com,hsr layout,560102,SRC01540,4,"CRM, POS","SRC01540, SRC01541, SRC01542, SRC01543",False
+GCR01026,vidhi subramaniam,9019392944,customer996@gmail.com,indiranagar,560038,SRC01544,2,ECOM,"SRC01544, SRC01545",False
+GCR01027,yachana dewan,9881160172,customer997@gmail.com,btm layout,560076,SRC01546,1,POS,SRC01546,False
+GCR01028,faraj varkey,9593148535,customer998@gmail.com,whitefield,560066,SRC01547,2,"ECOM, POS","SRC01547, SRC01548",False
+GCR01029,mason grover,9135902922,customer999@gmail.com,electronic city,560100,SRC01549,1,ECOM,SRC01549,False
+GCR01030,victor sachdeva,9599745908,customer1000@gmail.com,indiranagar,560038,SRC01550,1,ECOM,SRC01550,False
+GCR01031,vasatika srinivas,,customer1001@gmail.com,bellandur,560103,SRC01551,1,POS,SRC01551,True
+GCR01032,vasatika srinivas,9629453876,customer1001@gmail.com,bellandur,560103,SRC01552,1,CRM,SRC01552,True
+GCR01033,nirja bains,9858816302,customer1002@gmail.com,bellandur,560103,SRC01553,2,"CRM, POS","SRC01553, SRC01554",False
+GCR01034,naveen desai,9491408495,customer1003@gmail.com,whitefield,000000,SRC01555,2,"ECOM, POS","SRC01555, SRC01556",False
+GCR01035,manan bhalla,9316123603,customer1004@gmail.com,btm layout,000000,SRC01557,2,"AGGREGATOR, POS","SRC01557, SRC01558",False
+GCR01036,zansi ravi,9964106905,customer1005@gmail.com,btm layout,560076,SRC01559,2,"CRM, POS","SRC01559, SRC01560",False
+GCR01037,bhanumati chada,9795562657,customer1006@gmail.com,koramangala,560034,SRC01561,1,POS,SRC01561,False
+GCR01038,vasatika garde,9879628477,customer1007@gmail.com,electronic city,560100,SRC01562,2,AGGREGATOR,"SRC01562, SRC01563",True
+GCR01039,vasatika garde,9879628477,customer1007@gmal.com,electronic city,560100,SRC01564,1,ECOM,SRC01564,True
+GCR01040,luke gopal,9268650036,customer1008@gmail.com,bellandur,560103,SRC01565,4,"AGGREGATOR, POS","SRC01565, SRC01566, SRC01567, SRC01568",False
+GCR01041,oliver oommen,9318431760,customer1009@gmail.com,bellandur,560103,SRC01569,1,AGGREGATOR,SRC01569,False
+GCR01042,victor radhakrishnan,9906945316,customer1010@gmail.com,marathahalli,560037,SRC01570,1,AGGREGATOR,SRC01570,False
+GCR01043,amol jain,9815190635,customer1011@gmail.com,marathahalli,560037,SRC01571,3,ECOM,"SRC01571, SRC01572, SRC01573",False
+GCR01044,mason char,9020839366,customer1012@gmail.com,koramangala,560034,SRC01574,1,POS,SRC01574,False
+GCR01045,yahvi dalal,9257332935,customer1013@gmail.com,hsr layout,560102,SRC01575,2,"CRM, POS","SRC01575, SRC01576",False
+GCR01046,aarav sankar,9129678782,customer1014@gmail.com,hsr layout,560102,SRC01577,3,"ECOM, POS","SRC01577, SRC01578, SRC01579",False
+GCR01047,caleb wagle,9426917791,customer1015@gmail.com,btm layout,560076,SRC01580,1,ECOM,SRC01580,False
+GCR01048,lakshmi palla,9458257329,customer1016@gmail.com,indiranagar,560038,SRC01581,1,CRM,SRC01581,False
+GCR01049,pavani desai,9394238367,customer1017@gmail.com,electronic city,560100,SRC01582,2,"CRM, POS","SRC01582, SRC01583",False
+GCR01050,fiyaz mander,9161655914,customer1018@gmail.com,bellandur,560103,SRC01584,1,AGGREGATOR,SRC01584,False
+GCR01051,aarini gulati,9575208233,customer1019@gmail.com,bellandur,560103,SRC01585,1,ECOM,SRC01585,False
+GCR01052,jacob venkatesh,9221624790,customer1020@gmail.com,marathahalli,560037,SRC01586,1,CRM,SRC01586,False
+GCR01053,diya rege,9069188270,customer1021@gmail.com,btm layout,560076,SRC01587,1,AGGREGATOR,SRC01587,False
+GCR01054,pooja kulkarni,9691540714,customer1022@gmail.com,electronic city,560100,SRC01588,2,"ECOM, POS","SRC01588, SRC01589",False
+GCR01055,jasmit majumdar,9858311388,customer1023@gmail.com,marathahalli,560037,SRC01590,1,AGGREGATOR,SRC01590,False
+GCR01056,samar sachdev,9854752817,customer1024@gmail.com,btm layout,560076,SRC01591,1,CRM,SRC01591,False
+GCR01057,praneel prabhakar,9973761199,customer1025@gmail.com,indiranagar,560038,SRC01592,4,"AGGREGATOR, CRM, ECOM","SRC01592, SRC01593, SRC01594, SRC01595",False
+GCR01058,zehaan mohanty,9188083262,customer1026@gmail.com,hsr layout,560102,SRC01596,3,"AGGREGATOR, ECOM, POS","SRC01596, SRC01597, SRC01598",False
+GCR01059,lakshit dani,9800302651,customer1027@gmail.com,indiranagar,560038,SRC01599,1,CRM,SRC01599,False
+GCR01060,neel chaudhry,9853594489,customer1028@gmail.com,hsr layout,560102,SRC01600,2,"AGGREGATOR, ECOM","SRC01600, SRC01601",False
+GCR01061,hamsini ben,9724718979,customer1029@gmail.com,electronic city,560100,SRC01602,1,AGGREGATOR,SRC01602,False
+GCR01062,gavin dhillon,9815871021,customer1030@gmail.com,koramangala,560034,SRC01603,1,ECOM,SRC01603,False
+GCR01063,gaurang bhatt,9300221740,customer1031@gmail.com,whitefield,560066,SRC01604,1,POS,SRC01604,False
+GCR01064,fariq barad,9611342952,customer1032@gmail.com,whitefield,560066,SRC01605,1,AGGREGATOR,SRC01605,False
+GCR01065,bhavini bhandari,9365764857,customer1033@gmail.com,marathahalli,560037,SRC01606,2,"AGGREGATOR, POS","SRC01606, SRC01607",False
+GCR01066,warda sarna,9961424725,customer1034@gmail.com,whitefield,560066,SRC01608,1,ECOM,SRC01608,False
+GCR01067,robert bandi,9155678977,customer1035@gmail.com,indiranagar,560038,SRC01609,1,ECOM,SRC01609,False
+GCR01068,omkaar banik,9216725825,customer1036@gmail.com,electronic city,560100,SRC01610,1,POS,SRC01610,False
+GCR01069,nakul chadha,9467828295,customer1037@gmail.com,electronic city,560100,SRC01611,2,"AGGREGATOR, ECOM","SRC01611, SRC01612",False
+GCR01070,ira rana,9148841100,customer1038@gmail.com,hsr layout,560102,SRC01613,2,"CRM, ECOM","SRC01613, SRC01614",False
+GCR01071,zarna aurora,9727819951,customer1039@gmail.com,koramangala,560034,SRC01615,1,CRM,SRC01615,False
+GCR01072,gautam mane,9378518256,customer1040@gmail.com,bellandur,560103,SRC01616,1,POS,SRC01616,False
+GCR01073,idika malhotra,9667863259,customer1041@gmail.com,koramangala,560034,SRC01617,1,POS,SRC01617,False
+GCR01074,suhani raval,9923057343,customer1042@gmail.com,whitefield,560066,SRC01618,1,ECOM,SRC01618,False
+GCR01075,parth ray,9761997601,customer1043@gmail.com,electronic city,560100,SRC01619,1,POS,SRC01619,False
+GCR01076,yahvi menon,9610442509,customer1044@gmail.com,whitefield,560066,SRC01620,1,ECOM,SRC01620,False
+GCR01077,yochana kurian,,customer1045@gmail.com,indiranagar,560038,SRC01621,1,POS,SRC01621,False
+GCR01078,saanvi purohit,9141117476,customer1046@gmail.com,bellandur,560103,SRC01622,1,ECOM,SRC01622,False
+GCR01079,harinakshi shanker,9054356488,customer1047@gmail.com,indiranagar,560038,SRC01623,2,POS,"SRC01623, SRC01624",False
+GCR01080,vasatika dada,9127661306,customer1048@gmail.com,whitefield,560066,SRC01625,1,CRM,SRC01625,False
+GCR01081,thomas karpe,9185739780,customer1049@gmail.com,koramangala,560034,SRC01626,1,POS,SRC01626,False
+GCR01082,ira varty,9758724119,customer1050@gmail.com,btm layout,560076,SRC01627,1,CRM,SRC01627,False
+GCR01083,yuvraj mani,9392098709,customer1051@gmail.com,koramangala,560034,SRC01628,2,POS,"SRC01628, SRC01629",False
+GCR01084,faqid gokhale,9645216470,customer1052@gmail.com,marathahalli,560037,SRC01630,2,POS,"SRC01630, SRC01631",False
+GCR01085,tejas luthra,9212693288,customer1053@gmail.com,koramangala,560034,SRC01632,3,"AGGREGATOR, CRM, POS","SRC01632, SRC01633, SRC01634",False
+GCR01086,wishi iyengar,9216944963,,electronic city,560100,SRC01635,1,CRM,SRC01635,True
+GCR01087,wishi iyengar,9216944963,customer1054@gmal.com,electronic city,560100,SRC01636,1,POS,SRC01636,True
+GCR01088,alka jhaveri,9469341241,customer1055@gmail.com,electronic city,560100,SRC01637,2,"CRM, POS","SRC01637, SRC01638",False
+GCR01089,ishani dugal,9157750097,customer1056@gmail.com,hsr layout,560102,SRC01639,1,AGGREGATOR,SRC01639,False
+GCR01090,farhan tailor,9294400073,customer1057@gmail.com,indiranagar,560038,SRC01640,2,"AGGREGATOR, POS","SRC01640, SRC01641",False
+GCR01091,vasatika prabhu,9974104242,customer1058@gmail.com,indiranagar,560038,SRC01642,1,POS,SRC01642,False
+GCR01092,anvi swaminathan,9994141104,customer1059@gmail.com,btm layout,560076,SRC01643,2,"AGGREGATOR, ECOM","SRC01643, SRC01645",True
+GCR01093,anvi swaminathan,,customer1059@gmail.com,btm layout,560076,SRC01644,1,POS,SRC01644,True
+GCR01094,mitali kapadia,9442010168,customer1060@gmail.com,hsr layout,560102,SRC01646,1,ECOM,SRC01646,False
+GCR01095,chatura vora,9894243805,customer1061@gmail.com,hsr layout,560102,SRC01647,1,CRM,SRC01647,False
+GCR01096,bachittar thakkar,9094433577,customer1062@gmail.com,koramangala,560034,SRC01648,3,"AGGREGATOR, ECOM, POS","SRC01648, SRC01649, SRC01650",False
+GCR01097,tanvi dara,9120655907,customer1063@gmail.com,electronic city,560100,SRC01651,4,"AGGREGATOR, CRM","SRC01651, SRC01652, SRC01653, SRC01654",False
+GCR01098,diya anand,9290706582,customer1064@gmail.com,bellandur,560103,SRC01655,1,CRM,SRC01655,False
+GCR01099,ladli chaudhuri,9615683524,customer1065@gmail.com,marathahalli,560037,SRC01656,3,"CRM, ECOM, POS","SRC01656, SRC01657, SRC01658",False
+GCR01100,rachit lall,9494528742,customer1066@gmail.com,electronic city,560100,SRC01659,2,"CRM, ECOM","SRC01659, SRC01660",False
+GCR01101,hemal pau,9808288912,customer1067@gmail.com,koramangala,560034,SRC01661,1,CRM,SRC01661,False
+GCR01102,shivansh saini,9148666628,customer1068@gmail.com,indiranagar,560038,SRC01662,1,POS,SRC01662,False
+GCR01103,janya rattan,9980408552,customer1069@gmail.com,koramangala,560034,SRC01663,1,AGGREGATOR,SRC01663,False
+GCR01104,karan karnik,9317483595,customer1070@gmail.com,bellandur,560103,SRC01664,1,POS,SRC01664,False
+GCR01105,warinder sankaran,9950054368,customer1071@gmail.com,whitefield,560066,SRC01665,1,POS,SRC01665,False
+GCR01106,madhav doctor,9247695482,customer1072@gmail.com,whitefield,560066,SRC01666,1,AGGREGATOR,SRC01666,False
+GCR01107,patrick sama,9475994625,customer1073@gmail.com,hsr layout,560102,SRC01667,3,"CRM, ECOM, POS","SRC01667, SRC01668, SRC01669",False
+GCR01108,vidhi mital,9743086128,customer1074@gmail.com,hsr layout,560102,SRC01670,2,ECOM,"SRC01670, SRC01671",False
+GCR01109,mitali chaudhary,9195866168,customer1075@gmail.com,marathahalli,560037,SRC01672,1,AGGREGATOR,SRC01672,False
+GCR01110,tanveer kumar,9579425141,customer1076@gmail.com,btm layout,560076,SRC01673,3,AGGREGATOR,"SRC01673, SRC01674, SRC01675",False
+GCR01111,shivani natt,9195262509,customer1077@gmail.com,hsr layout,560102,SRC01676,1,AGGREGATOR,SRC01676,False
+GCR01112,aarini padmanabhan,9681249745,customer1078@gmail.com,marathahalli,560037,SRC01677,1,AGGREGATOR,SRC01677,False
+GCR01113,indali issac,9228577375,customer1079@gmail.com,whitefield,560066,SRC01678,1,ECOM,SRC01678,False
+GCR01114,bhavani pant,9244012935,customer1080@gmail.com,marathahalli,560037,SRC01679,1,AGGREGATOR,SRC01679,False
+GCR01115,sanya brar,9397426468,customer1081@gmail.com,electronic city,560100,SRC01680,2,"AGGREGATOR, CRM","SRC01680, SRC01681",False
+GCR01116,ubika dhillon,9407497712,customer1082@gmail.com,koramangala,560034,SRC01682,1,CRM,SRC01682,False
+GCR01117,oviya ravel,9450025978,customer1083@gmail.com,whitefield,560066,SRC01683,1,ECOM,SRC01683,False
+GCR01118,fariq edwin,9565829364,customer1084@gmail.com,marathahalli,560037,SRC01684,1,AGGREGATOR,SRC01684,False
+GCR01119,edhitha manne,9359801151,customer1085@gmail.com,bellandur,560103,SRC01685,1,POS,SRC01685,False
+GCR01120,anika saxena,9801447257,customer1086@gmail.com,marathahalli,560037,SRC01686,1,POS,SRC01686,False
+GCR01121,shravya sachdev,9296153530,customer1087@gmail.com,koramangala,560034,SRC01687,1,POS,SRC01687,False
+GCR01122,jeremiah keer,9292099629,customer1088@gmail.com,marathahalli,560037,SRC01688,1,CRM,SRC01688,False
+GCR01123,shivansh ganesan,9072073437,customer1089@gmail.com,btm layout,560076,SRC01689,1,AGGREGATOR,SRC01689,False
+GCR01124,devansh solanki,9733278018,customer1090@gmail.com,btm layout,560076,SRC01690,2,"AGGREGATOR, ECOM","SRC01690, SRC01691",False
+GCR01125,mekhala viswanathan,9781470336,customer1091@gmail.com,hsr layout,560102,SRC01692,2,"AGGREGATOR, POS","SRC01692, SRC01693",False
+GCR01126,hemang lala,9111297486,customer1092@gmail.com,bellandur,560103,SRC01694,2,"AGGREGATOR, ECOM","SRC01694, SRC01695",False
+GCR01127,madhavi more,9763117039,customer1093@gmail.com,electronic city,560100,SRC01696,3,"AGGREGATOR, POS","SRC01696, SRC01697, SRC01698",False
+GCR01128,saanvi date,9095159445,customer1094@gmail.com,hsr layout,560102,SRC01699,1,ECOM,SRC01699,False
+GCR01129,ayush banerjee,9470849421,customer1095@gmail.com,marathahalli,560037,SRC01700,2,"AGGREGATOR, ECOM","SRC01700, SRC01701",False
+GCR01130,vamakshi sibal,9905274235,customer1096@gmail.com,marathahalli,560037,SRC01702,1,POS,SRC01702,False
+GCR01131,sai deshmukh,9596325315,customer1097@gmail.com,hsr layout,560102,SRC01703,2,CRM,"SRC01703, SRC01704",False
+GCR01132,tanmayi saran,9379064336,customer1098@gmail.com,btm layout,560076,SRC01705,3,"ECOM, POS","SRC01705, SRC01706, SRC01707",False
+GCR01133,idika subramaniam,9191747679,customer1099@gmail.com,indiranagar,560038,SRC01708,1,AGGREGATOR,SRC01708,False
+GCR01134,riya morar,9722674085,customer1100@gmail.com,marathahalli,560037,SRC01709,1,POS,SRC01709,False
+GCR01135,nachiket mitter,9305807982,customer1101@gmail.com,hsr layout,560102,SRC01710,1,POS,SRC01710,False
+GCR01136,hemangini mangat,9358283230,customer1102@gmail.com,indiranagar,560038,SRC01711,1,CRM,SRC01711,False
+GCR01137,vyanjana sood,9455049226,customer1103@gmail.com,btm layout,560076,SRC01712,1,CRM,SRC01712,False
+GCR01138,brinda kashyap,9058864647,customer1104@gmail.com,indiranagar,560038,SRC01713,2,"CRM, ECOM","SRC01713, SRC01714",False
+GCR01139,ranbir sabharwal,9615952536,customer1105@gmail.com,marathahalli,560037,SRC01715,2,AGGREGATOR,"SRC01715, SRC01716",False
+GCR01140,megha krish,9394781862,customer1106@gmail.com,hsr layout,560102,SRC01717,1,ECOM,SRC01717,False
+GCR01141,kritika kannan,9711252452,customer1107@gmail.com,indiranagar,560038,SRC01718,1,POS,SRC01718,False
+GCR01142,wriddhish varughese,9091821897,customer1108@gmail.com,hsr layout,000000,SRC01719,1,POS,SRC01719,False
+GCR01143,bhavani wali,9011100543,customer1109@gmail.com,koramangala,560034,SRC01720,1,ECOM,SRC01720,False
+GCR01144,raghav biswas,9158130078,customer1110@gmail.com,electronic city,560100,SRC01721,1,AGGREGATOR,SRC01721,False
+GCR01145,indrajit shah,9577277513,customer1111@gmail.com,marathahalli,560037,SRC01722,1,CRM,SRC01722,False
+GCR01146,vyanjana guha,9017084138,customer1112@gmail.com,btm layout,560076,SRC01723,1,POS,SRC01723,False
+GCR01147,chandran warrior,9839048320,customer1113@gmail.com,marathahalli,560037,SRC01724,1,AGGREGATOR,SRC01724,False
+GCR01148,baghyawati luthra,9778990433,customer1114@gmail.com,electronic city,560100,SRC01725,1,AGGREGATOR,SRC01725,False
+GCR01149,abhiram kaul,9507745215,customer1115@gmail.com,marathahalli,560037,SRC01726,1,ECOM,SRC01726,False
+GCR01150,wakeeta kalla,9755556156,customer1116@gmail.com,bellandur,560103,SRC01727,1,POS,SRC01727,False
+GCR01151,wishi prabhu,9084385805,customer1117@gmail.com,whitefield,560066,SRC01728,1,CRM,SRC01728,False
+GCR01152,ganga buch,9479495583,customer1118@gmail.com,electronic city,560100,SRC01729,1,POS,SRC01729,False
+GCR01153,daksh lata,9997359142,customer1119@gmail.com,indiranagar,560038,SRC01730,1,CRM,SRC01730,False
+GCR01154,upma golla,9310576107,customer1120@gmail.com,marathahalli,560037,SRC01731,4,"AGGREGATOR, CRM","SRC01731, SRC01732, SRC01733, SRC01734",False
+GCR01155,lakshmi arora,9119354889,customer1121@gmail.com,electronic city,560100,SRC01735,3,"AGGREGATOR, POS","SRC01735, SRC01736, SRC01737",False
+GCR01156,lekha savant,9156380450,customer1122@gmail.com,whitefield,560066,SRC01738,1,POS,SRC01738,False
+GCR01157,rushil sharma,9870703984,customer1123@gmail.com,koramangala,560034,SRC01739,1,ECOM,SRC01739,False
+GCR01158,sathvik solanki,9828959688,customer1124@gmail.com,electronic city,560100,SRC01740,1,ECOM,SRC01740,False
+GCR01159,ekantika dutt,9469512409,customer1125@gmail.com,indiranagar,560038,SRC01741,1,ECOM,SRC01741,False
+GCR01160,jason kulkarni,9403569059,customer1126@gmail.com,whitefield,560066,SRC01742,2,"AGGREGATOR, ECOM","SRC01742, SRC01743",False
+GCR01161,rushil patel,9347039848,customer1127@gmail.com,whitefield,560066,SRC01744,2,"ECOM, POS","SRC01744, SRC01745",False
+GCR01162,isaiah keer,9485604986,customer1128@gmail.com,electronic city,560100,SRC01746,1,POS,SRC01746,False
+GCR01163,alexander ganesh,9267545283,customer1129@gmail.com,electronic city,560100,SRC01747,1,AGGREGATOR,SRC01747,False
+GCR01164,meghana kibe,9479751488,customer1130@gmail.com,indiranagar,560038,SRC01748,1,AGGREGATOR,SRC01748,False
+GCR01165,vaishnavi dubey,9203562142,customer1131@gmail.com,btm layout,560076,SRC01749,1,AGGREGATOR,SRC01749,False
+GCR01166,yuvraj dugar,9394089474,customer1132@gmail.com,hsr layout,560102,SRC01750,3,"CRM, ECOM, POS","SRC01750, SRC01751, SRC01752",False
+GCR01167,darpan bhasin,9593297684,customer1133@gmail.com,whitefield,560066,SRC01753,1,ECOM,SRC01753,False
+GCR01168,hredhaan dass,9344203633,customer1134@gmail.com,marathahalli,560037,SRC01754,1,AGGREGATOR,SRC01754,False
+GCR01169,idika sarna,9700993063,customer1135@gmail.com,koramangala,560034,SRC01755,1,POS,SRC01755,False
+GCR01170,krishna parmar,9001790903,customer1136@gmail.com,electronic city,560100,SRC01756,1,ECOM,SRC01756,False
+GCR01171,balveer sundaram,9616469392,customer1137@gmail.com,indiranagar,560038,SRC01757,1,CRM,SRC01757,False
+GCR01172,vrishti gupta,9619793908,customer1138@gmail.com,koramangala,560034,SRC01758,2,"CRM, POS","SRC01758, SRC01759",False
+GCR01173,ekiya sidhu,9389937654,customer1139@gmail.com,btm layout,560076,SRC01760,3,"AGGREGATOR, CRM, ECOM","SRC01760, SRC01761, SRC01762",False
+GCR01174,ekapad wali,9080411503,customer1140@gmail.com,btm layout,560076,SRC01763,1,POS,SRC01763,False
+GCR01175,adya peri,9092623728,customer1141@gmail.com,indiranagar,560038,SRC01764,1,CRM,SRC01764,False
+GCR01176,qasim bahl,9102069202,customer1142@gmail.com,indiranagar,560038,SRC01765,2,"ECOM, POS","SRC01765, SRC01766",False
+GCR01177,william nagi,9937235130,customer1143@gmail.com,koramangala,560034,SRC01767,1,AGGREGATOR,SRC01767,False
+GCR01178,ranveer viswanathan,9634980574,customer1144@gmail.com,koramangala,560034,SRC01768,1,ECOM,SRC01768,False
+GCR01179,barkha naidu,9618218369,customer1145@gmail.com,hsr layout,560102,SRC01769,1,AGGREGATOR,SRC01769,False
+GCR01180,indrajit char,9438132680,customer1146@gmail.com,hsr layout,560102,SRC01770,1,AGGREGATOR,SRC01770,False
+GCR01181,caleb dayal,9132425665,customer1147@gmail.com,whitefield,560066,SRC01771,1,ECOM,SRC01771,False
+GCR01182,saksham chhabra,9300756880,customer1148@gmail.com,hsr layout,560102,SRC01772,1,ECOM,SRC01772,False
+GCR01183,azad rama,9219032192,customer1149@gmail.com,btm layout,560076,SRC01773,2,"AGGREGATOR, ECOM","SRC01773, SRC01774",False
+GCR01184,chandran peri,9351177332,customer1150@gmail.com,hsr layout,560102,SRC01775,1,AGGREGATOR,SRC01775,False
+GCR01185,agastya joshi,9813504405,customer1151@gmail.com,koramangala,560034,SRC01776,1,POS,SRC01776,False
+GCR01186,upadhriti bhat,9882701716,customer1152@gmail.com,whitefield,560066,SRC01777,2,AGGREGATOR,"SRC01777, SRC01778",False
+GCR01187,jyoti bhardwaj,9597654752,customer1153@gmail.com,btm layout,560076,SRC01779,1,ECOM,SRC01779,False
+GCR01188,banjeet bobal,9549163577,customer1154@gmail.com,btm layout,560076,SRC01780,1,POS,SRC01780,False
+GCR01189,tarak venkataraman,9096194153,customer1155@gmail.com,electronic city,000000,SRC01781,1,AGGREGATOR,SRC01781,False
+GCR01190,lekha gupta,9171056568,customer1156@gmail.com,hsr layout,560102,SRC01782,1,POS,SRC01782,False
+GCR01191,praneel sagar,9224221751,customer1157@gmail.com,marathahalli,560037,SRC01783,2,AGGREGATOR,"SRC01783, SRC01784",False
+GCR01192,tara sane,9677169271,customer1158@gmail.com,whitefield,560066,SRC01785,1,AGGREGATOR,SRC01785,False
+GCR01193,pranit ratti,9396131875,customer1159@gmail.com,marathahalli,560037,SRC01786,1,AGGREGATOR,SRC01786,False
+GCR01194,saanvi pandey,9216837284,customer1160@gmail.com,btm layout,560076,SRC01787,2,POS,"SRC01787, SRC01788",False
+GCR01195,kamya sachar,9100154867,customer1161@gmail.com,bellandur,560103,SRC01789,3,"AGGREGATOR, ECOM, POS","SRC01789, SRC01790, SRC01791",False
+GCR01196,ekiya khosla,9817517287,customer1162@gmail.com,electronic city,560100,SRC01792,2,"CRM, POS","SRC01792, SRC01793",False
+GCR01197,keya kumar,9158214535,customer1163@gmail.com,btm layout,560076,SRC01794,3,"AGGREGATOR, ECOM","SRC01794, SRC01795, SRC01796",False
+GCR01198,sara ranganathan,9980231583,customer1164@gmail.com,koramangala,560034,SRC01797,2,"AGGREGATOR, ECOM","SRC01797, SRC01798",False
+GCR01199,bhavani babu,9309313775,customer1165@gmail.com,btm layout,560076,SRC01799,1,CRM,SRC01799,False
+GCR01200,abeer mital,9118348092,customer1166@gmail.com,marathahalli,560037,SRC01800,1,AGGREGATOR,SRC01800,False
+GCR01201,divya bains,9216869549,customer1167@gmail.com,indiranagar,560038,SRC01801,1,ECOM,SRC01801,False
+GCR01202,yasti dubey,9679765325,customer1168@gmail.com,hsr layout,560102,SRC01802,2,"AGGREGATOR, POS","SRC01802, SRC01803",False
+GCR01203,ishani dugal,9913052228,customer1169@gmail.com,hsr layout,560102,SRC01804,2,"AGGREGATOR, CRM","SRC01804, SRC01805",False
+GCR01204,zaid kaul,9854373479,customer1170@gmail.com,electronic city,560100,SRC01806,1,ECOM,SRC01806,False
+GCR01205,george ratta,9477979931,customer1171@gmail.com,hsr layout,560102,SRC01807,4,"AGGREGATOR, ECOM, POS","SRC01807, SRC01808, SRC01809, SRC01810",False
+GCR01206,faras nair,9923773849,customer1172@gmail.com,whitefield,560066,SRC01811,2,ECOM,"SRC01811, SRC01812",False
+GCR01207,vinaya chandran,9206038695,customer1173@gmail.com,btm layout,560076,SRC01813,1,POS,SRC01813,False
+GCR01208,baljiwan raj,9395381824,customer1174@gmail.com,electronic city,560100,SRC01814,1,POS,SRC01814,False
+GCR01209,gaurika pall,9751118062,customer1175@gmail.com,hsr layout,560102,SRC01815,1,CRM,SRC01815,False
+GCR01210,omaja dara,9833370527,customer1176@gmail.com,hsr layout,560102,SRC01816,2,ECOM,"SRC01816, SRC01817",False
+GCR01211,advay raja,9561989113,customer1177@gmail.com,bellandur,560103,SRC01818,2,POS,"SRC01818, SRC01819",False
+GCR01212,eiravati zacharia,9139284972,customer1178@gmail.com,bellandur,560103,SRC01820,1,CRM,SRC01820,False
+GCR01213,yadavi kant,9198966437,customer1179@gmail.com,whitefield,560066,SRC01821,1,POS,SRC01821,False
+GCR01214,sanaya thaman,9454314196,customer1180@gmail.com,koramangala,560034,SRC01822,1,POS,SRC01822,False
+GCR01215,bimala ramesh,9909366001,customer1181@gmail.com,whitefield,560066,SRC01823,1,CRM,SRC01823,False
+GCR01216,fitan soni,9148146257,customer1182@gmail.com,hsr layout,560102,SRC01824,1,POS,SRC01824,False
+GCR01217,mohini lala,9991163171,customer1183@gmail.com,koramangala,560034,SRC01825,2,"AGGREGATOR, POS","SRC01825, SRC01826",False
+GCR01218,kalpit deshmukh,9737938622,customer1184@gmail.com,whitefield,560066,SRC01827,1,AGGREGATOR,SRC01827,False
+GCR01219,vinaya rana,9615603468,customer1185@gmail.com,hsr layout,560102,SRC01828,2,"AGGREGATOR, ECOM","SRC01828, SRC01829",False
+GCR01220,yatin kibe,9245940090,customer1186@gmail.com,whitefield,560066,SRC01830,1,POS,SRC01830,False
+GCR01221,ekiya chakraborty,9788100133,customer1187@gmail.com,hsr layout,560102,SRC01831,2,CRM,"SRC01831, SRC01832",False
+GCR01222,pallavi pau,9947697524,customer1188@gmail.com,hsr layout,560102,SRC01833,1,AGGREGATOR,SRC01833,False
+GCR01223,hemangini bajwa,9129261995,customer1189@gmail.com,indiranagar,560038,SRC01834,4,"CRM, ECOM, POS","SRC01834, SRC01835, SRC01836, SRC01837",False
+GCR01224,inaya sathe,9939857668,customer1190@gmail.com,whitefield,560066,SRC01838,1,POS,SRC01838,False
+GCR01225,chaitanya kaur,9386926928,customer1191@gmail.com,bellandur,560103,SRC01839,1,POS,SRC01839,False
+GCR01226,nachiket chada,,customer1192@gmail.com,electronic city,560100,SRC01840,1,ECOM,SRC01840,True
+GCR01227,nachiket chada,9526412438,customer1192@gmail.com,electronic city,560100,SRC01841,2,"AGGREGATOR, POS","SRC01841, SRC01842",True
+GCR01228,xavier divan,9062340762,customer1193@gmail.com,bellandur,560103,SRC01843,1,POS,SRC01843,False
+GCR01229,akshay oza,9324320160,customer1194@gmail.com,indiranagar,560038,SRC01844,1,ECOM,SRC01844,False
+GCR01230,dalaja sengupta,9076325653,customer1195@gmail.com,hsr layout,560102,SRC01845,1,ECOM,SRC01845,False
+GCR01231,shaurya yogi,9531401241,customer1196@gmail.com,koramangala,560034,SRC01846,2,"AGGREGATOR, ECOM","SRC01846, SRC01847",False
+GCR01232,vasudha dhaliwal,9161022796,customer1197@gmail.com,bellandur,560103,SRC01848,1,ECOM,SRC01848,False
+GCR01233,krisha vyas,9094048279,customer1198@gmail.com,whitefield,560066,SRC01849,1,AGGREGATOR,SRC01849,False
+GCR01234,darpan mander,9609695453,customer1199@gmail.com,hsr layout,560102,SRC01850,1,CRM,SRC01850,False
+GCR01235,chatresh shroff,9107319676,customer1200@gmail.com,whitefield,560066,SRC01851,1,AGGREGATOR,SRC01851,False
+GCR01236,ekalinga rama,9010874395,customer1201@gmail.com,bellandur,560103,SRC01852,1,ECOM,SRC01852,False
+GCR01237,hritik bahl,9704533644,customer1202@gmail.com,bellandur,560103,SRC01853,2,"ECOM, POS","SRC01853, SRC01854",False
+GCR01238,vihaan rai,9808336080,customer1203@gmail.com,marathahalli,560037,SRC01855,1,ECOM,SRC01855,False
+GCR01239,diya sundaram,9640795694,customer1204@gmail.com,indiranagar,560038,SRC01856,1,AGGREGATOR,SRC01856,False
+GCR01240,quincy issac,9533034031,customer1205@gmail.com,whitefield,560066,SRC01857,2,"ECOM, POS","SRC01857, SRC01858",False
+GCR01241,anthony baral,,customer1206@gmail.com,marathahalli,560037,SRC01859,1,CRM,SRC01859,False
+GCR01242,gauri suri,9629789227,customer1207@gmail.com,indiranagar,560038,SRC01860,1,AGGREGATOR,SRC01860,False
+GCR01243,andrew palan,9562689252,customer1208@gmail.com,electronic city,560100,SRC01861,1,ECOM,SRC01861,False
+GCR01244,chasmum keer,9566510346,customer1209@gmail.com,bellandur,560103,SRC01862,1,CRM,SRC01862,False
+GCR01245,david kurian,9210851614,customer1210@gmail.com,koramangala,560034,SRC01863,1,ECOM,SRC01863,False
+GCR01246,ati kar,9851673458,customer1211@gmail.com,whitefield,560066,SRC01864,1,ECOM,SRC01864,False
+GCR01247,laksh chahal,9024391658,customer1212@gmail.com,whitefield,560066,SRC01865,1,AGGREGATOR,SRC01865,False
+GCR01248,omisha khosla,9728333733,customer1213@gmail.com,btm layout,560076,SRC01866,2,"AGGREGATOR, ECOM","SRC01866, SRC01867",False
+GCR01249,devika narayan,9905207516,customer1214@gmail.com,marathahalli,560037,SRC01868,2,"AGGREGATOR, POS","SRC01868, SRC01869",False
+GCR01250,samuel devi,9095028149,customer1215@gmail.com,whitefield,560066,SRC01870,1,AGGREGATOR,SRC01870,False
+GCR01251,lakshit more,9322213674,customer1216@gmail.com,marathahalli,560037,SRC01871,1,AGGREGATOR,SRC01871,False
+GCR01252,qushi dhillon,9599371835,customer1217@gmail.com,koramangala,560034,SRC01872,2,"CRM, ECOM","SRC01872, SRC01873",False
+GCR01253,eesha bir,9424102315,customer1218@gmail.com,btm layout,560076,SRC01874,1,CRM,SRC01874,False
+GCR01254,qarin nadkarni,9862317777,customer1219@gmail.com,hsr layout,560102,SRC01875,1,CRM,SRC01875,False
+GCR01255,ayushman nagar,9621149282,customer1220@gmail.com,hsr layout,560102,SRC01876,1,POS,SRC01876,False
+GCR01256,nisha mitter,9406644908,customer1221@gmail.com,whitefield,560066,SRC01877,1,POS,SRC01877,False
+GCR01257,max guha,9271620997,customer1222@gmail.com,electronic city,560100,SRC01878,1,AGGREGATOR,SRC01878,False
+GCR01258,atharv loke,9029705497,customer1223@gmail.com,koramangala,560034,SRC01879,1,AGGREGATOR,SRC01879,False
+GCR01259,vincent kashyap,9961034848,customer1224@gmail.com,bellandur,560103,SRC01880,1,ECOM,SRC01880,False
+GCR01260,fariq sood,9321768903,customer1225@gmail.com,hsr layout,560102,SRC01881,1,CRM,SRC01881,False
+GCR01261,kashvi gour,9741591309,customer1226@gmail.com,btm layout,560076,SRC01882,3,"AGGREGATOR, CRM, POS","SRC01882, SRC01883, SRC01884",False
+GCR01262,urvi devan,9797122159,customer1227@gmail.com,whitefield,560066,SRC01885,1,ECOM,SRC01885,False
+GCR01263,bachittar rege,9005906958,customer1228@gmail.com,koramangala,560034,SRC01886,3,"CRM, ECOM, POS","SRC01886, SRC01887, SRC01888",False
+GCR01264,anamika sachar,9846795356,customer1229@gmail.com,electronic city,560100,SRC01889,1,ECOM,SRC01889,False
+GCR01265,samarth bhatti,9781119972,customer1230@gmail.com,bellandur,560103,SRC01890,2,"CRM, ECOM","SRC01890, SRC01891",False
+GCR01266,vrishti nair,9321333856,customer1231@gmail.com,hsr layout,560102,SRC01892,1,POS,SRC01892,False
+GCR01267,prisha ravel,9223883845,customer1232@gmail.com,btm layout,560076,SRC01893,1,ECOM,SRC01893,False
+GCR01268,dhriti ramesh,9018635368,customer1233@gmail.com,hsr layout,560102,SRC01894,2,"CRM, POS","SRC01894, SRC01895",False
+GCR01269,ikbal seth,9693629532,customer1234@gmail.com,whitefield,560066,SRC01896,2,"CRM, ECOM","SRC01896, SRC01897",False
+GCR01270,yatan venkataraman,9319500351,customer1235@gmail.com,whitefield,560066,SRC01898,2,"CRM, ECOM","SRC01898, SRC01899",False
+GCR01271,lila varty,9120997213,customer1236@gmail.com,marathahalli,560037,SRC01900,1,POS,SRC01900,False
+GCR01272,ranveer manne,9471487690,customer1237@gmail.com,marathahalli,560037,SRC01901,1,CRM,SRC01901,False
+GCR01273,bhavika shenoy,9606317258,customer1238@gmail.com,koramangala,560034,SRC01902,1,CRM,SRC01902,False
+GCR01274,chatura varughese,9061191075,customer1239@gmail.com,indiranagar,560038,SRC01903,1,POS,SRC01903,False
+GCR01275,siya chana,9559207135,customer1240@gmail.com,koramangala,560034,SRC01904,2,"AGGREGATOR, CRM","SRC01904, SRC01905",False
+GCR01276,pranit deshmukh,9786035594,customer1241@gmail.com,bellandur,560103,SRC01906,1,AGGREGATOR,SRC01906,False
+GCR01277,shravya bakshi,9796287714,customer1242@gmail.com,whitefield,560066,SRC01907,2,"AGGREGATOR, POS","SRC01907, SRC01908",False
+GCR01278,suhani chana,9119811060,customer1243@gmail.com,whitefield,560066,SRC01909,1,CRM,SRC01909,False
+GCR01279,jatin chand,9717995880,customer1244@gmail.com,bellandur,560103,SRC01910,3,ECOM,"SRC01910, SRC01911, SRC01912",False
+GCR01280,janani chada,9556517024,customer1245@gmail.com,marathahalli,560037,SRC01913,1,POS,SRC01913,False
+GCR01281,yasti dutta,9031135103,customer1246@gmail.com,koramangala,560034,SRC01914,2,POS,"SRC01914, SRC01915",False
+GCR01282,caleb garde,9252795148,customer1247@gmail.com,whitefield,560066,SRC01916,1,ECOM,SRC01916,False
+GCR01283,nicholas dhillon,9454879815,customer1248@gmail.com,hsr layout,560102,SRC01917,1,AGGREGATOR,SRC01917,True
+GCR01284,nicholas dhillon,9454879815,,hsr layout,560102,SRC01918,1,ECOM,SRC01918,True
+GCR01285,oni morar,9249031658,customer1249@gmail.com,marathahalli,560037,SRC01919,1,POS,SRC01919,False
+GCR01286,bhavya golla,9143700151,customer1250@gmail.com,hsr layout,560102,SRC01920,1,POS,SRC01920,False
+GCR01287,samaksh aggarwal,9687284685,customer1251@gmail.com,btm layout,560076,SRC01921,2,"ECOM, POS","SRC01921, SRC01922",False
+GCR01288,advik shanker,9400778169,customer1252@gmail.com,indiranagar,560038,SRC01923,1,POS,SRC01923,False
+GCR01289,abdul tak,9644445194,customer1253@gmail.com,hsr layout,560102,SRC01924,1,CRM,SRC01924,False
+GCR01290,sudiksha rout,9616981339,customer1254@gmail.com,marathahalli,560037,SRC01925,1,AGGREGATOR,SRC01925,False
+GCR01291,yash mall,9638143559,customer1255@gmail.com,btm layout,560076,SRC01926,2,"AGGREGATOR, CRM","SRC01926, SRC01927",False
+GCR01292,chandran goyal,9660421802,customer1256@gmail.com,bellandur,560103,SRC01928,1,POS,SRC01928,False
+GCR01293,balhaar dhillon,9590464555,customer1257@gmail.com,electronic city,560100,SRC01929,1,CRM,SRC01929,False
+GCR01294,garima chahal,9682291653,customer1258@gmail.com,marathahalli,560037,SRC01930,2,"ECOM, POS","SRC01930, SRC01931",False
+GCR01295,pranav edwin,9856275592,customer1259@gmail.com,koramangala,560034,SRC01932,2,"AGGREGATOR, ECOM","SRC01932, SRC01933",False
+GCR01296,tamanna parsa,9066530918,customer1260@gmail.com,koramangala,560034,SRC01934,2,POS,"SRC01934, SRC01935",False
+GCR01297,chandani naidu,9904590528,customer1261@gmail.com,btm layout,560076,SRC01936,2,"ECOM, POS","SRC01936, SRC01937",False
+GCR01298,ekansh sane,9085160465,customer1262@gmail.com,hsr layout,560102,SRC01938,1,AGGREGATOR,SRC01938,False
+GCR01299,brinda sinha,9871392197,customer1263@gmail.com,koramangala,560034,SRC01939,1,CRM,SRC01939,False
+GCR01300,forum vyas,9033618732,customer1264@gmail.com,btm layout,560076,SRC01940,3,"ECOM, POS","SRC01940, SRC01941, SRC01942",False
+GCR01301,shaurya bhardwaj,9571458945,customer1265@gmail.com,bellandur,560103,SRC01943,1,POS,SRC01943,False
+GCR01302,veda mani,9188062360,customer1266@gmail.com,electronic city,560100,SRC01944,1,AGGREGATOR,SRC01944,False
+GCR01303,aashi vora,9150469598,customer1267@gmail.com,btm layout,560076,SRC01945,1,CRM,SRC01945,False
+GCR01304,kai taneja,9371335819,customer1268@gmail.com,whitefield,560066,SRC01946,1,CRM,SRC01946,False
+GCR01305,waida gole,,customer1269@gmail.com,marathahalli,560037,SRC01947,1,AGGREGATOR,SRC01947,False
+GCR01306,bina hari,9324188534,customer1270@gmail.com,indiranagar,560038,SRC01948,1,AGGREGATOR,SRC01948,False
+GCR01307,udyati dalal,9721880736,customer1271@gmail.com,indiranagar,560038,SRC01949,1,CRM,SRC01949,False
+GCR01308,oeshi sachdev,9966417552,customer1272@gmail.com,btm layout,560076,SRC01950,2,"CRM, ECOM","SRC01950, SRC01951",False
+GCR01309,simon apte,9515363734,customer1273@gmail.com,btm layout,560076,SRC01952,1,ECOM,SRC01952,False
+GCR01310,aachal bir,9409563524,customer1274@gmail.com,electronic city,560100,SRC01953,3,"AGGREGATOR, CRM, POS","SRC01953, SRC01954, SRC01955",False
+GCR01311,abeer comar,9631457717,customer1275@gmail.com,bellandur,560103,SRC01956,2,"CRM, ECOM","SRC01956, SRC01957",False
+GCR01312,meghana balakrishnan,9794286025,customer1276@gmail.com,koramangala,560034,SRC01958,1,ECOM,SRC01958,False
+GCR01313,ganga nigam,9548028561,customer1277@gmail.com,koramangala,560034,SRC01959,3,"AGGREGATOR, ECOM","SRC01959, SRC01960, SRC01961",False
+GCR01314,urvi banik,9853151251,customer1278@gmail.com,indiranagar,560038,SRC01962,3,"CRM, ECOM, POS","SRC01962, SRC01963, SRC01964",False
+GCR01315,nachiket sharma,9433697485,customer1279@gmail.com,indiranagar,560038,SRC01965,1,POS,SRC01965,False
+GCR01316,turvi sachdev,9442847431,customer1280@gmail.com,marathahalli,560037,SRC01966,1,POS,SRC01966,False
+GCR01317,chandani mutti,9281623729,customer1281@gmail.com,koramangala,560034,SRC01967,2,"ECOM, POS","SRC01967, SRC01968",False
+GCR01318,sathvik narula,9155455297,customer1282@gmail.com,whitefield,560066,SRC01969,1,POS,SRC01969,False
+GCR01319,dominic dixit,9622637556,customer1283@gmail.com,bellandur,560103,SRC01970,3,"AGGREGATOR, CRM, ECOM","SRC01970, SRC01971, SRC01972",False
+GCR01320,harinakshi prashad,9193746571,customer1284@gmail.com,indiranagar,560038,SRC01973,2,AGGREGATOR,"SRC01973, SRC01974",False
+GCR01321,lopa grover,9145768888,customer1285@gmail.com,electronic city,560100,SRC01975,2,"CRM, POS","SRC01975, SRC01976",False
+GCR01322,divya balay,9849759230,customer1286@gmail.com,electronic city,560100,SRC01977,2,POS,"SRC01977, SRC01978",False
+GCR01323,watika khanna,9719911205,customer1287@gmail.com,btm layout,560076,SRC01979,3,"AGGREGATOR, ECOM, POS","SRC01979, SRC01980, SRC01981",False
+GCR01324,tarak vohra,9569809308,customer1288@gmail.com,whitefield,560066,SRC01982,3,"ECOM, POS","SRC01982, SRC01983, SRC01984",False
+GCR01325,kavya barad,9531895270,customer1289@gmail.com,btm layout,560076,SRC01985,2,"AGGREGATOR, POS","SRC01985, SRC01986",False
+GCR01326,sachi toor,9908313715,customer1290@gmail.com,indiranagar,560038,SRC01987,1,AGGREGATOR,SRC01987,False
+GCR01327,xiti dube,9893631700,customer1291@gmail.com,btm layout,560076,SRC01988,1,ECOM,SRC01988,False
+GCR01328,dayita narang,9038272036,customer1292@gmail.com,bellandur,560103,SRC01989,2,"AGGREGATOR, CRM","SRC01989, SRC01990",False
+GCR01329,zaitra deo,9142374237,customer1293@gmal.com,koramangala,560034,SRC01991,1,AGGREGATOR,SRC01991,True
+GCR01330,zaitra deo,9142374237,customer1293@gmail.com,koramangala,560034,SRC01992,1,POS,SRC01992,True
+GCR01331,tripti ram,9998439426,customer1294@gmail.com,marathahalli,560037,SRC01993,2,"ECOM, POS","SRC01993, SRC01994",False
+GCR01332,aayush mukhopadhyay,9537132966,customer1295@gmail.com,hsr layout,560102,SRC01995,1,ECOM,SRC01995,False
+GCR01333,gauri sibal,9485473092,customer1296@gmail.com,indiranagar,560038,SRC01996,1,ECOM,SRC01996,False
+GCR01334,devika bajaj,9074019496,customer1297@gmail.com,hsr layout,560102,SRC01997,2,"ECOM, POS","SRC01997, SRC01998",False
+GCR01335,shaurya nagi,9803115042,customer1298@gmail.com,electronic city,560100,SRC01999,1,CRM,SRC01999,False
+GCR01336,aradhana walia,9218822217,customer1299@gmail.com,hsr layout,560102,SRC02000,2,"CRM, ECOM","SRC02000, SRC02001",False
+GCR01337,jacob mahajan,,customer1300@gmail.com,koramangala,560034,SRC02002,1,AGGREGATOR,SRC02002,False
+GCR01338,ishwar aurora,9572642391,customer1301@gmail.com,hsr layout,560102,SRC02003,1,POS,SRC02003,False
+GCR01339,samuel palla,9812164551,customer1302@gmail.com,indiranagar,560038,SRC02004,1,CRM,SRC02004,False
+GCR01340,lohit mander,9295795246,customer1303@gmail.com,btm layout,560076,SRC02005,1,AGGREGATOR,SRC02005,False
+GCR01341,ekavir mukhopadhyay,9224022009,customer1304@gmail.com,btm layout,560076,SRC02006,1,ECOM,SRC02006,False
+GCR01342,sachi bedi,9111210261,customer1305@gmail.com,hsr layout,560102,SRC02007,1,ECOM,SRC02007,False
+GCR01343,chandresh cherian,9412207457,customer1306@gmail.com,indiranagar,560038,SRC02008,1,AGGREGATOR,SRC02008,False
+GCR01344,pooja ramanathan,9292506739,customer1307@gmail.com,whitefield,560066,SRC02009,2,CRM,"SRC02009, SRC02010",False
+GCR01345,ishani muni,9075132941,customer1308@gmail.com,btm layout,560076,SRC02011,2,"AGGREGATOR, CRM","SRC02011, SRC02012",False
+GCR01346,farhan shroff,9710866105,customer1309@gmail.com,koramangala,560034,SRC02013,1,AGGREGATOR,SRC02013,False
+GCR01347,upadhriti chatterjee,9346241361,customer1310@gmail.com,whitefield,560066,SRC02014,3,"AGGREGATOR, POS","SRC02014, SRC02015, SRC02016",False
+GCR01348,upma kata,9728415195,customer1311@gmail.com,koramangala,560034,SRC02017,1,ECOM,SRC02017,False
+GCR01349,aarna patla,9600237904,customer1312@gmail.com,bellandur,560103,SRC02018,1,CRM,SRC02018,False
+GCR01350,ekta setty,9610285740,customer1313@gmail.com,marathahalli,560037,SRC02019,1,ECOM,SRC02019,False
+GCR01351,vaishnavi chowdhury,9182872414,customer1314@gmail.com,whitefield,560066,SRC02020,1,CRM,SRC02020,False
+GCR01352,onkar mandal,9843491238,customer1315@gmail.com,whitefield,560066,SRC02021,1,ECOM,SRC02021,False
+GCR01353,yashoda chauhan,,customer1316@gmail.com,koramangala,560034,SRC02022,1,CRM,SRC02022,True
+GCR01354,yashoda chauhan,9031192099,customer1316@gmail.com,koramangala,560034,SRC02023,2,"AGGREGATOR, POS","SRC02023, SRC02024",True
+GCR01355,eshana bobal,9748830646,customer1317@gmail.com,btm layout,560076,SRC02025,2,POS,"SRC02025, SRC02026",False
+GCR01356,nandini sachdev,9404870919,customer1318@gmail.com,btm layout,560076,SRC02027,1,POS,SRC02027,False
+GCR01357,nathan subramaniam,9311639581,customer1319@gmail.com,marathahalli,560037,SRC02028,2,"CRM, ECOM","SRC02028, SRC02029",False
+GCR01358,sathvik sankar,9788257954,customer1320@gmail.com,hsr layout,560102,SRC02030,1,CRM,SRC02030,False
+GCR01359,hema keer,9952407469,customer1321@gmail.com,indiranagar,560038,SRC02031,1,ECOM,SRC02031,False
+GCR01360,vidhi contractor,9281404779,customer1322@gmail.com,hsr layout,560102,SRC02032,1,ECOM,SRC02032,False
+GCR01361,eshana chatterjee,9792244951,customer1323@gmail.com,marathahalli,560037,SRC02033,1,ECOM,SRC02033,False
+GCR01362,darika ravi,9170017491,customer1324@gmail.com,koramangala,560034,SRC02034,2,"AGGREGATOR, POS","SRC02034, SRC02035",False
+GCR01363,ladli narang,9870053779,customer1325@gmail.com,bellandur,560103,SRC02036,2,CRM,"SRC02036, SRC02037",False
+GCR01364,gautam kalla,9057502405,customer1326@gmail.com,indiranagar,560038,SRC02038,2,"CRM, POS","SRC02038, SRC02039",False
+GCR01365,manan dixit,9149755777,customer1327@gmail.com,koramangala,560034,SRC02040,1,ECOM,SRC02040,False
+GCR01366,madhavi sekhon,9399985422,customer1328@gmail.com,koramangala,560034,SRC02041,2,"AGGREGATOR, ECOM","SRC02041, SRC02042",False
+GCR01367,chandani modi,9210890083,customer1329@gmail.com,btm layout,560076,SRC02043,1,CRM,SRC02043,False
+GCR01368,hemangini chakraborty,9793912803,customer1330@gmail.com,btm layout,560076,SRC02044,1,ECOM,SRC02044,False
+GCR01369,joshua menon,9443552824,customer1331@gmail.com,bellandur,560103,SRC02045,1,POS,SRC02045,False
+GCR01370,aadi parmer,9018787505,customer1332@gmail.com,whitefield,560066,SRC02046,1,ECOM,SRC02046,False
+GCR01371,azaan keer,9918155023,customer1333@gmail.com,whitefield,560066,SRC02047,2,"CRM, POS","SRC02047, SRC02048",False
+GCR01372,eesha raja,9613929021,customer1334@gmail.com,indiranagar,560038,SRC02049,1,ECOM,SRC02049,False
+GCR01373,siddharth ghose,9114016352,customer1335@gmail.com,marathahalli,560037,SRC02050,3,"AGGREGATOR, CRM","SRC02050, SRC02052, SRC02053",True
+GCR01374,siddharth ghose,9114016352,,marathahalli,560037,SRC02051,1,AGGREGATOR,SRC02051,True
+GCR01375,leena parsa,9410400554,customer1336@gmail.com,koramangala,560034,SRC02054,3,"AGGREGATOR, ECOM","SRC02054, SRC02055, SRC02056",False
+GCR01376,bhavya dass,9917943162,customer1337@gmail.com,btm layout,560076,SRC02057,2,"CRM, POS","SRC02057, SRC02058",False
+GCR01377,amol dhawan,9439779230,customer1338@gmail.com,electronic city,560100,SRC02059,4,"ECOM, POS","SRC02059, SRC02060, SRC02061, SRC02062",False
+GCR01378,rajeshri deshpande,9426391023,customer1339@gmail.com,hsr layout,560102,SRC02063,1,ECOM,SRC02063,False
+GCR01379,tamanna sandal,9239095131,customer1340@gmail.com,whitefield,560066,SRC02064,1,ECOM,SRC02064,False
+GCR01380,yashodhara samra,9403489979,customer1341@gmail.com,whitefield,560066,SRC02065,1,AGGREGATOR,SRC02065,False
+GCR01381,leena pant,9845587240,customer1342@gmail.com,whitefield,560066,SRC02066,1,AGGREGATOR,SRC02066,False
+GCR01382,abhimanyu tara,9309155431,customer1343@gmail.com,hsr layout,560102,SRC02067,2,"AGGREGATOR, ECOM","SRC02067, SRC02068",False
+GCR01383,yachana luthra,9334731107,customer1344@gmail.com,marathahalli,560037,SRC02069,1,POS,SRC02069,True
+GCR01384,yachana luthra,,customer1344@gmail.com,marathahalli,560037,SRC02070,1,POS,SRC02070,True
+GCR01385,bahadurjit barad,9351962287,customer1345@gmail.com,indiranagar,560038,SRC02071,1,POS,SRC02071,False
+GCR01386,isaiah subramaniam,9501284335,customer1346@gmail.com,electronic city,560100,SRC02072,2,POS,"SRC02072, SRC02073",False
+GCR01387,lucky vyas,9528594808,customer1347@gmail.com,indiranagar,560038,SRC02074,2,"AGGREGATOR, CRM","SRC02074, SRC02075",False
+GCR01388,udyati varughese,9183628181,customer1348@gmail.com,marathahalli,560037,SRC02076,1,AGGREGATOR,SRC02076,False
+GCR01389,yatan sodhi,9094178392,customer1349@gmail.com,koramangala,560034,SRC02077,2,"CRM, ECOM","SRC02077, SRC02078",False
+GCR01390,devika bera,9556908002,customer1350@gmail.com,bellandur,560103,SRC02079,3,"ECOM, POS","SRC02079, SRC02080, SRC02081",False
+GCR01391,upasna setty,9740875078,customer1351@gmail.com,marathahalli,560037,SRC02082,1,AGGREGATOR,SRC02082,False
+GCR01392,garima sama,9725294589,customer1352@gmail.com,indiranagar,560038,SRC02083,3,"CRM, ECOM, POS","SRC02083, SRC02084, SRC02085",False
+GCR01393,bimala ganesh,9331141584,customer1353@gmail.com,koramangala,560034,SRC02086,2,"CRM, POS","SRC02086, SRC02087",False
+GCR01394,abha bhat,9502144557,customer1354@gmail.com,bellandur,560103,SRC02088,2,"AGGREGATOR, ECOM","SRC02088, SRC02089",False
+GCR01395,charan manne,9685924113,customer1355@gmail.com,hsr layout,560102,SRC02090,2,"CRM, POS","SRC02090, SRC02091",False
+GCR01396,bhavini sundaram,9519120757,customer1356@gmail.com,bellandur,560103,SRC02092,1,CRM,SRC02092,False
+GCR01397,arunima krishnan,9128172319,customer1357@gmail.com,indiranagar,560038,SRC02093,1,CRM,SRC02093,False
+GCR01398,anvi kurian,9675826086,customer1358@gmail.com,btm layout,560076,SRC02094,2,"AGGREGATOR, ECOM","SRC02094, SRC02095",False
+GCR01399,owen dora,9289378137,customer1359@gmail.com,marathahalli,560037,SRC02096,1,ECOM,SRC02096,False
+GCR01400,parth lal,9040109852,customer1360@gmail.com,whitefield,560066,SRC02097,3,ECOM,"SRC02097, SRC02098, SRC02099",False
+GCR01401,vedhika golla,9685285209,customer1361@gmail.com,marathahalli,560037,SRC02100,1,ECOM,SRC02100,False
+GCR01402,hemal chad,9321304385,customer1362@gmail.com,marathahalli,560037,SRC02101,2,"AGGREGATOR, POS","SRC02101, SRC02102",False
+GCR01403,warhi sachar,9286330001,customer1363@gmail.com,electronic city,560100,SRC02103,1,CRM,SRC02103,False
+GCR01404,ria ganesh,9715878145,customer1364@gmail.com,btm layout,560076,SRC02104,1,POS,SRC02104,False
+GCR01405,chatura lalla,9993023553,customer1365@gmail.com,electronic city,560100,SRC02105,2,"AGGREGATOR, ECOM","SRC02105, SRC02106",False
+GCR01406,charles ganesh,9784231747,customer1366@gmail.com,btm layout,560076,SRC02107,1,AGGREGATOR,SRC02107,False
+GCR01407,charvi soni,9400140513,customer1367@gmail.com,electronic city,560100,SRC02108,1,AGGREGATOR,SRC02108,False
+GCR01408,ladli ramakrishnan,9600395782,customer1368@gmail.com,indiranagar,560038,SRC02109,1,AGGREGATOR,SRC02109,False
+GCR01409,radhika arora,9631127641,customer1369@gmail.com,bellandur,560103,SRC02110,2,"AGGREGATOR, ECOM","SRC02110, SRC02111",False
+GCR01410,lavanya mutti,9441486198,customer1370@gmail.com,hsr layout,560102,SRC02112,1,CRM,SRC02112,False
+GCR01411,gunbir wali,9463184540,customer1371@gmail.com,koramangala,560034,SRC02113,2,"AGGREGATOR, ECOM","SRC02113, SRC02114",False
+GCR01412,anjali nayak,9167723058,customer1372@gmail.com,whitefield,560066,SRC02115,1,ECOM,SRC02115,False
+GCR01413,aadhya raman,9793842016,customer1373@gmail.com,btm layout,560076,SRC02116,1,ECOM,SRC02116,False
+GCR01414,robert venkatesh,9758432407,customer1374@gmail.com,koramangala,560034,SRC02117,2,"AGGREGATOR, POS","SRC02117, SRC02118",False
+GCR01415,dhriti anne,9848717171,customer1375@gmail.com,whitefield,560066,SRC02119,1,ECOM,SRC02119,False
+GCR01416,advik sabharwal,9788646911,customer1376@gmail.com,electronic city,560100,SRC02120,1,AGGREGATOR,SRC02120,False
+GCR01417,sanaya panchal,9284501145,customer1377@gmail.com,hsr layout,560102,SRC02121,1,POS,SRC02121,False
+GCR01418,zayan hans,9014955092,customer1378@gmail.com,marathahalli,560037,SRC02122,2,"ECOM, POS","SRC02122, SRC02123",False
+GCR01419,dakshesh kalla,9058487980,customer1379@gmail.com,hsr layout,560102,SRC02124,1,CRM,SRC02124,False
+GCR01420,jagdish chadha,9692118193,customer1380@gmail.com,hsr layout,560102,SRC02125,1,ECOM,SRC02125,False
+GCR01421,keya goyal,9574255903,customer1381@gmail.com,btm layout,560076,SRC02126,2,"CRM, POS","SRC02126, SRC02127",False
+GCR01422,zehaan menon,9866936261,customer1382@gmail.com,whitefield,560066,SRC02128,1,AGGREGATOR,SRC02128,False
+GCR01423,sudiksha malhotra,9158262780,customer1383@gmail.com,marathahalli,560037,SRC02129,3,"AGGREGATOR, CRM","SRC02129, SRC02130, SRC02131",False
+GCR01424,aarini edwin,9684163246,customer1384@gmail.com,btm layout,560076,SRC02132,1,POS,SRC02132,False
+GCR01425,david raja,9553079780,customer1385@gmail.com,koramangala,560034,SRC02133,1,CRM,SRC02133,False
+GCR01426,aarna lanka,9581010382,customer1386@gmail.com,hsr layout,560102,SRC02134,1,POS,SRC02134,False
+GCR01427,vyanjana iyer,9250283120,customer1387@gmail.com,whitefield,560066,SRC02135,1,POS,SRC02135,False
+GCR01428,vyanjana chopra,9089839182,customer1388@gmail.com,btm layout,560076,SRC02136,1,AGGREGATOR,SRC02136,False
+GCR01429,tejas cherian,9245556217,customer1389@gmail.com,hsr layout,560102,SRC02137,1,CRM,SRC02137,False
+GCR01430,harshil banerjee,9314053756,customer1390@gmail.com,indiranagar,560038,SRC02138,2,"AGGREGATOR, POS","SRC02138, SRC02139",False
+GCR01431,sanaya bahl,9080773966,customer1391@gmail.com,koramangala,560034,SRC02140,1,POS,SRC02140,False
+GCR01432,aadi barad,9940452001,customer1392@gmail.com,electronic city,560100,SRC02141,1,AGGREGATOR,SRC02141,False
+GCR01433,max narayan,9390130242,customer1393@gmail.com,marathahalli,560037,SRC02142,1,ECOM,SRC02142,False
+GCR01434,yutika swaminathan,9418633810,customer1394@gmail.com,marathahalli,560037,SRC02143,2,"CRM, ECOM","SRC02143, SRC02144",False
+GCR01435,ekaraj zachariah,9051752821,customer1395@gmail.com,indiranagar,560038,SRC02145,1,CRM,SRC02145,False
+GCR01436,vasatika dara,9833271512,customer1396@gmail.com,koramangala,560034,SRC02146,3,"AGGREGATOR, ECOM","SRC02146, SRC02147, SRC02148",False
+GCR01437,gauri mitter,9941493781,customer1397@gmail.com,indiranagar,560038,SRC02149,3,"CRM, ECOM","SRC02149, SRC02150, SRC02151",False
+GCR01438,jasmit warrior,9667511907,customer1398@gmail.com,bellandur,560103,SRC02152,1,AGGREGATOR,SRC02152,False
+GCR01439,faris sharaf,9435987594,customer1399@gmail.com,indiranagar,560038,SRC02153,2,POS,"SRC02153, SRC02154",False
+GCR01440,samaksh goda,9376928357,customer1400@gmail.com,hsr layout,560102,SRC02155,1,POS,SRC02155,False
+GCR01441,rayaan mistry,9674417246,customer1401@gmail.com,whitefield,560066,SRC02156,1,ECOM,SRC02156,False
+GCR01442,jagrati sur,9863373518,customer1402@gmail.com,koramangala,560034,SRC02157,2,AGGREGATOR,"SRC02157, SRC02158",False
+GCR01443,ranveer dey,9766182145,customer1403@gmail.com,electronic city,560100,SRC02159,1,CRM,SRC02159,False
+GCR01444,william suresh,9811905100,customer1404@gmail.com,marathahalli,560037,SRC02160,1,POS,SRC02160,False
+GCR01445,xalak walla,9040988054,customer1405@gmail.com,whitefield,560066,SRC02161,3,ECOM,"SRC02161, SRC02162, SRC02163",False
+GCR01446,amol bansal,9602070232,customer1406@gmail.com,whitefield,560066,SRC02164,4,"CRM, POS","SRC02164, SRC02165, SRC02166, SRC02167",False
+GCR01447,brijesh ravi,9809286405,customer1407@gmail.com,bellandur,560103,SRC02168,1,AGGREGATOR,SRC02168,False
+GCR01448,manthan kaul,9349780983,customer1408@gmail.com,hsr layout,560102,SRC02169,3,"AGGREGATOR, CRM, POS","SRC02169, SRC02170, SRC02171",False
+GCR01449,lohit suresh,9034144412,customer1409@gmail.com,indiranagar,560038,SRC02172,2,AGGREGATOR,"SRC02172, SRC02173",False
+GCR01450,chakradev kibe,9167279297,customer1410@gmail.com,marathahalli,560037,SRC02174,3,"CRM, POS","SRC02174, SRC02175, SRC02176",False
+GCR01451,akshay gera,9174463398,customer1411@gmail.com,koramangala,560034,SRC02177,2,"ECOM, POS","SRC02177, SRC02178",False
+GCR01452,gunbir shan,9619888481,customer1412@gmail.com,bellandur,560103,SRC02179,1,AGGREGATOR,SRC02179,False
+GCR01453,hitesh comar,9651601542,customer1413@gmail.com,electronic city,560100,SRC02180,2,"AGGREGATOR, ECOM","SRC02180, SRC02181",False
+GCR01454,dev jain,9237753259,customer1414@gmail.com,whitefield,560066,SRC02182,1,POS,SRC02182,False
+GCR01455,ekta dara,9737452414,customer1415@gmail.com,electronic city,560100,SRC02183,1,POS,SRC02183,False
+GCR01456,ekanta kala,9528637207,customer1416@gmail.com,hsr layout,560102,SRC02184,1,CRM,SRC02184,False
+GCR01457,gautami bhatnagar,9525243867,customer1417@gmail.com,electronic city,560100,SRC02185,1,POS,SRC02185,False
+GCR01458,ojasvi ganguly,9243354688,customer1418@gmail.com,electronic city,560100,SRC02186,2,"AGGREGATOR, ECOM","SRC02186, SRC02187",False
+GCR01459,reva kohli,9632589068,customer1419@gmail.com,indiranagar,560038,SRC02188,2,"AGGREGATOR, CRM","SRC02188, SRC02189",False
+GCR01460,kiaan chaudhry,9914651730,customer1420@gmail.com,bellandur,560103,SRC02190,3,"AGGREGATOR, POS","SRC02190, SRC02191, SRC02192",False
+GCR01461,nakul babu,9224808222,customer1421@gmail.com,marathahalli,560037,SRC02193,1,ECOM,SRC02193,False
+GCR01462,abeer amble,9044284795,customer1422@gmail.com,whitefield,560066,SRC02194,1,AGGREGATOR,SRC02194,False
+GCR01463,bhanumati saha,9489676746,customer1423@gmail.com,marathahalli,560037,SRC02195,2,"AGGREGATOR, POS","SRC02195, SRC02196",False
+GCR01464,jonathan jhaveri,9680424386,customer1424@gmail.com,bellandur,000000,SRC02197,2,ECOM,"SRC02197, SRC02198",False
+GCR01465,shravya sabharwal,9768865114,customer1425@gmail.com,electronic city,560100,SRC02199,1,ECOM,SRC02199,True
+GCR01466,shravya sabharwal,9768865114,customer1425@gmal.com,electronic city,560100,SRC02200,1,AGGREGATOR,SRC02200,True
+GCR01467,baljiwan gole,9547031007,customer1426@gmail.com,koramangala,560034,SRC02201,1,POS,SRC02201,False
+GCR01468,charvi pall,9756655111,customer1427@gmail.com,btm layout,560076,SRC02202,2,"AGGREGATOR, CRM","SRC02202, SRC02203",False
+GCR01469,rehaan dalal,9079583242,customer1428@gmail.com,koramangala,560034,SRC02204,2,"AGGREGATOR, CRM","SRC02204, SRC02205",False
+GCR01470,janaki zacharia,9623666135,customer1429@gmail.com,marathahalli,560037,SRC02206,1,AGGREGATOR,SRC02206,False
+GCR01471,sathvik malhotra,9503513959,customer1430@gmail.com,electronic city,560100,SRC02207,1,ECOM,SRC02207,False
+GCR01472,manthan som,9867680714,customer1431@gmail.com,koramangala,560034,SRC02208,1,AGGREGATOR,SRC02208,False
+GCR01473,caleb bhagat,,customer1432@gmail.com,electronic city,560100,SRC02209,1,ECOM,SRC02209,False
+GCR01474,shaurya saran,9314049942,,bellandur,560103,SRC02210,1,AGGREGATOR,SRC02210,False
+GCR01475,caleb chawla,9555890111,customer1434@gmail.com,marathahalli,560037,SRC02211,2,"CRM, POS","SRC02211, SRC02212",False
+GCR01476,nakul balakrishnan,9883960155,customer1435@gmail.com,btm layout,560076,SRC02213,1,ECOM,SRC02213,False
+GCR01477,ekavir keer,9604096783,customer1436@gmail.com,indiranagar,560038,SRC02214,1,ECOM,SRC02214,False
+GCR01478,oni issac,9300106468,customer1437@gmail.com,marathahalli,560037,SRC02215,4,"CRM, ECOM, POS","SRC02215, SRC02216, SRC02217, SRC02218",False
+GCR01479,victor choudhary,9235612968,customer1438@gmail.com,koramangala,560034,SRC02219,1,CRM,SRC02219,False
+GCR01480,warjas sachar,9726626340,customer1439@gmail.com,indiranagar,560038,SRC02220,2,POS,"SRC02220, SRC02221",False
+GCR01481,thomas borah,9305248906,customer1440@gmail.com,bellandur,560103,SRC02222,1,CRM,SRC02222,False
+GCR01482,chatura sarin,9238833272,customer1441@gmail.com,indiranagar,560038,SRC02223,2,"CRM, ECOM","SRC02223, SRC02224",False
+GCR01483,pranav ram,9720247885,customer1442@gmail.com,indiranagar,560038,SRC02225,1,POS,SRC02225,False
+GCR01484,rishi parmer,9239411143,customer1443@gmail.com,bellandur,560103,SRC02226,1,AGGREGATOR,SRC02226,False
+GCR01485,gautami datta,9515549891,customer1444@gmail.com,koramangala,560034,SRC02227,2,"AGGREGATOR, CRM","SRC02227, SRC02228",False
+GCR01486,avni deshpande,9195133995,customer1445@gmail.com,marathahalli,560037,SRC02229,1,POS,SRC02229,False
+GCR01487,tara sahota,9399961969,customer1446@gmail.com,hsr layout,560102,SRC02230,1,ECOM,SRC02230,False
+GCR01488,thomas merchant,9835741943,customer1447@gmail.com,hsr layout,560102,SRC02231,1,ECOM,SRC02231,False
+GCR01489,victor chadha,9582623679,customer1448@gmail.com,indiranagar,560038,SRC02232,1,CRM,SRC02232,False
+GCR01490,tarak solanki,9000266438,customer1449@gmail.com,indiranagar,560038,SRC02233,3,"CRM, POS","SRC02233, SRC02234, SRC02235",False
+GCR01491,akshay sangha,9875212841,customer1450@gmail.com,bellandur,560103,SRC02236,2,"ECOM, POS","SRC02236, SRC02237",False
+GCR01492,yug narang,9683179193,customer1451@gmail.com,whitefield,560066,SRC02238,1,ECOM,SRC02238,False
+GCR01493,manthan ahluwalia,9325446862,customer1452@gmail.com,marathahalli,560037,SRC02239,1,POS,SRC02239,False
+GCR01494,banjeet singhal,9410436064,customer1453@gmail.com,marathahalli,560037,SRC02240,3,"AGGREGATOR, CRM, POS","SRC02240, SRC02241, SRC02242",False
+GCR01495,pavani wali,9179678029,customer1454@gmail.com,bellandur,560103,SRC02243,1,POS,SRC02243,False
+GCR01496,sneha tandon,9396468004,customer1455@gmail.com,hsr layout,560102,SRC02244,1,ECOM,SRC02244,False
+GCR01497,niharika kamdar,9932056913,customer1456@gmail.com,indiranagar,560038,SRC02245,2,"AGGREGATOR, POS","SRC02245, SRC02246",False
+GCR01498,william chana,9141788382,customer1457@gmail.com,koramangala,560034,SRC02247,1,POS,SRC02247,False
+GCR01499,neel sharaf,9075873090,customer1458@gmail.com,bellandur,560103,SRC02248,1,ECOM,SRC02248,False
+GCR01500,suhani sheth,9767696890,customer1459@gmail.com,hsr layout,560102,SRC02249,3,"AGGREGATOR, CRM, ECOM","SRC02249, SRC02250, SRC02251",False
+GCR01501,qasim prabhakar,9239085303,customer1460@gmail.com,indiranagar,560038,SRC02252,1,POS,SRC02252,False
+GCR01502,ekavir rajan,9276626904,customer1461@gmail.com,bellandur,560103,SRC02253,1,POS,SRC02253,False
+GCR01503,bachittar minhas,9028038120,customer1462@gmail.com,hsr layout,560102,SRC02254,1,ECOM,SRC02254,False
+GCR01504,sarthak buch,9056531972,customer1463@gmail.com,btm layout,560076,SRC02255,1,AGGREGATOR,SRC02255,False
+GCR01505,christopher varma,9660451363,customer1464@gmail.com,marathahalli,560037,SRC02256,1,CRM,SRC02256,False
+GCR01506,charan choudhry,9873429642,customer1465@gmail.com,koramangala,560034,SRC02257,4,"AGGREGATOR, ECOM, POS","SRC02257, SRC02258, SRC02259, SRC02260",False
+GCR01507,banjeet pau,9459590197,customer1466@gmail.com,indiranagar,560038,SRC02261,1,AGGREGATOR,SRC02261,False
+GCR01508,samarth devi,9018131323,customer1467@gmal.com,koramangala,560034,SRC02262,1,AGGREGATOR,SRC02262,False
+GCR01509,ishaan sridhar,9261609761,customer1468@gmail.com,koramangala,560034,SRC02263,1,POS,SRC02263,False
+GCR01510,umang nagi,9649324678,customer1469@gmail.com,whitefield,560066,SRC02264,1,ECOM,SRC02264,False
+GCR01511,yahvi sampath,9727857547,customer1470@gmail.com,marathahalli,560037,SRC02265,1,AGGREGATOR,SRC02265,False
+GCR01512,kashish pai,9137302070,customer1471@gmail.com,electronic city,560100,SRC02266,1,AGGREGATOR,SRC02266,False
+GCR01513,upma wali,9454234383,customer1472@gmail.com,koramangala,560034,SRC02267,1,ECOM,SRC02267,False
+GCR01514,siya pillai,9400780620,customer1473@gmail.com,indiranagar,560038,SRC02268,3,"AGGREGATOR, ECOM","SRC02268, SRC02269, SRC02270",False
+GCR01515,raghav shankar,9590761163,customer1474@gmail.com,hsr layout,560102,SRC02271,1,AGGREGATOR,SRC02271,False
+GCR01516,praneel mani,9638589065,customer1475@gmail.com,koramangala,560034,SRC02272,4,"CRM, ECOM, POS","SRC02272, SRC02273, SRC02274, SRC02275",False
+GCR01517,ikbal gala,9999622690,customer1476@gmail.com,electronic city,560100,SRC02276,3,"AGGREGATOR, POS","SRC02276, SRC02277, SRC02278",False
+GCR01518,watika dora,9920561536,customer1477@gmail.com,hsr layout,560102,SRC02279,3,"AGGREGATOR, CRM, ECOM","SRC02279, SRC02280, SRC02281",False
+GCR01519,chaaya saha,,customer1478@gmail.com,marathahalli,560037,SRC02282,1,POS,SRC02282,False
+GCR01520,urvi palan,9948834428,customer1479@gmail.com,whitefield,560066,SRC02283,1,POS,SRC02283,False
+GCR01521,bishakha gulati,9139330960,customer1480@gmail.com,hsr layout,560102,SRC02284,1,ECOM,SRC02284,False
+GCR01522,zinal nayak,9830553132,customer1481@gmail.com,btm layout,560076,SRC02285,1,AGGREGATOR,SRC02285,False
+GCR01523,eta sunder,9032726399,customer1482@gmail.com,koramangala,560034,SRC02286,1,CRM,SRC02286,False
+GCR01524,tanvi modi,9577965473,customer1483@gmail.com,marathahalli,560037,SRC02287,2,"CRM, ECOM","SRC02287, SRC02288",False
+GCR01525,onveer lad,9385136264,customer1484@gmail.com,koramangala,560034,SRC02289,2,"CRM, POS","SRC02289, SRC02290",False
+GCR01526,bhavya batta,9799688028,customer1485@gmail.com,indiranagar,560038,SRC02291,2,AGGREGATOR,"SRC02291, SRC02292",False
+GCR01527,tamanna ganesan,9034281762,customer1486@gmail.com,whitefield,560066,SRC02293,1,ECOM,SRC02293,False
+GCR01528,bhavika gopal,9215121389,customer1487@gmail.com,marathahalli,560037,SRC02294,1,CRM,SRC02294,False
+GCR01529,neel khanna,9142917860,customer1488@gmail.com,hsr layout,560102,SRC02295,2,"ECOM, POS","SRC02295, SRC02296",False
+GCR01530,jonathan sastry,9290627522,customer1489@gmail.com,electronic city,560100,SRC02297,1,AGGREGATOR,SRC02297,False
+GCR01531,samesh banerjee,9806330861,customer1490@gmail.com,marathahalli,560037,SRC02298,1,ECOM,SRC02298,True
+GCR01532,samesh banerjee,9806330861,customer1490@gmal.com,marathahalli,560037,SRC02299,1,POS,SRC02299,True
+GCR01533,manbir pradhan,9466291087,customer1491@gmail.com,hsr layout,000000,SRC02300,1,POS,SRC02300,False
+GCR01534,charvi dara,9746794429,customer1492@gmail.com,marathahalli,560037,SRC02301,1,AGGREGATOR,SRC02301,False
+GCR01535,xalak dhillon,9424942327,customer1493@gmail.com,btm layout,560076,SRC02302,1,CRM,SRC02302,False
+GCR01536,nachiket agrawal,9671270477,customer1494@gmail.com,whitefield,560066,SRC02303,1,ECOM,SRC02303,False
+GCR01537,chakrika som,9684754439,customer1495@gmail.com,marathahalli,560037,SRC02304,2,ECOM,"SRC02304, SRC02305",False
+GCR01538,riya nigam,9248638849,customer1496@gmail.com,electronic city,560100,SRC02306,1,CRM,SRC02306,False
+GCR01539,banjeet dewan,9525625257,customer1497@gmail.com,bellandur,560103,SRC02307,1,ECOM,SRC02307,False
+GCR01540,darika bakshi,9295078802,customer1498@gmail.com,hsr layout,560102,SRC02308,1,CRM,SRC02308,False
+GCR01541,sanaya parikh,9217923115,customer1499@gmail.com,indiranagar,560038,SRC02309,1,ECOM,SRC02309,False
+GCR01542,robert vyas,9532006469,customer1500@gmail.com,whitefield,560066,SRC02310,1,ECOM,SRC02310,False

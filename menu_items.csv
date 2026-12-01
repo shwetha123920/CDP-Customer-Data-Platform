@@ -1,0 +1,41 @@
+item_id,item_name,category,diet_type,selling_price,recipe_cost,is_active
+ITM001,Paneer Butter Masala,Main Course,VEG,320.19,90.45,True
+ITM002,Chicken Biryani,Main Course,NON_VEG,189.01,57.14,True
+ITM003,Veg Fried Rice,Main Course,VEG,355.13,123.47,True
+ITM004,Butter Chicken,Main Course,NON_VEG,411.18,118.71,True
+ITM005,Dal Makhani,Main Course,VEG,241.89,68.45,True
+ITM006,Egg Curry,Main Course,EGG,173.76,59.11,True
+ITM007,Mushroom Masala,Main Course,NON_VEG,292.05,102.69,True
+ITM008,Gobi Manchurian,Starters,VEG,169.36,57.4,True
+ITM009,Chicken 65,Starters,NON_VEG,363.17,107.49,True
+ITM010,Paneer Tikka,Starters,VEG,242.14,74.53,True
+ITM011,Veg Spring Roll,Starters,VEG,167.51,59.69,True
+ITM012,Chilli Chicken,Starters,NON_VEG,126.8,40.32,True
+ITM013,Crispy Corn,Starters,NON_VEG,219.23,68.92,True
+ITM014,Chicken Kebab,Starters,NON_VEG,380.57,134.33,True
+ITM015,Cold Coffee,Beverages,NON_VEG,283.04,106.79,True
+ITM016,Fresh Lime Soda,Beverages,NON_VEG,118.37,36.61,True
+ITM017,Mango Shake,Beverages,VEG,297.85,104.38,True
+ITM018,Masala Chai,Beverages,VEG,328.05,117.21,True
+ITM019,Iced Tea,Beverages,NON_VEG,397.91,145.89,True
+ITM020,Buttermilk,Beverages,NON_VEG,190.07,65.3,True
+ITM021,Filter Coffee,Beverages,NON_VEG,148.56,46.87,True
+ITM022,Gulab Jamun,Desserts,VEG,342.66,119.37,True
+ITM023,Chocolate Brownie,Desserts,VEG,309.29,91.89,True
+ITM024,Rasmalai,Desserts,VEG,148.82,47.32,True
+ITM025,Ice Cream,Desserts,VEG,336.46,122.57,True
+ITM026,Chocolate Mousse,Desserts,NON_VEG,172.46,48.84,True
+ITM027,Caramel Pudding,Desserts,NON_VEG,234.42,67.19,True
+ITM028,French Fries,Snacks,NON_VEG,166.55,54.95,True
+ITM029,Veg Sandwich,Snacks,VEG,141.43,41.58,True
+ITM030,Chicken Wrap,Snacks,NON_VEG,358.2,119.6,True
+ITM031,Cheese Burger,Snacks,NON_VEG,358.92,115.87,True
+ITM032,Paneer Roll,Snacks,VEG,220.32,83.66,True
+ITM033,Garlic Bread,Snacks,VEG,139.8,46.04,True
+ITM034,Aloo Tikki,Snacks,VEG,400.0,118.11,True
+ITM035,Veg Meal Combo,Combos,VEG,375.15,120.88,True
+ITM036,Chicken Meal Combo,Combos,NON_VEG,112.87,35.91,True
+ITM037,Biryani Combo,Combos,NON_VEG,448.6,149.34,True
+ITM038,Family Feast Combo,Combos,VEG,439.59,160.92,True
+ITM039,Lunch Special Combo,Combos,NON_VEG,334.9,97.61,True
+ITM040,Dinner Special Combo,Combos,NON_VEG,366.7,115.15,True

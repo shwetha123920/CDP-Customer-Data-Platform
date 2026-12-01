@@ -1,0 +1,6 @@
+outlet_id,outlet_name,outlet_type,area,city,pincode,opening_date,is_active
+OUT01,Bengal Bites - Koramangala,CLOUD_KITCHEN,Koramangala,Bengaluru,560034,2024-01-15,True
+OUT02,Bengal Bites - Indiranagar,RESTAURANT,Indiranagar,Bengaluru,560038,2024-03-10,True
+OUT03,Bengal Bites - Whitefield,CLOUD_KITCHEN,Whitefield,Bengaluru,560066,2025-02-01,True
+OUT04,Bengal Bites - HSR Layout,RESTAURANT,HSR Layout,Bengaluru,560102,2025-06-01,True
+OUT05,Bengal Bites - Electronic City,CLOUD_KITCHEN,Electronic City,Bengaluru,560100,2026-06-15,True

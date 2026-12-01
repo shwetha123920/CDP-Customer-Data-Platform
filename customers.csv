@@ -1,0 +1,1501 @@
+customer_id,full_name,phone,email,area,pincode,city,home_outlet_id,preferred_channel,first_seen_date,marketing_consent,family_group_id,behaviour_persona
+CUST0001,Udant Dewan,9301491913,customer1@gmail.com,Bellandur,560103,Bengaluru,OUT02,AGGREGATOR,2026-04-29,False,,OCCASIONAL
+CUST0002,Pahal Balay,9446338186,customer2@gmail.com,Whitefield,560066,Bengaluru,OUT02,APP,2024-12-20,True,,LAPSED
+CUST0003,Viraj Tiwari,9344761637,customer3@gmail.com,HSR Layout,560102,Bengaluru,OUT04,AGGREGATOR,2026-01-25,False,,ONE_TIME
+CUST0004,Oni Kannan,9022775753,customer4@gmail.com,HSR Layout,560102,Bengaluru,OUT04,POS,2025-10-10,False,,CRM_ONLY
+CUST0005,Abeer Dutta,9649333134,customer5@gmail.com,Whitefield,560066,Bengaluru,OUT03,POS,2026-04-02,True,,REGULAR
+CUST0006,Arunima Dugal,9321313554,customer6@gmail.com,Bellandur,560103,Bengaluru,OUT05,APP,2025-04-29,True,,REGULAR
+CUST0007,Harsh Chanda,9413403018,customer7@gmail.com,Bellandur,560103,Bengaluru,OUT04,AGGREGATOR,2025-08-22,False,,CRM_ONLY
+CUST0008,Hemangini Lalla,9741572022,customer8@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2026-06-17,True,,ONE_TIME
+CUST0009,Jeet Radhakrishnan,9525957742,customer9@gmail.com,Marathahalli,560037,Bengaluru,OUT01,APP,2025-01-24,False,,CRM_ONLY
+CUST0010,Janaki Handa,9802808182,customer10@gmail.com,BTM Layout,560076,Bengaluru,OUT05,AGGREGATOR,2026-04-07,True,,OCCASIONAL
+CUST0011,Vedant Mann,9678855519,customer11@gmail.com,Electronic City,560100,Bengaluru,OUT03,WEB,2026-10-20,True,,ONE_TIME
+CUST0012,Harrison Rai,9174026711,customer12@gmail.com,BTM Layout,560076,Bengaluru,OUT02,AGGREGATOR,2025-06-12,False,,ONE_TIME
+CUST0013,Nicholas Prabhakar,9166307747,customer13@gmail.com,BTM Layout,560076,Bengaluru,OUT04,AGGREGATOR,2025-08-05,False,,CRM_ONLY
+CUST0014,Ekbal Garg,9588096687,customer14@gmail.com,Marathahalli,560037,Bengaluru,OUT02,AGGREGATOR,2025-12-08,True,,REGULAR
+CUST0015,Nihal Shere,9432518787,customer15@gmail.com,Koramangala,560034,Bengaluru,OUT01,AGGREGATOR,2025-08-22,True,,CRM_ONLY
+CUST0016,Ekta Bhalla,9184092616,customer16@gmail.com,Whitefield,560066,Bengaluru,OUT03,POS,2025-05-09,False,,OCCASIONAL
+CUST0017,Diya Rattan,9239133626,customer17@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2025-06-05,False,,ONE_TIME
+CUST0018,Divya Kala,9055403186,customer18@gmail.com,Bellandur,560103,Bengaluru,OUT01,APP,2026-03-03,False,,LOYAL
+CUST0019,Tara Dhar,9081323886,customer19@gmail.com,Whitefield,560066,Bengaluru,OUT01,POS,2025-06-03,True,,ONE_TIME
+CUST0020,Adya Sangha,9476146801,customer20@gmail.com,Indiranagar,560038,Bengaluru,OUT05,AGGREGATOR,2026-08-20,False,,ONE_TIME
+CUST0021,Janaki Kanda,9931205667,customer21@gmail.com,Koramangala,560034,Bengaluru,OUT03,APP,2026-10-29,True,,CRM_ONLY
+CUST0022,Yashodhara Tak,9720894145,customer22@gmail.com,Koramangala,560034,Bengaluru,OUT03,WEB,2025-02-01,True,,REGULAR
+CUST0023,Imaran Dua,9384514905,customer23@gmail.com,Koramangala,560034,Bengaluru,OUT03,APP,2026-02-12,True,,ONE_TIME
+CUST0024,Devansh Rajan,9993277446,customer24@gmail.com,Whitefield,560066,Bengaluru,OUT03,POS,2025-08-24,False,,LAPSED
+CUST0025,Zayan Apte,9099135766,customer25@gmail.com,Electronic City,560100,Bengaluru,OUT04,APP,2026-03-21,True,,REGULAR
+CUST0026,Amara Oak,9291606610,customer26@gmail.com,Whitefield,560066,Bengaluru,OUT01,APP,2025-02-16,False,,OCCASIONAL
+CUST0027,Nakul Setty,9957711728,customer27@gmail.com,Koramangala,560034,Bengaluru,OUT03,AGGREGATOR,2024-12-02,False,,CRM_ONLY
+CUST0028,Xiti Gokhale,9529645081,customer28@gmail.com,Whitefield,560066,Bengaluru,OUT03,POS,2025-11-20,True,,OCCASIONAL
+CUST0029,Chanchal Tripathi,9250824319,customer29@gmail.com,Koramangala,560034,Bengaluru,OUT05,AGGREGATOR,2026-01-30,True,,REGULAR
+CUST0030,Kashvi Edwin,9347203591,customer30@gmail.com,Koramangala,560034,Bengaluru,OUT04,POS,2025-12-12,False,,ONE_TIME
+CUST0031,Ekiya Suresh,9873043277,customer31@gmail.com,HSR Layout,560102,Bengaluru,OUT04,WEB,2024-12-13,False,,OCCASIONAL
+CUST0032,Damyanti Khatri,9977571905,customer32@gmail.com,Koramangala,560034,Bengaluru,OUT03,POS,2025-01-09,False,,LOYAL
+CUST0033,Frederick Sunder,9871524097,customer33@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2026-06-24,False,,OCCASIONAL
+CUST0034,Kabir Soman,9739001805,customer34@gmail.com,Marathahalli,560037,Bengaluru,OUT02,APP,2026-09-23,False,,CRM_ONLY
+CUST0035,Alka Wable,9238773202,customer35@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2026-08-02,True,,OCCASIONAL
+CUST0036,Siddharth Zacharia,9431374480,customer36@gmail.com,Electronic City,560100,Bengaluru,OUT05,POS,2026-05-12,True,,OCCASIONAL
+CUST0037,Devika Rastogi,9830235629,customer37@gmail.com,Koramangala,560034,Bengaluru,OUT04,AGGREGATOR,2026-10-27,True,,OCCASIONAL
+CUST0038,Raksha Varughese,9017107214,customer38@gmail.com,Indiranagar,560038,Bengaluru,OUT05,WEB,2025-10-12,True,,CRM_ONLY
+CUST0039,Umang Bhatt,9009419830,customer39@gmail.com,Bellandur,560103,Bengaluru,OUT01,APP,2025-07-24,False,,ONE_TIME
+CUST0040,Thomas Amble,9830612128,customer40@gmail.com,Koramangala,560034,Bengaluru,OUT05,APP,2025-01-18,False,,CRM_ONLY
+CUST0041,Veer Bir,9484034672,customer41@gmail.com,Koramangala,560034,Bengaluru,OUT04,WEB,2026-08-25,False,,ONE_TIME
+CUST0042,Ekavir Varkey,9549531328,customer42@gmail.com,Electronic City,560100,Bengaluru,OUT01,AGGREGATOR,2025-05-15,False,,CRM_ONLY
+CUST0043,Tanish Zacharia,9799162890,customer43@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2025-03-02,False,,ONE_TIME
+CUST0044,Xavier Solanki,9991237357,customer44@gmail.com,BTM Layout,560076,Bengaluru,OUT05,APP,2026-06-18,True,,LOYAL
+CUST0045,Girindra Chatterjee,9889510060,customer45@gmail.com,Bellandur,560103,Bengaluru,OUT01,WEB,2026-03-06,True,,OCCASIONAL
+CUST0046,Pallavi Roy,9831880171,customer46@gmail.com,Indiranagar,560038,Bengaluru,OUT05,WEB,2025-10-22,True,,LAPSED
+CUST0047,Guneet Bhat,9393131197,customer47@gmail.com,Bellandur,560103,Bengaluru,OUT03,APP,2025-09-07,False,,OCCASIONAL
+CUST0048,Ikbal Kothari,9251361799,customer48@gmail.com,Marathahalli,560037,Bengaluru,OUT05,POS,2025-04-13,True,,REGULAR
+CUST0049,Logan Sami,9699259172,customer49@gmail.com,BTM Layout,560076,Bengaluru,OUT02,POS,2025-04-07,False,,REGULAR
+CUST0050,Zaid Borra,9422021037,customer50@gmail.com,Whitefield,560066,Bengaluru,OUT04,AGGREGATOR,2025-10-06,False,,ONE_TIME
+CUST0051,Chandresh Zachariah,9338757247,customer51@gmail.com,Koramangala,560034,Bengaluru,OUT03,POS,2026-07-08,False,,OCCASIONAL
+CUST0052,Warjas Ganesan,9213810993,customer52@gmail.com,Bellandur,560103,Bengaluru,OUT01,AGGREGATOR,2025-09-10,True,,REGULAR
+CUST0053,Tanay Rattan,9640394595,customer53@gmail.com,Electronic City,560100,Bengaluru,OUT03,APP,2026-08-23,True,,ONE_TIME
+CUST0054,Ladli Agate,9058134266,customer54@gmail.com,HSR Layout,560102,Bengaluru,OUT01,POS,2026-10-20,True,,LOYAL
+CUST0055,Suhani Mangal,9120833460,customer55@gmail.com,Marathahalli,560037,Bengaluru,OUT02,WEB,2025-09-22,False,,ONE_TIME
+CUST0056,Mohammed Gupta,9342422076,customer56@gmail.com,Indiranagar,560038,Bengaluru,OUT03,AGGREGATOR,2025-06-25,True,,ONE_TIME
+CUST0057,Darsh Murthy,9588458484,customer57@gmail.com,Indiranagar,560038,Bengaluru,OUT04,POS,2025-01-09,True,,ONE_TIME
+CUST0058,Yadavi Wali,9171998149,customer58@gmail.com,Marathahalli,560037,Bengaluru,OUT02,APP,2025-03-20,False,,OCCASIONAL
+CUST0059,Quincy Biswas,9378055859,customer59@gmail.com,Koramangala,560034,Bengaluru,OUT05,AGGREGATOR,2026-01-20,True,,ONE_TIME
+CUST0060,Netra Dar,9415799512,customer60@gmail.com,BTM Layout,560076,Bengaluru,OUT04,WEB,2026-09-20,False,,ONE_TIME
+CUST0061,Balveer Bumb,9654146643,customer61@gmail.com,BTM Layout,560076,Bengaluru,OUT02,POS,2025-09-19,False,,ONE_TIME
+CUST0062,Advika Jayaraman,9980832460,customer62@gmail.com,HSR Layout,560102,Bengaluru,OUT02,WEB,2026-03-13,False,,REGULAR
+CUST0063,William Lanka,9737604944,customer63@gmail.com,BTM Layout,560076,Bengaluru,OUT01,APP,2025-09-03,True,,OCCASIONAL
+CUST0064,Tanvi Mutti,9351880188,customer64@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2026-09-11,True,,OCCASIONAL
+CUST0065,Aditya Shanker,9972856103,customer65@gmail.com,Bellandur,560103,Bengaluru,OUT02,AGGREGATOR,2026-02-07,False,,ONE_TIME
+CUST0066,Ethan Yogi,9382800087,customer66@gmail.com,HSR Layout,560102,Bengaluru,OUT02,APP,2025-04-28,True,,OCCASIONAL
+CUST0067,Kevin Palla,9240770966,customer67@gmail.com,Koramangala,560034,Bengaluru,OUT02,WEB,2026-08-08,False,,ONE_TIME
+CUST0068,Kala Mane,9772884235,customer68@gmail.com,Marathahalli,560037,Bengaluru,OUT05,POS,2025-03-20,True,,OCCASIONAL
+CUST0069,Abhiram Mistry,9568366210,customer69@gmail.com,Electronic City,560100,Bengaluru,OUT03,WEB,2026-09-13,False,,ONE_TIME
+CUST0070,Krish Lalla,9696152088,customer70@gmail.com,Marathahalli,560037,Bengaluru,OUT03,APP,2025-02-18,True,,ONE_TIME
+CUST0071,Nachiket Magar,9692430751,customer71@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2025-06-15,False,,LAPSED
+CUST0072,Hemal Jani,9588810128,customer72@gmail.com,Whitefield,560066,Bengaluru,OUT03,POS,2026-03-26,True,,OCCASIONAL
+CUST0073,Yashasvi Suresh,9373732284,customer73@gmail.com,Indiranagar,560038,Bengaluru,OUT04,APP,2025-05-24,True,,OCCASIONAL
+CUST0074,George Sampath,9832081245,customer74@gmail.com,Bellandur,560103,Bengaluru,OUT02,WEB,2026-07-03,True,,REGULAR
+CUST0075,Aarush Nath,9746160271,customer75@gmail.com,Whitefield,560066,Bengaluru,OUT04,POS,2026-05-23,True,,ONE_TIME
+CUST0076,Neel Sathe,9664930130,customer76@gmail.com,BTM Layout,560076,Bengaluru,OUT05,APP,2025-12-21,True,,REGULAR
+CUST0077,Aditya Choudhury,9662631351,customer77@gmail.com,Koramangala,560034,Bengaluru,OUT03,WEB,2025-01-21,False,,OCCASIONAL
+CUST0078,Balendra Pingle,9753893931,customer78@gmail.com,Marathahalli,560037,Bengaluru,OUT01,APP,2026-01-11,True,,CRM_ONLY
+CUST0079,Qushi Datta,9717513608,customer79@gmail.com,Electronic City,560100,Bengaluru,OUT05,POS,2024-12-29,True,,OCCASIONAL
+CUST0080,Balveer Parmar,9660643541,customer80@gmail.com,Koramangala,560034,Bengaluru,OUT03,AGGREGATOR,2025-04-26,True,,ONE_TIME
+CUST0081,Harshil Pandya,9626181711,customer81@gmail.com,Indiranagar,560038,Bengaluru,OUT04,APP,2026-05-30,True,,ONE_TIME
+CUST0082,Mohammed Khalsa,9789341596,customer82@gmail.com,Bellandur,560103,Bengaluru,OUT03,APP,2026-07-28,True,,OCCASIONAL
+CUST0083,Nitara Bakshi,9001549707,customer83@gmail.com,Electronic City,560100,Bengaluru,OUT02,AGGREGATOR,2025-04-04,False,,REGULAR
+CUST0084,Nisha Kothari,9208883641,customer84@gmail.com,Koramangala,560034,Bengaluru,OUT01,APP,2025-06-04,True,,REGULAR
+CUST0085,Lavanya Barad,9389273314,customer85@gmail.com,Bellandur,560103,Bengaluru,OUT03,AGGREGATOR,2026-07-24,False,,ONE_TIME
+CUST0086,Ryan Sharma,9767160914,customer86@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2025-08-01,True,,ONE_TIME
+CUST0087,Udant Bajwa,9676887844,customer87@gmail.com,Marathahalli,560037,Bengaluru,OUT04,POS,2026-03-07,True,,ONE_TIME
+CUST0088,Falguni Mallick,9237675596,customer88@gmail.com,BTM Layout,560076,Bengaluru,OUT05,POS,2026-07-28,False,,OCCASIONAL
+CUST0089,Indali Upadhyay,9623638590,customer89@gmail.com,Whitefield,560066,Bengaluru,OUT05,AGGREGATOR,2025-09-05,False,,ONE_TIME
+CUST0090,Ayaan D’Alia,9804290264,customer90@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2026-08-05,False,,CRM_ONLY
+CUST0091,Pranav Lanka,9848414614,customer91@gmail.com,Koramangala,560034,Bengaluru,OUT01,WEB,2024-12-26,True,,ONE_TIME
+CUST0092,Hemani Murthy,9643888375,customer92@gmail.com,BTM Layout,560076,Bengaluru,OUT04,POS,2025-10-01,True,,REGULAR
+CUST0093,Lekha Gupta,9723892570,customer93@gmail.com,Whitefield,560066,Bengaluru,OUT04,APP,2025-05-27,False,,LAPSED
+CUST0094,Aarav Venkatesh,9161934771,customer94@gmail.com,Marathahalli,560037,Bengaluru,OUT01,POS,2026-09-08,False,,OCCASIONAL
+CUST0095,Januja Sankar,9455907545,customer95@gmail.com,Whitefield,560066,Bengaluru,OUT05,APP,2025-01-17,True,,OCCASIONAL
+CUST0096,Dipta Dash,9166384662,customer96@gmail.com,Marathahalli,560037,Bengaluru,OUT03,WEB,2026-04-17,False,,LOYAL
+CUST0097,Yashica More,9816858537,customer97@gmail.com,HSR Layout,560102,Bengaluru,OUT02,APP,2026-03-11,False,,ONE_TIME
+CUST0098,Neha Merchant,9691791567,customer98@gmail.com,BTM Layout,560076,Bengaluru,OUT05,AGGREGATOR,2025-12-23,False,,ONE_TIME
+CUST0099,Osha Raghavan,9685840130,customer99@gmail.com,Koramangala,560034,Bengaluru,OUT02,WEB,2026-03-19,True,,CRM_ONLY
+CUST0100,Charvi Ravi,9961072534,customer100@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2025-12-18,True,,CRM_ONLY
+CUST0101,Daksha Mangat,9576603476,customer101@gmail.com,Koramangala,560034,Bengaluru,OUT01,WEB,2025-04-26,True,,ONE_TIME
+CUST0102,Udyati Sathe,9678897675,customer102@gmail.com,HSR Layout,560102,Bengaluru,OUT02,WEB,2025-10-05,False,,OCCASIONAL
+CUST0103,Yasti Solanki,9161153451,customer103@gmail.com,Electronic City,560100,Bengaluru,OUT01,WEB,2026-06-08,False,,OCCASIONAL
+CUST0104,Frado Mander,9711309664,customer104@gmail.com,BTM Layout,560076,Bengaluru,OUT01,WEB,2025-11-25,True,,ONE_TIME
+CUST0105,Girik Keer,9957154386,customer105@gmail.com,BTM Layout,560076,Bengaluru,OUT03,WEB,2026-03-15,True,,ONE_TIME
+CUST0106,Rushil Din,9964576132,customer106@gmail.com,HSR Layout,560102,Bengaluru,OUT01,WEB,2024-12-17,False,,ONE_TIME
+CUST0107,Vaishnavi Bora,9993529838,customer107@gmail.com,Bellandur,560103,Bengaluru,OUT04,POS,2025-10-14,False,,OCCASIONAL
+CUST0108,Leena Talwar,9815919500,customer108@gmail.com,HSR Layout,560102,Bengaluru,OUT04,POS,2025-09-05,True,,ONE_TIME
+CUST0109,Abdul Chhabra,9579769714,customer109@gmail.com,BTM Layout,560076,Bengaluru,OUT01,POS,2026-05-28,True,,ONE_TIME
+CUST0110,Patrick Vasa,9075522364,customer110@gmail.com,Koramangala,560034,Bengaluru,OUT04,POS,2025-10-21,True,,ONE_TIME
+CUST0111,Jairaj Shan,9667570917,customer111@gmail.com,Electronic City,560100,Bengaluru,OUT05,POS,2025-03-03,False,,OCCASIONAL
+CUST0112,Edhitha Savant,9743645137,customer112@gmail.com,Electronic City,560100,Bengaluru,OUT02,WEB,2026-02-01,False,,REGULAR
+CUST0113,Sanaya Dutt,9908105350,customer113@gmail.com,HSR Layout,560102,Bengaluru,OUT03,APP,2026-05-04,False,,ONE_TIME
+CUST0114,Shivani Lad,9981162165,customer114@gmail.com,Koramangala,560034,Bengaluru,OUT05,AGGREGATOR,2026-05-10,True,,OCCASIONAL
+CUST0115,Vedhika Khare,9200743161,customer115@gmail.com,Indiranagar,560038,Bengaluru,OUT02,WEB,2025-06-10,False,,ONE_TIME
+CUST0116,Bhavika Keer,9463553340,customer116@gmail.com,HSR Layout,560102,Bengaluru,OUT02,AGGREGATOR,2025-06-08,False,,LOYAL
+CUST0117,Faris Devi,9817843351,customer117@gmail.com,Indiranagar,560038,Bengaluru,OUT03,APP,2025-03-15,True,,OCCASIONAL
+CUST0118,Michael Kala,9280005054,customer118@gmail.com,HSR Layout,560102,Bengaluru,OUT01,WEB,2025-01-13,False,,ONE_TIME
+CUST0119,Ganga Shukla,9613858150,customer119@gmail.com,BTM Layout,560076,Bengaluru,OUT05,POS,2025-09-17,True,,LAPSED
+CUST0120,Osha Ramachandran,9886154196,customer120@gmail.com,Whitefield,560066,Bengaluru,OUT04,WEB,2026-08-25,True,,ONE_TIME
+CUST0121,Lajita Sood,9240302934,customer121@gmail.com,Bellandur,560103,Bengaluru,OUT01,POS,2024-12-04,False,,OCCASIONAL
+CUST0122,Chanchal Ramakrishnan,9196275533,customer122@gmail.com,Indiranagar,560038,Bengaluru,OUT05,WEB,2026-07-20,False,,ONE_TIME
+CUST0123,Thomas Sura,9924837808,customer123@gmail.com,Bellandur,560103,Bengaluru,OUT02,APP,2025-05-02,True,,OCCASIONAL
+CUST0124,Vedika Balakrishnan,9521168643,customer124@gmail.com,Indiranagar,560038,Bengaluru,OUT04,AGGREGATOR,2025-08-29,False,,OCCASIONAL
+CUST0125,Noah Sibal,9218005160,customer125@gmail.com,Whitefield,560066,Bengaluru,OUT01,APP,2026-09-04,False,,ONE_TIME
+CUST0126,Meera Bala,9954968789,customer126@gmail.com,HSR Layout,560102,Bengaluru,OUT04,AGGREGATOR,2025-01-27,False,,OCCASIONAL
+CUST0127,Krishna Shenoy,9186781627,customer127@gmail.com,BTM Layout,560076,Bengaluru,OUT04,POS,2025-04-06,True,,OCCASIONAL
+CUST0128,Ladli Narang,9310596861,customer128@gmail.com,Koramangala,560034,Bengaluru,OUT05,POS,2025-04-27,True,,ONE_TIME
+CUST0129,Geetika Raghavan,9416887653,customer129@gmail.com,Koramangala,560034,Bengaluru,OUT05,AGGREGATOR,2025-06-12,True,,ONE_TIME
+CUST0130,Zayyan Bumb,9947389854,customer130@gmail.com,Electronic City,560100,Bengaluru,OUT04,APP,2025-10-25,True,,ONE_TIME
+CUST0131,Inaya Kapur,9284177510,customer131@gmail.com,HSR Layout,560102,Bengaluru,OUT03,AGGREGATOR,2026-02-28,False,,ONE_TIME
+CUST0132,Azaan Kota,9145255693,customer132@gmail.com,HSR Layout,560102,Bengaluru,OUT04,AGGREGATOR,2025-04-18,True,,REGULAR
+CUST0133,Michael Khare,9352337786,customer133@gmail.com,HSR Layout,560102,Bengaluru,OUT04,APP,2025-02-26,True,,ONE_TIME
+CUST0134,Tejas Shroff,9243567190,customer134@gmail.com,Indiranagar,560038,Bengaluru,OUT02,AGGREGATOR,2026-04-03,False,,LAPSED
+CUST0135,Oliver Contractor,9023679462,customer135@gmail.com,Koramangala,560034,Bengaluru,OUT02,AGGREGATOR,2026-05-28,False,,ONE_TIME
+CUST0136,Deepa Chokshi,9089517566,customer136@gmail.com,Koramangala,560034,Bengaluru,OUT03,APP,2026-01-09,True,,LAPSED
+CUST0137,Keya Ranganathan,9902364207,customer137@gmail.com,Indiranagar,560038,Bengaluru,OUT05,WEB,2026-09-20,False,,OCCASIONAL
+CUST0138,Faqid Kibe,9382944015,customer138@gmail.com,Indiranagar,560038,Bengaluru,OUT05,WEB,2025-02-09,False,,CRM_ONLY
+CUST0139,Jai Barman,9989885695,customer139@gmail.com,HSR Layout,560102,Bengaluru,OUT03,AGGREGATOR,2025-07-31,False,,ONE_TIME
+CUST0140,Kamala Biswas,9884237278,customer140@gmail.com,Marathahalli,560037,Bengaluru,OUT03,POS,2025-11-19,False,,CRM_ONLY
+CUST0141,Advik Salvi,9206809438,customer141@gmail.com,Electronic City,560100,Bengaluru,OUT02,APP,2026-06-28,False,,REGULAR
+CUST0142,Rachita Pathak,9722228837,customer142@gmail.com,Indiranagar,560038,Bengaluru,OUT01,AGGREGATOR,2026-02-17,True,,ONE_TIME
+CUST0143,Michael Saran,9750464988,customer143@gmail.com,Bellandur,560103,Bengaluru,OUT02,WEB,2025-04-02,False,,OCCASIONAL
+CUST0144,Veda Shroff,9250745536,customer144@gmail.com,Whitefield,560066,Bengaluru,OUT04,POS,2025-09-30,False,,REGULAR
+CUST0145,Ekantika Korpal,9306313812,customer145@gmail.com,Electronic City,560100,Bengaluru,OUT04,WEB,2026-07-04,False,,REGULAR
+CUST0146,Arya Seshadri,9144734459,customer146@gmail.com,HSR Layout,560102,Bengaluru,OUT01,WEB,2025-05-19,True,,ONE_TIME
+CUST0147,Ladli Nayar,9581874041,customer147@gmail.com,BTM Layout,560076,Bengaluru,OUT04,WEB,2024-12-20,False,,OCCASIONAL
+CUST0148,Qabil Sura,9553608464,customer148@gmail.com,BTM Layout,560076,Bengaluru,OUT03,WEB,2025-04-27,False,,ONE_TIME
+CUST0149,Harini Mammen,9592018915,customer149@gmail.com,Whitefield,560066,Bengaluru,OUT03,WEB,2026-08-08,False,,OCCASIONAL
+CUST0150,Advaith Varughese,9647832611,customer150@gmail.com,BTM Layout,560076,Bengaluru,OUT04,AGGREGATOR,2026-09-24,True,,ONE_TIME
+CUST0151,Wyatt Ray,9033676387,customer151@gmail.com,BTM Layout,560076,Bengaluru,OUT05,AGGREGATOR,2025-11-07,False,,ONE_TIME
+CUST0152,Vamakshi Swaminathan,9181227723,customer152@gmail.com,Indiranagar,560038,Bengaluru,OUT01,AGGREGATOR,2025-10-09,True,,OCCASIONAL
+CUST0153,Girik Menon,9037021683,customer153@gmail.com,HSR Layout,560102,Bengaluru,OUT03,AGGREGATOR,2025-05-04,True,,ONE_TIME
+CUST0154,Damini Pillay,9180683495,customer154@gmail.com,Electronic City,560100,Bengaluru,OUT05,AGGREGATOR,2025-10-27,True,,OCCASIONAL
+CUST0155,Pavani Narayanan,9961566556,customer155@gmail.com,Electronic City,560100,Bengaluru,OUT03,AGGREGATOR,2025-08-03,True,,OCCASIONAL
+CUST0156,Anika Mohan,9843230883,customer156@gmail.com,Bellandur,560103,Bengaluru,OUT05,POS,2025-05-24,False,,LOYAL
+CUST0157,Reyansh Mutti,9940422034,customer157@gmail.com,Marathahalli,560037,Bengaluru,OUT04,APP,2025-02-21,True,,ONE_TIME
+CUST0158,Rehaan Kalita,9768206576,customer158@gmail.com,Electronic City,560100,Bengaluru,OUT03,WEB,2026-05-01,False,,ONE_TIME
+CUST0159,Barkha Chaudhry,9101144743,customer159@gmail.com,Whitefield,560066,Bengaluru,OUT01,POS,2026-07-05,True,,ONE_TIME
+CUST0160,Utkarsh Patel,9921400024,customer160@gmail.com,Bellandur,560103,Bengaluru,OUT03,AGGREGATOR,2025-04-04,True,,REGULAR
+CUST0161,Jonathan Mahal,9389070418,customer161@gmail.com,Marathahalli,560037,Bengaluru,OUT01,POS,2024-12-31,True,,ONE_TIME
+CUST0162,Brinda Date,9392917062,customer162@gmail.com,Marathahalli,560037,Bengaluru,OUT03,WEB,2026-02-19,True,,LAPSED
+CUST0163,Harshil Arora,9609526188,customer163@gmail.com,HSR Layout,560102,Bengaluru,OUT01,APP,2026-01-05,False,,ONE_TIME
+CUST0164,Varenya Sastry,9312170074,customer164@gmail.com,Whitefield,560066,Bengaluru,OUT03,POS,2025-07-26,True,,OCCASIONAL
+CUST0165,Zayyan Sridhar,9106996067,customer165@gmail.com,Indiranagar,560038,Bengaluru,OUT02,AGGREGATOR,2025-02-17,True,,ONE_TIME
+CUST0166,Nandini Swamy,9356387037,customer166@gmail.com,Electronic City,560100,Bengaluru,OUT01,AGGREGATOR,2025-01-20,False,,OCCASIONAL
+CUST0167,Max Dixit,9554553485,customer167@gmail.com,Whitefield,560066,Bengaluru,OUT01,APP,2026-06-20,False,,LAPSED
+CUST0168,Frederick Kothari,9223063108,customer168@gmail.com,HSR Layout,560102,Bengaluru,OUT03,POS,2025-02-20,False,,LOYAL
+CUST0169,Upkaar Virk,9167124306,customer169@gmail.com,Koramangala,560034,Bengaluru,OUT02,APP,2025-08-23,True,,ONE_TIME
+CUST0170,Chameli Sanghvi,9240586572,customer170@gmail.com,BTM Layout,560076,Bengaluru,OUT02,POS,2025-07-01,True,,ONE_TIME
+CUST0171,Hardik Johal,9924808059,customer171@gmail.com,Marathahalli,560037,Bengaluru,OUT03,POS,2026-02-10,False,,LAPSED
+CUST0172,Finn Dugar,9578025123,customer172@gmail.com,HSR Layout,560102,Bengaluru,OUT05,APP,2025-05-16,True,,LOYAL
+CUST0173,Naksh Agate,9557756741,customer173@gmail.com,Whitefield,560066,Bengaluru,OUT05,AGGREGATOR,2025-09-11,False,,OCCASIONAL
+CUST0174,Bishakha Bali,9655995984,customer174@gmail.com,Marathahalli,560037,Bengaluru,OUT03,APP,2025-05-11,True,,ONE_TIME
+CUST0175,Sudiksha Bobal,9357349002,customer175@gmail.com,Koramangala,560034,Bengaluru,OUT05,APP,2026-03-26,False,,LAPSED
+CUST0176,Rudra Sandal,9092379895,customer176@gmail.com,Whitefield,560066,Bengaluru,OUT01,POS,2025-02-18,False,,ONE_TIME
+CUST0177,Manthan Lata,9313528039,customer177@gmail.com,Indiranagar,560038,Bengaluru,OUT03,AGGREGATOR,2026-07-01,True,,ONE_TIME
+CUST0178,Darpan Gandhi,9487806083,customer178@gmail.com,Koramangala,560034,Bengaluru,OUT03,WEB,2026-06-07,False,,LAPSED
+CUST0179,Reva Dash,9488266073,customer179@gmail.com,Electronic City,560100,Bengaluru,OUT05,POS,2025-10-24,False,,ONE_TIME
+CUST0180,Neha Magar,9515207345,customer180@gmail.com,Indiranagar,560038,Bengaluru,OUT02,AGGREGATOR,2025-11-15,False,,ONE_TIME
+CUST0181,Raksha Buch,9713475234,customer181@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2026-01-22,True,,OCCASIONAL
+CUST0182,Ekantika Krishna,9461672073,customer182@gmail.com,Indiranagar,560038,Bengaluru,OUT01,AGGREGATOR,2024-12-18,False,,LAPSED
+CUST0183,Ansh Luthra,9313671388,customer183@gmail.com,Whitefield,560066,Bengaluru,OUT04,POS,2026-01-07,True,,ONE_TIME
+CUST0184,Upma Venkataraman,9137810998,customer184@gmail.com,Electronic City,560100,Bengaluru,OUT01,WEB,2026-03-01,True,,OCCASIONAL
+CUST0185,Pratyush Sarin,9343725756,customer185@gmail.com,Whitefield,560066,Bengaluru,OUT01,AGGREGATOR,2026-02-17,True,,ONE_TIME
+CUST0186,Gavin Singhal,9202624906,customer186@gmail.com,BTM Layout,560076,Bengaluru,OUT01,POS,2025-07-31,False,,LAPSED
+CUST0187,Ekani Cheema,9862390385,customer187@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2026-07-23,True,,OCCASIONAL
+CUST0188,Nisha Tandon,9093470633,customer188@gmail.com,Electronic City,560100,Bengaluru,OUT01,WEB,2025-06-19,False,,OCCASIONAL
+CUST0189,Balhaar Sha,9880521860,customer189@gmail.com,Marathahalli,560037,Bengaluru,OUT05,APP,2025-01-30,False,,ONE_TIME
+CUST0190,Ekiya D’Alia,9219935215,customer190@gmail.com,HSR Layout,560102,Bengaluru,OUT02,WEB,2026-10-10,True,,ONE_TIME
+CUST0191,Yoshita Agarwal,9497651057,customer191@gmail.com,Whitefield,560066,Bengaluru,OUT03,APP,2026-03-05,True,,CRM_ONLY
+CUST0192,Odika Bhagat,9784449892,customer192@gmail.com,HSR Layout,560102,Bengaluru,OUT01,APP,2025-04-10,True,,ONE_TIME
+CUST0193,Wishi Sathe,9096665200,customer193@gmail.com,Bellandur,560103,Bengaluru,OUT02,AGGREGATOR,2026-05-15,False,,ONE_TIME
+CUST0194,Amara Deep,9134124999,customer194@gmail.com,HSR Layout,560102,Bengaluru,OUT02,APP,2026-09-10,True,,CRM_ONLY
+CUST0195,Vedhika Dara,9194668847,customer195@gmail.com,Marathahalli,560037,Bengaluru,OUT03,AGGREGATOR,2024-12-20,True,,OCCASIONAL
+CUST0196,Nathan Mukhopadhyay,9548095375,customer196@gmail.com,Koramangala,560034,Bengaluru,OUT02,WEB,2025-12-20,False,,ONE_TIME
+CUST0197,Girik Kar,9338446051,customer197@gmail.com,Bellandur,560103,Bengaluru,OUT01,POS,2026-10-25,True,,LOYAL
+CUST0198,Triya Dalal,9796144157,customer198@gmail.com,HSR Layout,560102,Bengaluru,OUT04,POS,2026-02-26,False,,LOYAL
+CUST0199,Wishi Manne,9367170760,customer199@gmail.com,Marathahalli,560037,Bengaluru,OUT05,APP,2025-11-21,False,,OCCASIONAL
+CUST0200,Ojasvi Subramanian,9501388117,customer200@gmail.com,Koramangala,560034,Bengaluru,OUT04,WEB,2026-10-17,False,,ONE_TIME
+CUST0201,Tanmayi Dhillon,9792189070,customer201@gmail.com,Bellandur,560103,Bengaluru,OUT04,POS,2025-08-25,False,,LAPSED
+CUST0202,Ekaraj Majumdar,9254406256,customer202@gmail.com,HSR Layout,560102,Bengaluru,OUT01,APP,2026-05-24,True,,ONE_TIME
+CUST0203,Harini Tripathi,9031056301,customer203@gmail.com,Whitefield,560066,Bengaluru,OUT02,WEB,2025-06-05,True,,REGULAR
+CUST0204,Barkha Misra,9973073887,customer204@gmail.com,Indiranagar,560038,Bengaluru,OUT03,AGGREGATOR,2026-07-09,True,,OCCASIONAL
+CUST0205,Manthan Sekhon,9183422059,customer205@gmail.com,Indiranagar,560038,Bengaluru,OUT04,WEB,2025-12-12,False,,LAPSED
+CUST0206,Gaurangi Purohit,9635931556,customer206@gmail.com,Bellandur,560103,Bengaluru,OUT02,APP,2025-10-14,False,,LOYAL
+CUST0207,Ranbir Khare,9900618794,customer207@gmail.com,BTM Layout,560076,Bengaluru,OUT03,APP,2026-01-04,True,,OCCASIONAL
+CUST0208,Nirja Bassi,9662035713,customer208@gmail.com,Marathahalli,560037,Bengaluru,OUT05,POS,2025-07-10,True,,ONE_TIME
+CUST0209,Lakshmi Raju,9189440114,customer209@gmail.com,BTM Layout,560076,Bengaluru,OUT04,AGGREGATOR,2026-10-22,True,,OCCASIONAL
+CUST0210,Warhi Bansal,9827352678,customer210@gmail.com,BTM Layout,560076,Bengaluru,OUT01,APP,2025-02-26,False,,CRM_ONLY
+CUST0211,Harish Sarraf,9833516117,customer211@gmail.com,Electronic City,560100,Bengaluru,OUT03,POS,2025-02-07,False,,ONE_TIME
+CUST0212,Alexander Dhawan,9442492317,customer212@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2025-09-12,True,,CRM_ONLY
+CUST0213,Falan Singh,9791348337,customer213@gmail.com,Indiranagar,560038,Bengaluru,OUT05,APP,2026-05-31,True,,ONE_TIME
+CUST0214,Hamsini Rao,9747509650,customer214@gmail.com,Bellandur,560103,Bengaluru,OUT01,POS,2026-02-27,False,,OCCASIONAL
+CUST0215,Lajita Nadig,9076222576,customer215@gmail.com,Electronic City,560100,Bengaluru,OUT02,APP,2026-02-11,False,,OCCASIONAL
+CUST0216,Balendra Biswas,9195155298,customer216@gmail.com,HSR Layout,560102,Bengaluru,OUT02,POS,2025-05-13,False,,CRM_ONLY
+CUST0217,Utkarsh Chana,9634146104,customer217@gmail.com,Whitefield,560066,Bengaluru,OUT05,AGGREGATOR,2025-09-29,False,,ONE_TIME
+CUST0218,Harish Sawhney,9387659741,customer218@gmail.com,Bellandur,560103,Bengaluru,OUT01,AGGREGATOR,2025-03-26,False,,OCCASIONAL
+CUST0219,Ayush Batra,9674228693,customer219@gmail.com,BTM Layout,560076,Bengaluru,OUT03,AGGREGATOR,2025-07-15,False,,REGULAR
+CUST0220,Chaaya Parmer,9043417611,customer220@gmail.com,Indiranagar,560038,Bengaluru,OUT03,POS,2025-08-19,False,,REGULAR
+CUST0221,Yash Wali,9544659338,customer221@gmail.com,Marathahalli,560037,Bengaluru,OUT04,WEB,2025-09-14,True,,LAPSED
+CUST0222,Onkar Gill,9167781530,customer222@gmail.com,Bellandur,560103,Bengaluru,OUT02,WEB,2025-01-24,False,,ONE_TIME
+CUST0223,Wridesh Tank,9018734608,customer223@gmail.com,Koramangala,560034,Bengaluru,OUT02,APP,2026-08-30,False,,OCCASIONAL
+CUST0224,Vincent Shenoy,9535163593,customer224@gmail.com,Marathahalli,560037,Bengaluru,OUT03,POS,2026-02-19,True,,OCCASIONAL
+CUST0225,Aadhya Andra,9658809905,customer225@gmail.com,BTM Layout,560076,Bengaluru,OUT01,WEB,2026-08-21,True,,LOYAL
+CUST0226,Bhavna Dugar,9273333564,customer226@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2025-01-20,False,,REGULAR
+CUST0227,Chandani Samra,9819610074,customer227@gmail.com,Marathahalli,560037,Bengaluru,OUT02,POS,2026-03-28,True,,CRM_ONLY
+CUST0228,Chasmum Issac,9644764155,customer228@gmail.com,Bellandur,560103,Bengaluru,OUT04,WEB,2026-10-30,True,,CRM_ONLY
+CUST0229,Hredhaan Khalsa,9165825453,customer229@gmail.com,Koramangala,560034,Bengaluru,OUT05,AGGREGATOR,2025-08-23,False,,ONE_TIME
+CUST0230,Chakrika Merchant,9146179974,customer230@gmail.com,Indiranagar,560038,Bengaluru,OUT05,POS,2024-12-15,True,,REGULAR
+CUST0231,Anvi Anand,9479067303,customer231@gmail.com,Koramangala,560034,Bengaluru,OUT04,AGGREGATOR,2025-12-31,False,,LOYAL
+CUST0232,Watika Mangat,9533921653,customer232@gmail.com,Electronic City,560100,Bengaluru,OUT01,AGGREGATOR,2026-05-27,True,,OCCASIONAL
+CUST0233,Indira Kanda,9562704107,customer233@gmail.com,Electronic City,560100,Bengaluru,OUT02,WEB,2026-02-18,False,,OCCASIONAL
+CUST0234,Laksh Chatterjee,9801151482,customer234@gmail.com,HSR Layout,560102,Bengaluru,OUT04,APP,2026-08-24,True,,OCCASIONAL
+CUST0235,Dayamai Sastry,9301914972,customer235@gmail.com,Bellandur,560103,Bengaluru,OUT02,APP,2024-12-23,False,,CRM_ONLY
+CUST0236,Karan Chana,9028044499,customer236@gmail.com,HSR Layout,560102,Bengaluru,OUT04,AGGREGATOR,2026-08-28,False,,ONE_TIME
+CUST0237,Ojasvi Gill,9254273359,customer237@gmail.com,Indiranagar,560038,Bengaluru,OUT05,WEB,2025-04-19,False,,ONE_TIME
+CUST0238,Yachana Mahajan,9662282546,customer238@gmail.com,HSR Layout,560102,Bengaluru,OUT05,APP,2026-07-04,False,,OCCASIONAL
+CUST0239,Vasatika Merchant,9693000456,customer239@gmail.com,BTM Layout,560076,Bengaluru,OUT02,WEB,2026-05-06,False,,LAPSED
+CUST0240,Ishwar Sidhu,9100968967,customer240@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2026-10-05,False,,ONE_TIME
+CUST0241,Upkaar Ranganathan,9685986249,customer241@gmail.com,Bellandur,560103,Bengaluru,OUT03,AGGREGATOR,2026-10-08,False,,REGULAR
+CUST0242,Gautam Rana,9272039281,customer242@gmail.com,Indiranagar,560038,Bengaluru,OUT04,APP,2024-12-09,False,,ONE_TIME
+CUST0243,Suhani Pillay,9141726971,customer243@gmail.com,Indiranagar,560038,Bengaluru,OUT01,WEB,2026-03-15,False,,REGULAR
+CUST0244,Lakshmi Prabhu,9046003133,customer244@gmail.com,Koramangala,560034,Bengaluru,OUT05,AGGREGATOR,2025-02-13,False,,ONE_TIME
+CUST0245,Urishilla Bakshi,9487750984,customer245@gmail.com,BTM Layout,560076,Bengaluru,OUT03,WEB,2026-02-06,False,,REGULAR
+CUST0246,Timothy Bhatnagar,9096383872,customer246@gmail.com,HSR Layout,560102,Bengaluru,OUT02,POS,2026-02-17,False,,LAPSED
+CUST0247,Chasmum Rege,9623164841,customer247@gmail.com,Koramangala,560034,Bengaluru,OUT02,POS,2025-02-19,True,,CRM_ONLY
+CUST0248,Baljiwan Modi,9405358490,customer248@gmail.com,Koramangala,560034,Bengaluru,OUT03,POS,2026-10-28,False,,OCCASIONAL
+CUST0249,Gunbir Keer,9186468159,customer249@gmail.com,Koramangala,560034,Bengaluru,OUT02,AGGREGATOR,2026-08-13,True,,ONE_TIME
+CUST0250,Lipika Setty,9490711037,customer250@gmail.com,Bellandur,560103,Bengaluru,OUT05,APP,2025-08-16,True,,OCCASIONAL
+CUST0251,Mohammed Sachdeva,9814728489,customer251@gmail.com,Marathahalli,560037,Bengaluru,OUT03,POS,2026-03-03,True,,ONE_TIME
+CUST0252,Nikita Mammen,9392010271,customer252@gmail.com,BTM Layout,560076,Bengaluru,OUT05,APP,2024-12-22,False,,LAPSED
+CUST0253,Teerth Sawhney,9251763180,customer253@gmail.com,Koramangala,560034,Bengaluru,OUT02,POS,2025-10-07,False,,ONE_TIME
+CUST0254,Janani Chaudhary,9487626549,customer254@gmail.com,Koramangala,560034,Bengaluru,OUT05,APP,2026-10-17,False,,OCCASIONAL
+CUST0255,Jagrati Bhat,9608345199,customer255@gmail.com,BTM Layout,560076,Bengaluru,OUT05,APP,2025-09-04,False,,REGULAR
+CUST0256,Jason Sha,9762176941,customer256@gmail.com,Koramangala,560034,Bengaluru,OUT01,WEB,2025-02-02,False,,LOYAL
+CUST0257,Ansh Bedi,9226841051,customer257@gmail.com,Koramangala,560034,Bengaluru,OUT04,POS,2026-06-03,True,,OCCASIONAL
+CUST0258,Jeremiah Jha,9875316373,customer258@gmail.com,Indiranagar,560038,Bengaluru,OUT02,AGGREGATOR,2025-01-17,True,,REGULAR
+CUST0259,Tarak Kaul,9324481943,customer259@gmail.com,Whitefield,560066,Bengaluru,OUT04,APP,2025-07-17,False,,OCCASIONAL
+CUST0260,Aarnav Malhotra,9921601841,customer260@gmail.com,BTM Layout,560076,Bengaluru,OUT02,WEB,2026-07-23,True,,LOYAL
+CUST0261,Kalpit Zachariah,9766198084,customer261@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2025-05-24,False,,REGULAR
+CUST0262,Imaran Bal,9277235851,customer262@gmail.com,Koramangala,560034,Bengaluru,OUT04,POS,2025-03-02,True,,OCCASIONAL
+CUST0263,Wazir Naik,9975438604,customer263@gmail.com,Indiranagar,560038,Bengaluru,OUT05,POS,2024-12-11,False,,LAPSED
+CUST0264,Charles Date,9912604378,customer264@gmail.com,Koramangala,560034,Bengaluru,OUT04,AGGREGATOR,2026-05-03,True,,OCCASIONAL
+CUST0265,Devansh Soni,9847346808,customer265@gmail.com,BTM Layout,560076,Bengaluru,OUT05,POS,2025-10-09,False,,ONE_TIME
+CUST0266,Yochana Chopra,9429577087,customer266@gmail.com,Koramangala,560034,Bengaluru,OUT05,WEB,2025-10-12,True,,ONE_TIME
+CUST0267,Caleb Verma,9136315072,customer267@gmail.com,BTM Layout,560076,Bengaluru,OUT02,POS,2025-06-29,False,,OCCASIONAL
+CUST0268,Darsh Srinivas,9778777385,customer268@gmail.com,Marathahalli,560037,Bengaluru,OUT03,POS,2026-07-16,True,,OCCASIONAL
+CUST0269,Hritik Swaminathan,9345845884,customer269@gmail.com,BTM Layout,560076,Bengaluru,OUT01,APP,2026-04-12,False,,ONE_TIME
+CUST0270,Ethan Buch,9031901111,customer270@gmail.com,HSR Layout,560102,Bengaluru,OUT05,POS,2025-07-13,False,,ONE_TIME
+CUST0271,Dominic Date,9469447010,customer271@gmail.com,HSR Layout,560102,Bengaluru,OUT05,WEB,2025-06-10,False,,OCCASIONAL
+CUST0272,Lakshmi Wali,9567465545,customer272@gmail.com,Electronic City,560100,Bengaluru,OUT02,WEB,2025-06-24,True,,OCCASIONAL
+CUST0273,Hardik Contractor,9497034197,customer273@gmail.com,Electronic City,560100,Bengaluru,OUT02,APP,2026-07-19,True,,OCCASIONAL
+CUST0274,Qushi Seth,9119543276,customer274@gmail.com,BTM Layout,560076,Bengaluru,OUT02,WEB,2026-08-13,False,,OCCASIONAL
+CUST0275,Harinakshi Setty,9513944143,customer275@gmail.com,Koramangala,560034,Bengaluru,OUT05,WEB,2025-09-05,False,,OCCASIONAL
+CUST0276,Dhriti Sane,9429951594,customer276@gmail.com,Indiranagar,560038,Bengaluru,OUT04,POS,2025-07-06,True,,OCCASIONAL
+CUST0277,Kavya Dua,9610623361,customer277@gmail.com,HSR Layout,560102,Bengaluru,OUT03,APP,2026-03-25,True,,OCCASIONAL
+CUST0278,Ekalinga Chand,9086993465,customer278@gmail.com,Koramangala,560034,Bengaluru,OUT03,AGGREGATOR,2026-07-05,True,,CRM_ONLY
+CUST0279,Rachana Char,9743033452,customer279@gmail.com,Bellandur,560103,Bengaluru,OUT04,AGGREGATOR,2026-05-05,False,,OCCASIONAL
+CUST0280,Kalpit Bhasin,9178748513,customer280@gmail.com,BTM Layout,560076,Bengaluru,OUT01,AGGREGATOR,2026-01-14,True,,REGULAR
+CUST0281,Jason Roy,9062145918,customer281@gmail.com,Electronic City,560100,Bengaluru,OUT05,AGGREGATOR,2025-08-04,True,,ONE_TIME
+CUST0282,Charan Mani,9835472713,customer282@gmail.com,Bellandur,560103,Bengaluru,OUT01,WEB,2026-01-24,False,,OCCASIONAL
+CUST0283,Hemang Tripathi,9196074953,customer283@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2025-04-27,False,,REGULAR
+CUST0284,Udarsh Chokshi,9646155810,customer284@gmail.com,BTM Layout,560076,Bengaluru,OUT04,APP,2025-08-02,False,,LAPSED
+CUST0285,Ishwar Mallick,9124932595,customer285@gmail.com,Whitefield,560066,Bengaluru,OUT01,APP,2026-01-05,False,,OCCASIONAL
+CUST0286,Atharv Loke,9886366058,customer286@gmail.com,Koramangala,560034,Bengaluru,OUT02,WEB,2024-12-20,False,,ONE_TIME
+CUST0287,Dayamai Nori,9749125875,customer287@gmail.com,Indiranagar,560038,Bengaluru,OUT04,AGGREGATOR,2025-08-02,True,,ONE_TIME
+CUST0288,Luke Rattan,9110361495,customer288@gmail.com,BTM Layout,560076,Bengaluru,OUT02,WEB,2025-01-17,True,,LAPSED
+CUST0289,Gavin Wali,9711663294,customer289@gmail.com,Indiranagar,560038,Bengaluru,OUT01,POS,2025-04-29,False,,ONE_TIME
+CUST0290,Sudiksha Om,9701750120,customer290@gmail.com,Koramangala,560034,Bengaluru,OUT01,POS,2025-03-20,True,,ONE_TIME
+CUST0291,Ekta Chad,9526017253,customer291@gmail.com,HSR Layout,560102,Bengaluru,OUT05,POS,2026-08-10,True,,ONE_TIME
+CUST0292,Nakul Bawa,9875791707,customer292@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2026-03-16,False,,ONE_TIME
+CUST0293,Saanvi Samra,9616189454,customer293@gmail.com,BTM Layout,560076,Bengaluru,OUT01,AGGREGATOR,2025-11-04,True,,REGULAR
+CUST0294,Oeshi Mahajan,9543270434,customer294@gmail.com,Electronic City,560100,Bengaluru,OUT04,APP,2025-04-29,False,,OCCASIONAL
+CUST0295,Hemani Sani,9281084619,customer295@gmail.com,Bellandur,560103,Bengaluru,OUT01,AGGREGATOR,2025-02-15,False,,ONE_TIME
+CUST0296,Darika Bath,9561369781,customer296@gmail.com,BTM Layout,560076,Bengaluru,OUT02,WEB,2025-05-03,True,,LAPSED
+CUST0297,Abhimanyu Jayaraman,9591872752,customer297@gmail.com,Marathahalli,560037,Bengaluru,OUT03,AGGREGATOR,2025-06-28,False,,ONE_TIME
+CUST0298,Laksh Kumer,9951414290,customer298@gmail.com,Koramangala,560034,Bengaluru,OUT01,AGGREGATOR,2025-06-20,True,,OCCASIONAL
+CUST0299,Abhimanyu Tank,9936160077,customer299@gmail.com,Bellandur,560103,Bengaluru,OUT02,WEB,2026-05-06,False,,CRM_ONLY
+CUST0300,Kai Rai,9423859049,customer300@gmail.com,Marathahalli,560037,Bengaluru,OUT04,WEB,2025-12-07,False,,ONE_TIME
+CUST0301,Xiti Pandya,9401678143,customer301@gmail.com,Marathahalli,560037,Bengaluru,OUT04,POS,2025-01-19,False,,OCCASIONAL
+CUST0302,Rajata Bahl,9665485349,customer302@gmail.com,BTM Layout,560076,Bengaluru,OUT03,WEB,2025-10-17,True,,OCCASIONAL
+CUST0303,Dhriti Sanghvi,9008370830,customer303@gmail.com,BTM Layout,560076,Bengaluru,OUT03,AGGREGATOR,2026-01-05,False,,OCCASIONAL
+CUST0304,Bimala Contractor,9022306811,customer304@gmail.com,BTM Layout,560076,Bengaluru,OUT01,AGGREGATOR,2025-09-09,False,,LAPSED
+CUST0305,Onveer Sharma,9592659335,customer305@gmail.com,Bellandur,560103,Bengaluru,OUT01,APP,2026-07-05,False,,ONE_TIME
+CUST0306,Gaurang Sarkar,9486129269,customer306@gmail.com,Indiranagar,560038,Bengaluru,OUT05,APP,2026-07-14,False,,ONE_TIME
+CUST0307,Rajata Rattan,9225869755,customer307@gmail.com,Electronic City,560100,Bengaluru,OUT01,AGGREGATOR,2025-12-01,False,,ONE_TIME
+CUST0308,Dayita Nori,9276384524,customer308@gmail.com,Bellandur,560103,Bengaluru,OUT05,APP,2025-05-04,True,,ONE_TIME
+CUST0309,Faraj Uppal,9651468926,customer309@gmail.com,Marathahalli,560037,Bengaluru,OUT05,POS,2026-02-16,True,,ONE_TIME
+CUST0310,Ikshita Panchal,9311634380,customer310@gmail.com,HSR Layout,560102,Bengaluru,OUT04,WEB,2026-04-23,False,,OCCASIONAL
+CUST0311,Warinder Chauhan,9626411284,customer311@gmail.com,Marathahalli,560037,Bengaluru,OUT04,POS,2025-03-12,True,,LOYAL
+CUST0312,Oscar Dua,9112861894,customer312@gmail.com,Koramangala,560034,Bengaluru,OUT01,POS,2026-05-16,False,,LAPSED
+CUST0313,Peter Tak,9689436097,customer313@gmail.com,Whitefield,560066,Bengaluru,OUT02,POS,2025-10-20,True,,ONE_TIME
+CUST0314,Ekantika Mutti,9589928218,customer314@gmail.com,BTM Layout,560076,Bengaluru,OUT05,AGGREGATOR,2025-03-15,True,,REGULAR
+CUST0315,Upasna Sathe,9921224805,customer315@gmail.com,Indiranagar,560038,Bengaluru,OUT03,AGGREGATOR,2026-02-14,False,,OCCASIONAL
+CUST0316,Daksh Pandey,9698937809,customer316@gmail.com,Koramangala,560034,Bengaluru,OUT01,APP,2025-11-20,False,,ONE_TIME
+CUST0317,Triya Seth,9539381883,customer317@gmail.com,Marathahalli,560037,Bengaluru,OUT03,WEB,2024-12-26,True,,OCCASIONAL
+CUST0318,Bhavini Bose,9972814386,customer318@gmail.com,Koramangala,560034,Bengaluru,OUT03,POS,2026-02-24,False,,ONE_TIME
+CUST0319,Yashica Rajagopalan,9448788865,customer319@gmail.com,BTM Layout,560076,Bengaluru,OUT04,WEB,2025-10-19,False,,ONE_TIME
+CUST0320,Shivani Guha,9676146023,customer320@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2025-07-13,True,,ONE_TIME
+CUST0321,Yachana Dora,9598786734,customer321@gmail.com,Whitefield,560066,Bengaluru,OUT03,APP,2026-10-01,False,,ONE_TIME
+CUST0322,Harshil Oza,9714189829,customer322@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2026-10-18,True,,LOYAL
+CUST0323,Yamini Gera,9280661915,customer323@gmail.com,Koramangala,560034,Bengaluru,OUT05,AGGREGATOR,2024-12-27,False,,ONE_TIME
+CUST0324,Reva Viswanathan,9842298273,customer324@gmail.com,Marathahalli,560037,Bengaluru,OUT02,APP,2025-11-30,False,,ONE_TIME
+CUST0325,Januja Pradhan,9711709242,customer325@gmail.com,Bellandur,560103,Bengaluru,OUT01,POS,2026-09-03,False,,OCCASIONAL
+CUST0326,Nilima Nigam,9136677720,customer326@gmail.com,Koramangala,560034,Bengaluru,OUT01,WEB,2026-03-20,True,,OCCASIONAL
+CUST0327,Gaurika Bhatti,9436687805,customer327@gmail.com,Marathahalli,560037,Bengaluru,OUT03,AGGREGATOR,2025-07-18,False,,LAPSED
+CUST0328,Bhanumati Krishnan,9180114340,customer328@gmail.com,Marathahalli,560037,Bengaluru,OUT02,WEB,2026-04-20,True,,LAPSED
+CUST0329,Gauri Bumb,9394923492,customer329@gmail.com,Electronic City,560100,Bengaluru,OUT05,WEB,2026-01-11,False,,LAPSED
+CUST0330,Inaya Mukherjee,9839718670,customer330@gmail.com,Whitefield,560066,Bengaluru,OUT01,APP,2026-10-08,True,,ONE_TIME
+CUST0331,Kai Chad,9027499037,customer331@gmail.com,Bellandur,560103,Bengaluru,OUT04,AGGREGATOR,2025-07-04,True,,OCCASIONAL
+CUST0332,Falguni Datta,9881081152,customer332@gmail.com,HSR Layout,560102,Bengaluru,OUT05,POS,2026-03-14,True,,ONE_TIME
+CUST0333,Pallavi Trivedi,9407680663,customer333@gmail.com,Indiranagar,560038,Bengaluru,OUT03,APP,2025-08-10,True,,ONE_TIME
+CUST0334,Dayamai Gole,9086495096,customer334@gmail.com,Bellandur,560103,Bengaluru,OUT03,APP,2026-09-26,True,,OCCASIONAL
+CUST0335,Vedika Handa,9882775602,customer335@gmail.com,HSR Layout,560102,Bengaluru,OUT04,POS,2025-05-07,True,,CRM_ONLY
+CUST0336,Mohammed Brahmbhatt,9817276144,customer336@gmail.com,Electronic City,560100,Bengaluru,OUT05,APP,2025-06-25,False,,CRM_ONLY
+CUST0337,Yashica Zacharia,9685484547,customer337@gmail.com,BTM Layout,560076,Bengaluru,OUT05,APP,2026-07-07,False,,ONE_TIME
+CUST0338,Gayathri Deep,9605966795,customer338@gmail.com,Indiranagar,560038,Bengaluru,OUT03,AGGREGATOR,2026-01-22,False,,ONE_TIME
+CUST0339,Nicholas Golla,9083963245,customer339@gmail.com,Indiranagar,560038,Bengaluru,OUT01,POS,2026-07-04,False,,CRM_ONLY
+CUST0340,Raksha Bassi,9447835707,customer340@gmail.com,Bellandur,560103,Bengaluru,OUT02,APP,2025-09-13,False,,OCCASIONAL
+CUST0341,Sachi Mane,9047377483,customer341@gmail.com,Whitefield,560066,Bengaluru,OUT02,APP,2026-05-10,True,,OCCASIONAL
+CUST0342,Vivaan Walla,9768150114,customer342@gmail.com,Marathahalli,560037,Bengaluru,OUT05,AGGREGATOR,2025-05-16,False,,LAPSED
+CUST0343,Rishi Pillai,9693663310,customer343@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2026-03-19,True,,ONE_TIME
+CUST0344,Triya Manda,9266467134,customer344@gmail.com,Bellandur,560103,Bengaluru,OUT04,POS,2026-05-28,True,,ONE_TIME
+CUST0345,Neel Iyengar,9117948525,customer345@gmail.com,Marathahalli,560037,Bengaluru,OUT01,WEB,2026-06-13,True,,REGULAR
+CUST0346,Zashil Ben,9184445790,customer346@gmail.com,Marathahalli,560037,Bengaluru,OUT04,AGGREGATOR,2026-02-21,True,,LAPSED
+CUST0347,Harshil Varty,9754308444,customer347@gmail.com,BTM Layout,560076,Bengaluru,OUT04,AGGREGATOR,2026-07-18,True,,ONE_TIME
+CUST0348,Fiyaz Dyal,9174455698,customer348@gmail.com,Bellandur,560103,Bengaluru,OUT02,WEB,2025-06-08,False,,OCCASIONAL
+CUST0349,Rajeshri Chand,9986777862,customer349@gmail.com,Indiranagar,560038,Bengaluru,OUT04,APP,2026-09-23,True,,OCCASIONAL
+CUST0350,Shravya Palla,9161493200,customer350@gmail.com,Electronic City,560100,Bengaluru,OUT03,APP,2026-09-12,True,,LAPSED
+CUST0351,Chatresh Randhawa,9880046122,customer351@gmail.com,BTM Layout,560076,Bengaluru,OUT03,POS,2025-11-16,False,,LAPSED
+CUST0352,Libni Bumb,9888610979,customer352@gmail.com,Indiranagar,560038,Bengaluru,OUT01,POS,2025-08-19,True,,OCCASIONAL
+CUST0353,Eiravati Chaudhary,9511237774,customer353@gmail.com,Indiranagar,560038,Bengaluru,OUT02,WEB,2026-07-10,False,,ONE_TIME
+CUST0354,Madhav Devan,9812970842,customer354@gmail.com,Whitefield,560066,Bengaluru,OUT01,WEB,2024-12-26,False,,LAPSED
+CUST0355,Liam Singh,9746275714,customer355@gmail.com,Marathahalli,560037,Bengaluru,OUT04,WEB,2025-10-10,True,,LAPSED
+CUST0356,Fariq Bahl,9477503474,customer356@gmail.com,Marathahalli,560037,Bengaluru,OUT01,APP,2025-05-28,True,,ONE_TIME
+CUST0357,Pallavi Choudhry,9997894878,customer357@gmail.com,BTM Layout,560076,Bengaluru,OUT03,POS,2026-05-27,False,,ONE_TIME
+CUST0358,Charvi Dara,9961468664,customer358@gmail.com,BTM Layout,560076,Bengaluru,OUT04,APP,2025-01-02,False,,CRM_ONLY
+CUST0359,Tanvi Bhatnagar,9053785525,customer359@gmail.com,Electronic City,560100,Bengaluru,OUT05,WEB,2025-02-15,True,,REGULAR
+CUST0360,Amol Varma,9085283457,customer360@gmail.com,BTM Layout,560076,Bengaluru,OUT03,WEB,2026-01-06,True,,LAPSED
+CUST0361,Bishakha Sanghvi,9061274989,customer361@gmail.com,HSR Layout,560102,Bengaluru,OUT03,WEB,2024-12-01,False,,OCCASIONAL
+CUST0362,Wridesh Saha,9685137151,customer362@gmail.com,BTM Layout,560076,Bengaluru,OUT04,POS,2025-04-10,True,,OCCASIONAL
+CUST0363,Jalsa Bir,9780084435,customer363@gmail.com,Marathahalli,560037,Bengaluru,OUT03,AGGREGATOR,2026-09-28,False,,OCCASIONAL
+CUST0364,Madhavi Singhal,9969741544,customer364@gmail.com,Indiranagar,560038,Bengaluru,OUT02,AGGREGATOR,2024-12-30,False,,LOYAL
+CUST0365,Kashvi Kulkarni,9015918132,customer365@gmail.com,Whitefield,560066,Bengaluru,OUT01,WEB,2026-05-07,False,,CRM_ONLY
+CUST0366,Ekansh Pai,9934715088,customer366@gmail.com,HSR Layout,560102,Bengaluru,OUT02,AGGREGATOR,2025-05-17,True,,ONE_TIME
+CUST0367,Gaurangi Deol,9138455974,customer367@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2024-12-31,False,,ONE_TIME
+CUST0368,Parth Shetty,9617066393,customer368@gmail.com,Koramangala,560034,Bengaluru,OUT04,WEB,2026-10-17,True,,OCCASIONAL
+CUST0369,Qabil Deshmukh,9875775151,customer369@gmail.com,Koramangala,560034,Bengaluru,OUT05,APP,2025-01-13,False,,ONE_TIME
+CUST0370,Balhaar Memon,9506592288,customer370@gmail.com,Bellandur,560103,Bengaluru,OUT01,WEB,2025-04-20,False,,ONE_TIME
+CUST0371,Benjamin Mutti,9549310530,customer371@gmail.com,Indiranagar,560038,Bengaluru,OUT05,APP,2026-09-14,False,,REGULAR
+CUST0372,Urvashi Kulkarni,9120341630,customer372@gmail.com,Koramangala,560034,Bengaluru,OUT03,AGGREGATOR,2024-12-25,True,,ONE_TIME
+CUST0373,Bhavika Parikh,9343381275,customer373@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2026-07-26,True,,CRM_ONLY
+CUST0374,Garima Mahajan,9235006905,customer374@gmail.com,Indiranagar,560038,Bengaluru,OUT02,APP,2025-02-25,False,,ONE_TIME
+CUST0375,Rajeshri Ratta,9548571512,customer375@gmail.com,Marathahalli,560037,Bengaluru,OUT05,AGGREGATOR,2026-05-04,True,,ONE_TIME
+CUST0376,Harinakshi Grover,9048290945,customer376@gmail.com,Marathahalli,560037,Bengaluru,OUT03,APP,2025-11-12,False,,ONE_TIME
+CUST0377,Jhalak Venkataraman,9075331152,customer377@gmail.com,Marathahalli,560037,Bengaluru,OUT02,WEB,2025-06-04,False,,ONE_TIME
+CUST0378,Panini Brar,9697263293,customer378@gmail.com,Whitefield,560066,Bengaluru,OUT01,AGGREGATOR,2025-09-27,True,,ONE_TIME
+CUST0379,Chaaya Nagi,9964877576,customer379@gmail.com,Indiranagar,560038,Bengaluru,OUT05,POS,2025-02-09,False,,REGULAR
+CUST0380,Chakrika Mohan,9638831760,customer380@gmail.com,Bellandur,560103,Bengaluru,OUT03,APP,2025-10-08,False,,LAPSED
+CUST0381,Ojas Sawhney,9077671868,customer381@gmail.com,HSR Layout,560102,Bengaluru,OUT02,AGGREGATOR,2025-08-03,False,,ONE_TIME
+CUST0382,Ira Saran,9047609612,customer382@gmail.com,Bellandur,560103,Bengaluru,OUT02,APP,2025-06-10,True,,OCCASIONAL
+CUST0383,Falan Ravi,9010252571,customer383@gmail.com,Koramangala,560034,Bengaluru,OUT05,WEB,2025-08-11,False,,OCCASIONAL
+CUST0384,Azaan Dhar,9046683841,customer384@gmail.com,Bellandur,560103,Bengaluru,OUT04,WEB,2026-07-17,True,,ONE_TIME
+CUST0385,Bakhshi Date,9822440105,customer385@gmail.com,Koramangala,560034,Bengaluru,OUT02,AGGREGATOR,2025-01-16,True,,ONE_TIME
+CUST0386,Janaki Rajagopal,9913060407,customer386@gmail.com,BTM Layout,560076,Bengaluru,OUT03,APP,2026-09-25,True,,ONE_TIME
+CUST0387,Mitesh Sengupta,9498852054,customer387@gmail.com,Indiranagar,560038,Bengaluru,OUT04,POS,2026-09-25,True,,OCCASIONAL
+CUST0388,Sachi Bose,9993867080,customer388@gmail.com,Marathahalli,560037,Bengaluru,OUT01,POS,2026-01-05,True,,ONE_TIME
+CUST0389,Mitali Murthy,9523072560,customer389@gmail.com,Marathahalli,560037,Bengaluru,OUT04,AGGREGATOR,2026-02-27,True,,OCCASIONAL
+CUST0390,Ishaan Bal,9397431150,customer390@gmail.com,HSR Layout,560102,Bengaluru,OUT05,APP,2026-04-28,False,,ONE_TIME
+CUST0391,Zarna Ram,9346110155,customer391@gmail.com,BTM Layout,560076,Bengaluru,OUT03,APP,2026-08-31,True,,ONE_TIME
+CUST0392,Adweta Lad,9462956128,customer392@gmail.com,Koramangala,560034,Bengaluru,OUT04,WEB,2026-04-06,True,,LOYAL
+CUST0393,Bhavika Swaminathan,9962014646,customer393@gmail.com,BTM Layout,560076,Bengaluru,OUT05,WEB,2025-04-19,False,,ONE_TIME
+CUST0394,Ethan Seth,9318949664,customer394@gmail.com,HSR Layout,560102,Bengaluru,OUT02,AGGREGATOR,2025-03-30,False,,REGULAR
+CUST0395,Gagan Nagarajan,9834800351,customer395@gmail.com,Bellandur,560103,Bengaluru,OUT02,WEB,2026-03-12,True,,LAPSED
+CUST0396,Bina Mital,9912221821,customer396@gmail.com,Whitefield,560066,Bengaluru,OUT03,POS,2026-07-18,True,,ONE_TIME
+CUST0397,Janaki Trivedi,9816832433,customer397@gmail.com,Whitefield,560066,Bengaluru,OUT05,AGGREGATOR,2025-05-05,True,,OCCASIONAL
+CUST0398,Liam Khalsa,9181156346,customer398@gmail.com,Koramangala,560034,Bengaluru,OUT05,APP,2026-06-06,False,,ONE_TIME
+CUST0399,Jalsa Pillay,9730788982,customer399@gmail.com,Indiranagar,560038,Bengaluru,OUT04,POS,2025-10-23,True,,OCCASIONAL
+CUST0400,Gabriel Bhatti,9576544336,customer400@gmail.com,Bellandur,560103,Bengaluru,OUT04,WEB,2025-07-04,False,,OCCASIONAL
+CUST0401,Nirja Rout,9676284224,customer401@gmail.com,Marathahalli,560037,Bengaluru,OUT05,APP,2026-06-29,False,,OCCASIONAL
+CUST0402,Jeremiah Nadig,9207252053,customer402@gmail.com,Bellandur,560103,Bengaluru,OUT04,AGGREGATOR,2026-02-22,False,,ONE_TIME
+CUST0403,Unnati Varughese,9342042092,customer403@gmail.com,Indiranagar,560038,Bengaluru,OUT03,APP,2025-07-29,True,,REGULAR
+CUST0404,Kai Sant,9135362778,customer404@gmail.com,HSR Layout,560102,Bengaluru,OUT05,APP,2025-11-17,False,,ONE_TIME
+CUST0405,Jeet Vasa,9028744564,customer405@gmail.com,Whitefield,560066,Bengaluru,OUT04,APP,2025-03-17,True,,LOYAL
+CUST0406,Neel Naidu,9722554830,customer406@gmail.com,HSR Layout,560102,Bengaluru,OUT04,AGGREGATOR,2026-09-15,True,,CRM_ONLY
+CUST0407,Hiral Venkataraman,9480183746,customer407@gmail.com,BTM Layout,560076,Bengaluru,OUT03,APP,2026-08-18,False,,ONE_TIME
+CUST0408,Zashil Hegde,9477625501,customer408@gmail.com,BTM Layout,560076,Bengaluru,OUT05,AGGREGATOR,2026-02-17,False,,OCCASIONAL
+CUST0409,Jeremiah Mitter,9235115480,customer409@gmail.com,Indiranagar,560038,Bengaluru,OUT05,APP,2026-02-03,True,,OCCASIONAL
+CUST0410,Yadavi Ganguly,9860193225,customer410@gmail.com,Bellandur,560103,Bengaluru,OUT01,WEB,2026-01-18,True,,ONE_TIME
+CUST0411,Onveer Nazareth,9184115409,customer411@gmail.com,HSR Layout,560102,Bengaluru,OUT02,APP,2026-07-12,False,,LOYAL
+CUST0412,Ayush Bumb,9474695562,customer412@gmail.com,Koramangala,560034,Bengaluru,OUT02,AGGREGATOR,2024-12-31,True,,ONE_TIME
+CUST0413,Shivansh Saha,9862354400,customer413@gmail.com,Bellandur,560103,Bengaluru,OUT03,WEB,2026-02-05,False,,OCCASIONAL
+CUST0414,Widisha Mann,9681287491,customer414@gmail.com,Indiranagar,560038,Bengaluru,OUT04,POS,2026-02-22,True,,OCCASIONAL
+CUST0415,Vasudha Konda,9818560799,customer415@gmail.com,Marathahalli,560037,Bengaluru,OUT05,POS,2026-06-16,False,,LOYAL
+CUST0416,Chameli Setty,9017342540,customer416@gmail.com,Bellandur,560103,Bengaluru,OUT04,WEB,2025-01-20,False,,OCCASIONAL
+CUST0417,Nakul Sarraf,9830193740,customer417@gmail.com,HSR Layout,560102,Bengaluru,OUT04,APP,2025-09-16,False,,ONE_TIME
+CUST0418,Samar Oak,9881012530,customer418@gmail.com,Koramangala,560034,Bengaluru,OUT03,APP,2026-01-28,False,,LOYAL
+CUST0419,Eiravati Pai,9320626886,customer419@gmail.com,Indiranagar,560038,Bengaluru,OUT04,WEB,2026-10-13,False,,OCCASIONAL
+CUST0420,Kamala Varma,9007793204,customer420@gmail.com,Koramangala,560034,Bengaluru,OUT03,APP,2025-12-28,True,,ONE_TIME
+CUST0421,Wyatt Shukla,9287811413,customer421@gmail.com,HSR Layout,560102,Bengaluru,OUT05,APP,2025-02-23,False,,REGULAR
+CUST0422,Yug Dhaliwal,9912314334,customer422@gmail.com,Indiranagar,560038,Bengaluru,OUT03,WEB,2025-02-05,True,,OCCASIONAL
+CUST0423,Leena Sahota,9023591598,customer423@gmail.com,Whitefield,560066,Bengaluru,OUT03,POS,2025-05-22,False,,ONE_TIME
+CUST0424,Falak Munshi,9966963683,customer424@gmail.com,Bellandur,560103,Bengaluru,OUT01,WEB,2025-04-11,True,,REGULAR
+CUST0425,Wishi Varma,9653625926,customer425@gmail.com,Indiranagar,560038,Bengaluru,OUT03,APP,2025-10-22,False,,ONE_TIME
+CUST0426,Widisha Bajaj,9760321209,customer426@gmail.com,Bellandur,560103,Bengaluru,OUT03,APP,2025-02-01,False,,ONE_TIME
+CUST0427,Yashasvi Shankar,9370748727,customer427@gmail.com,BTM Layout,560076,Bengaluru,OUT02,APP,2026-10-07,True,,OCCASIONAL
+CUST0428,Ira Bava,9962676334,customer428@gmail.com,Koramangala,560034,Bengaluru,OUT01,AGGREGATOR,2025-01-04,True,,OCCASIONAL
+CUST0429,Upma Mangal,9909911572,customer429@gmail.com,Indiranagar,560038,Bengaluru,OUT04,AGGREGATOR,2025-12-10,False,,ONE_TIME
+CUST0430,Raagini Desai,9114635928,customer430@gmail.com,Bellandur,560103,Bengaluru,OUT01,WEB,2026-08-09,False,,OCCASIONAL
+CUST0431,Neha Pau,9344641947,customer431@gmail.com,Marathahalli,560037,Bengaluru,OUT01,WEB,2024-12-31,True,,LOYAL
+CUST0432,Robert Patil,9513325437,customer432@gmail.com,HSR Layout,560102,Bengaluru,OUT02,APP,2025-12-22,True,,LAPSED
+CUST0433,Libni Thaman,9057499934,customer433@gmail.com,Indiranagar,560038,Bengaluru,OUT04,POS,2025-10-11,True,,CRM_ONLY
+CUST0434,Jagat Dave,9351429754,customer434@gmail.com,BTM Layout,560076,Bengaluru,OUT01,AGGREGATOR,2026-10-13,False,,OCCASIONAL
+CUST0435,Kashvi Nori,9720866662,customer435@gmail.com,Bellandur,560103,Bengaluru,OUT02,WEB,2025-12-25,True,,ONE_TIME
+CUST0436,Maanas Issac,9698076935,customer436@gmail.com,Indiranagar,560038,Bengaluru,OUT05,APP,2026-01-25,False,,OCCASIONAL
+CUST0437,Xiti Baria,9146558577,customer437@gmail.com,Indiranagar,560038,Bengaluru,OUT01,WEB,2024-12-31,True,,ONE_TIME
+CUST0438,Gauri Som,9227601407,customer438@gmail.com,Marathahalli,560037,Bengaluru,OUT05,AGGREGATOR,2025-11-28,False,,OCCASIONAL
+CUST0439,Yutika Dey,9713711948,customer439@gmail.com,Whitefield,560066,Bengaluru,OUT02,POS,2025-07-17,True,,REGULAR
+CUST0440,Nicholas Ramaswamy,9819849160,customer440@gmail.com,Indiranagar,560038,Bengaluru,OUT04,POS,2026-10-24,False,,OCCASIONAL
+CUST0441,Gayathri Tripathi,9002470296,customer441@gmail.com,Koramangala,560034,Bengaluru,OUT01,APP,2026-07-02,True,,OCCASIONAL
+CUST0442,Chandani Soman,9359247636,customer442@gmail.com,BTM Layout,560076,Bengaluru,OUT03,APP,2026-06-24,False,,OCCASIONAL
+CUST0443,Garima Choudhary,9630331467,customer443@gmail.com,Whitefield,560066,Bengaluru,OUT01,POS,2026-10-16,False,,REGULAR
+CUST0444,Avi Som,9972468560,customer444@gmail.com,BTM Layout,560076,Bengaluru,OUT01,WEB,2025-06-03,True,,REGULAR
+CUST0445,Charan Srinivasan,9976247739,customer445@gmail.com,Bellandur,560103,Bengaluru,OUT01,AGGREGATOR,2025-03-29,False,,CRM_ONLY
+CUST0446,Manbir Kibe,9678877040,customer446@gmail.com,Bellandur,560103,Bengaluru,OUT02,AGGREGATOR,2024-12-22,True,,REGULAR
+CUST0447,Rayaan Bahl,9452196190,customer447@gmail.com,BTM Layout,560076,Bengaluru,OUT04,WEB,2025-10-04,True,,REGULAR
+CUST0448,Max Sachar,9769669647,customer448@gmail.com,BTM Layout,560076,Bengaluru,OUT02,POS,2026-03-28,False,,REGULAR
+CUST0449,Yachana Sinha,9377365882,customer449@gmail.com,Indiranagar,560038,Bengaluru,OUT03,POS,2026-08-02,True,,OCCASIONAL
+CUST0450,Lakshit Venkataraman,9079713895,customer450@gmail.com,Koramangala,560034,Bengaluru,OUT03,POS,2025-04-24,True,,ONE_TIME
+CUST0451,Vanya Vora,9893367562,customer451@gmail.com,Marathahalli,560037,Bengaluru,OUT01,AGGREGATOR,2025-08-20,False,,LAPSED
+CUST0452,Tripti Walia,9198446168,customer452@gmail.com,Koramangala,560034,Bengaluru,OUT05,WEB,2025-07-27,False,,OCCASIONAL
+CUST0453,Aishani Sule,9562856229,customer453@gmail.com,Koramangala,560034,Bengaluru,OUT03,APP,2025-04-13,True,,ONE_TIME
+CUST0454,Arya Misra,9892797872,customer454@gmail.com,Whitefield,560066,Bengaluru,OUT01,AGGREGATOR,2025-05-06,False,,OCCASIONAL
+CUST0455,Bhavya Johal,9443307297,customer455@gmail.com,Marathahalli,560037,Bengaluru,OUT01,APP,2026-03-28,False,,OCCASIONAL
+CUST0456,Edhitha Srinivasan,9758874116,customer456@gmail.com,Electronic City,560100,Bengaluru,OUT02,APP,2025-08-01,True,,LAPSED
+CUST0457,Bhavna Dara,9816381783,customer457@gmail.com,Marathahalli,560037,Bengaluru,OUT02,POS,2026-01-05,True,,ONE_TIME
+CUST0458,Megha Pai,9349153417,customer458@gmail.com,HSR Layout,560102,Bengaluru,OUT01,POS,2026-09-29,True,,ONE_TIME
+CUST0459,Bina Basak,9335177960,customer459@gmail.com,Bellandur,560103,Bengaluru,OUT04,WEB,2025-06-19,False,,ONE_TIME
+CUST0460,Hiral Sathe,9310465055,customer460@gmail.com,Electronic City,560100,Bengaluru,OUT01,APP,2026-03-04,False,,REGULAR
+CUST0461,Tanish Jaggi,9464500971,customer461@gmail.com,Koramangala,560034,Bengaluru,OUT04,AGGREGATOR,2026-07-02,True,,LAPSED
+CUST0462,Anita Devan,9557717981,customer462@gmail.com,Whitefield,560066,Bengaluru,OUT01,AGGREGATOR,2025-02-14,False,,ONE_TIME
+CUST0463,Xavier Bedi,9112158095,customer463@gmail.com,BTM Layout,560076,Bengaluru,OUT05,APP,2026-03-13,False,,ONE_TIME
+CUST0464,Viraj Ben,9962099251,customer464@gmail.com,Bellandur,560103,Bengaluru,OUT03,WEB,2025-02-08,True,,OCCASIONAL
+CUST0465,Urmi Chaudhry,9660018215,customer465@gmail.com,BTM Layout,560076,Bengaluru,OUT03,APP,2026-03-21,False,,ONE_TIME
+CUST0466,Abdul Dugar,9023940246,customer466@gmail.com,HSR Layout,560102,Bengaluru,OUT01,WEB,2025-09-10,True,,ONE_TIME
+CUST0467,Vansha Iyengar,9756518373,customer467@gmail.com,HSR Layout,560102,Bengaluru,OUT01,WEB,2026-05-13,True,,CRM_ONLY
+CUST0468,Ekani Mangal,9564309717,customer468@gmail.com,Electronic City,560100,Bengaluru,OUT01,POS,2026-02-25,False,,LOYAL
+CUST0469,Vincent Warrior,9929715858,customer469@gmail.com,Indiranagar,560038,Bengaluru,OUT05,WEB,2026-05-01,False,,ONE_TIME
+CUST0470,Parth Sahni,9568193379,customer470@gmail.com,Marathahalli,560037,Bengaluru,OUT04,APP,2026-08-09,False,,ONE_TIME
+CUST0471,Balhaar Ranganathan,9051137079,customer471@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2026-06-04,False,,OCCASIONAL
+CUST0472,Bimala Barad,9197524988,customer472@gmail.com,Electronic City,560100,Bengaluru,OUT01,WEB,2024-12-06,False,,ONE_TIME
+CUST0473,Gautami Mane,9786020502,customer473@gmail.com,Bellandur,560103,Bengaluru,OUT01,AGGREGATOR,2025-10-14,True,,OCCASIONAL
+CUST0474,Krish Thaman,9459864697,customer474@gmail.com,Marathahalli,560037,Bengaluru,OUT05,WEB,2025-10-23,True,,ONE_TIME
+CUST0475,Isaiah Narayanan,9969996041,customer475@gmail.com,HSR Layout,560102,Bengaluru,OUT02,POS,2025-03-23,False,,REGULAR
+CUST0476,Aarini Grewal,9859433192,customer476@gmail.com,Indiranagar,560038,Bengaluru,OUT03,WEB,2024-12-09,False,,OCCASIONAL
+CUST0477,Chakrika Hans,9227523968,customer477@gmail.com,Koramangala,560034,Bengaluru,OUT04,AGGREGATOR,2025-04-01,True,,REGULAR
+CUST0478,Prisha Varma,9363308131,customer478@gmail.com,Bellandur,560103,Bengaluru,OUT02,POS,2025-07-17,True,,OCCASIONAL
+CUST0479,Girish Goyal,9490724338,customer479@gmail.com,Electronic City,560100,Bengaluru,OUT01,AGGREGATOR,2026-10-18,False,,REGULAR
+CUST0480,Ekiya Kothari,9134381103,customer480@gmail.com,BTM Layout,560076,Bengaluru,OUT01,APP,2024-12-04,True,,OCCASIONAL
+CUST0481,Warinder Sekhon,9999144617,customer481@gmail.com,Marathahalli,560037,Bengaluru,OUT05,AGGREGATOR,2026-05-11,True,,OCCASIONAL
+CUST0482,Chasmum Apte,9110157263,customer482@gmail.com,Koramangala,560034,Bengaluru,OUT04,AGGREGATOR,2025-06-01,False,,ONE_TIME
+CUST0483,Warinder Bhatia,9204671212,customer483@gmail.com,HSR Layout,560102,Bengaluru,OUT04,APP,2026-03-12,False,,LAPSED
+CUST0484,Damyanti Dutta,9787519562,customer484@gmail.com,Whitefield,560066,Bengaluru,OUT04,POS,2025-09-09,False,,ONE_TIME
+CUST0485,Jacob Merchant,9994600436,customer485@gmail.com,HSR Layout,560102,Bengaluru,OUT02,WEB,2025-08-14,False,,OCCASIONAL
+CUST0486,Theodore Deol,9456322343,customer486@gmail.com,Koramangala,560034,Bengaluru,OUT02,POS,2025-10-30,True,,LAPSED
+CUST0487,Kashvi Sagar,9072491193,customer487@gmail.com,Electronic City,560100,Bengaluru,OUT01,POS,2026-04-05,True,,ONE_TIME
+CUST0488,Tejas Kota,9671387562,customer488@gmail.com,Electronic City,560100,Bengaluru,OUT02,AGGREGATOR,2026-03-21,True,,OCCASIONAL
+CUST0489,Sanya Wable,9817159617,customer489@gmail.com,Indiranagar,560038,Bengaluru,OUT01,WEB,2026-04-06,False,,OCCASIONAL
+CUST0490,Isaac Bhatia,9792701528,customer490@gmail.com,BTM Layout,560076,Bengaluru,OUT03,AGGREGATOR,2026-07-03,True,,OCCASIONAL
+CUST0491,Mason Gala,9904950561,customer491@gmail.com,Koramangala,560034,Bengaluru,OUT05,POS,2025-07-17,True,,REGULAR
+CUST0492,Jackson Jha,9736891737,customer492@gmail.com,Marathahalli,560037,Bengaluru,OUT05,WEB,2026-04-15,True,,OCCASIONAL
+CUST0493,Gavin Uppal,9112687475,customer493@gmail.com,Electronic City,560100,Bengaluru,OUT02,WEB,2025-10-07,False,,CRM_ONLY
+CUST0494,Sudiksha Deo,9510201892,customer494@gmail.com,Koramangala,560034,Bengaluru,OUT02,APP,2025-11-24,True,,LOYAL
+CUST0495,Dalbir Shere,9036307574,customer495@gmail.com,Electronic City,560100,Bengaluru,OUT03,POS,2026-03-15,True,,LAPSED
+CUST0496,Anthony Randhawa,9829195977,customer496@gmail.com,Indiranagar,560038,Bengaluru,OUT04,WEB,2025-05-27,True,,OCCASIONAL
+CUST0497,Tejas Bora,9822587127,customer497@gmail.com,BTM Layout,560076,Bengaluru,OUT02,AGGREGATOR,2024-12-31,True,,ONE_TIME
+CUST0498,Devansh Bhasin,9448159123,customer498@gmail.com,Whitefield,560066,Bengaluru,OUT04,APP,2026-09-15,True,,ONE_TIME
+CUST0499,Urmi Balay,9144647170,customer499@gmail.com,Indiranagar,560038,Bengaluru,OUT04,AGGREGATOR,2025-06-18,True,,ONE_TIME
+CUST0500,Krishna Salvi,9108917295,customer500@gmail.com,Koramangala,560034,Bengaluru,OUT01,WEB,2025-08-19,True,,OCCASIONAL
+CUST0501,Saumya Purohit,9245413106,customer501@gmail.com,Indiranagar,560038,Bengaluru,OUT01,POS,2025-08-19,True,,ONE_TIME
+CUST0502,Ijaya Dani,9518402233,customer502@gmail.com,Electronic City,560100,Bengaluru,OUT02,AGGREGATOR,2025-04-03,True,,REGULAR
+CUST0503,Joshua Kapoor,9492920339,customer503@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2026-07-07,True,,OCCASIONAL
+CUST0504,Chanchal Sheth,9431486628,customer504@gmail.com,Electronic City,560100,Bengaluru,OUT04,WEB,2026-03-16,False,,ONE_TIME
+CUST0505,Ladli Karpe,9870091633,customer505@gmail.com,Bellandur,560103,Bengaluru,OUT01,POS,2025-05-22,False,,ONE_TIME
+CUST0506,Mohammed Majumdar,9920913346,customer506@gmail.com,Marathahalli,560037,Bengaluru,OUT05,WEB,2025-04-10,True,,LOYAL
+CUST0507,Azad Saini,9862445583,customer507@gmail.com,Marathahalli,560037,Bengaluru,OUT05,APP,2026-02-03,True,,OCCASIONAL
+CUST0508,Wridesh Jhaveri,9209059903,customer508@gmail.com,Whitefield,560066,Bengaluru,OUT03,AGGREGATOR,2025-01-16,True,,OCCASIONAL
+CUST0509,Sanya Bava,9859422716,customer509@gmail.com,Whitefield,560066,Bengaluru,OUT04,POS,2025-05-20,False,,LAPSED
+CUST0510,Neelima Sarna,9376088030,customer510@gmail.com,Indiranagar,560038,Bengaluru,OUT01,AGGREGATOR,2025-05-13,True,,ONE_TIME
+CUST0511,Daksh Dey,9741594746,customer511@gmail.com,Koramangala,560034,Bengaluru,OUT03,POS,2025-11-17,True,,ONE_TIME
+CUST0512,Vivaan Nagar,9066113494,customer512@gmail.com,Electronic City,560100,Bengaluru,OUT05,WEB,2026-01-08,True,,LOYAL
+CUST0513,Warjas Mittal,9419591262,customer513@gmail.com,Whitefield,560066,Bengaluru,OUT05,POS,2026-08-05,False,,REGULAR
+CUST0514,Odika Mital,9464303421,customer514@gmail.com,BTM Layout,560076,Bengaluru,OUT05,WEB,2025-06-10,True,,REGULAR
+CUST0515,Prisha Tandon,9211209129,customer515@gmail.com,HSR Layout,560102,Bengaluru,OUT03,POS,2025-01-01,True,,CRM_ONLY
+CUST0516,Lakshmi Vohra,9570390323,customer516@gmail.com,HSR Layout,560102,Bengaluru,OUT03,AGGREGATOR,2025-07-11,False,,ONE_TIME
+CUST0517,Nilima Dixit,9970471815,customer517@gmail.com,Marathahalli,560037,Bengaluru,OUT04,POS,2025-06-27,False,,LOYAL
+CUST0518,Urvashi Khosla,9160692261,customer518@gmail.com,Whitefield,560066,Bengaluru,OUT05,WEB,2026-07-17,False,,OCCASIONAL
+CUST0519,Maanas Sheth,9733848732,customer519@gmail.com,Indiranagar,560038,Bengaluru,OUT02,AGGREGATOR,2026-09-01,True,,ONE_TIME
+CUST0520,Omaja Wagle,9818597003,customer520@gmail.com,Electronic City,560100,Bengaluru,OUT02,POS,2025-03-03,False,,OCCASIONAL
+CUST0521,Aadhya Jani,9530749974,customer521@gmail.com,Whitefield,560066,Bengaluru,OUT01,AGGREGATOR,2025-07-19,True,,CRM_ONLY
+CUST0522,Shivani Prabhakar,9324664563,customer522@gmail.com,Indiranagar,560038,Bengaluru,OUT04,AGGREGATOR,2025-02-02,False,,OCCASIONAL
+CUST0523,Charan Loyal,9890907651,customer523@gmail.com,Indiranagar,560038,Bengaluru,OUT03,AGGREGATOR,2025-08-21,True,,LAPSED
+CUST0524,Elijah Guha,9582863458,customer524@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2026-06-16,True,,CRM_ONLY
+CUST0525,Varenya Joshi,9997133947,customer525@gmail.com,Bellandur,560103,Bengaluru,OUT01,WEB,2026-07-31,False,,OCCASIONAL
+CUST0526,Chavvi Aurora,9014630639,customer526@gmail.com,BTM Layout,560076,Bengaluru,OUT04,AGGREGATOR,2025-04-27,True,,ONE_TIME
+CUST0527,Jacob Srinivas,9089626004,customer527@gmail.com,Electronic City,560100,Bengaluru,OUT04,AGGREGATOR,2026-09-01,True,,REGULAR
+CUST0528,Mekhala Khatri,9628093713,customer528@gmail.com,Marathahalli,560037,Bengaluru,OUT04,AGGREGATOR,2025-12-21,True,,ONE_TIME
+CUST0529,Lajita Shukla,9949585817,customer529@gmail.com,Whitefield,560066,Bengaluru,OUT03,WEB,2025-12-08,True,,OCCASIONAL
+CUST0530,Darika Lal,9141819450,customer530@gmail.com,Bellandur,560103,Bengaluru,OUT02,AGGREGATOR,2025-08-08,True,,OCCASIONAL
+CUST0531,Unnati Chaudhari,9071676221,customer531@gmail.com,Koramangala,560034,Bengaluru,OUT03,WEB,2026-06-14,True,,ONE_TIME
+CUST0532,Ekaja Jani,9338149438,customer532@gmail.com,Marathahalli,560037,Bengaluru,OUT05,WEB,2025-08-16,True,,ONE_TIME
+CUST0533,Chakradev Kant,9943514266,customer533@gmail.com,Electronic City,560100,Bengaluru,OUT05,POS,2026-05-02,True,,OCCASIONAL
+CUST0534,Advika Sahni,9816644790,customer534@gmail.com,Bellandur,560103,Bengaluru,OUT05,POS,2025-06-24,False,,REGULAR
+CUST0535,Forum Karpe,9827518937,customer535@gmail.com,Bellandur,560103,Bengaluru,OUT04,AGGREGATOR,2025-08-22,True,,REGULAR
+CUST0536,Xalak Nazareth,9975263996,customer536@gmail.com,Koramangala,560034,Bengaluru,OUT04,POS,2025-05-29,True,,ONE_TIME
+CUST0537,Vritti Sharma,9078573154,customer537@gmail.com,Marathahalli,560037,Bengaluru,OUT02,AGGREGATOR,2025-03-27,True,,REGULAR
+CUST0538,Omkaar Dey,9851691954,customer538@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2026-04-18,False,,ONE_TIME
+CUST0539,Qarin Bhargava,9862592046,customer539@gmail.com,Whitefield,560066,Bengaluru,OUT01,POS,2025-12-01,False,,ONE_TIME
+CUST0540,Chanakya Ahuja,9079671621,customer540@gmail.com,HSR Layout,560102,Bengaluru,OUT04,WEB,2025-09-14,True,,OCCASIONAL
+CUST0541,Ekansh Dora,9296651451,customer541@gmail.com,Electronic City,560100,Bengaluru,OUT03,APP,2024-12-06,True,,REGULAR
+CUST0542,Kashvi Bhasin,9089217446,customer542@gmail.com,HSR Layout,560102,Bengaluru,OUT04,AGGREGATOR,2026-02-05,False,,OCCASIONAL
+CUST0543,Vinaya Babu,9641296681,customer543@gmail.com,BTM Layout,560076,Bengaluru,OUT03,AGGREGATOR,2024-12-04,True,,OCCASIONAL
+CUST0544,Advik Badal,9179100518,customer544@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2025-12-05,False,,ONE_TIME
+CUST0545,Bhavini Badal,9106121076,customer545@gmail.com,Bellandur,560103,Bengaluru,OUT04,AGGREGATOR,2025-11-16,False,,CRM_ONLY
+CUST0546,Praneel Chhabra,9921879175,customer546@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2026-09-03,False,,LAPSED
+CUST0547,Wridesh Handa,9847866453,customer547@gmail.com,Indiranagar,560038,Bengaluru,OUT04,APP,2026-02-06,True,,OCCASIONAL
+CUST0548,Irya Loke,9924689531,customer548@gmail.com,BTM Layout,560076,Bengaluru,OUT04,APP,2026-06-09,False,,ONE_TIME
+CUST0549,Kashvi Ravi,9223130672,customer549@gmail.com,BTM Layout,560076,Bengaluru,OUT02,POS,2025-10-17,False,,CRM_ONLY
+CUST0550,Upkaar Mital,9222579865,customer550@gmail.com,Marathahalli,560037,Bengaluru,OUT04,WEB,2026-03-23,False,,OCCASIONAL
+CUST0551,Azad Chander,9104021465,customer551@gmail.com,HSR Layout,560102,Bengaluru,OUT05,POS,2025-09-09,False,,OCCASIONAL
+CUST0552,Vamakshi Bhalla,9075041905,customer552@gmail.com,Koramangala,560034,Bengaluru,OUT03,POS,2026-02-18,True,,ONE_TIME
+CUST0553,Fitan Tata,9484333074,customer553@gmail.com,Koramangala,560034,Bengaluru,OUT04,WEB,2026-07-14,False,,ONE_TIME
+CUST0554,Girish Wable,9469891281,customer554@gmail.com,BTM Layout,560076,Bengaluru,OUT04,APP,2026-09-04,True,,REGULAR
+CUST0555,Siddharth Soman,9078850608,customer555@gmail.com,Koramangala,560034,Bengaluru,OUT01,POS,2025-06-07,False,,ONE_TIME
+CUST0556,Avni Bali,9036821141,customer556@gmail.com,Whitefield,560066,Bengaluru,OUT05,AGGREGATOR,2025-04-04,False,,OCCASIONAL
+CUST0557,Amol Johal,9652442740,customer557@gmail.com,Electronic City,560100,Bengaluru,OUT01,WEB,2026-01-14,True,,REGULAR
+CUST0558,Faraj Mistry,9672090028,customer558@gmail.com,HSR Layout,560102,Bengaluru,OUT04,POS,2025-03-23,False,,OCCASIONAL
+CUST0559,Lopa Zachariah,9255873415,customer559@gmail.com,Whitefield,560066,Bengaluru,OUT02,WEB,2025-07-20,False,,OCCASIONAL
+CUST0560,Farhan Tella,9985712138,customer560@gmail.com,Indiranagar,560038,Bengaluru,OUT02,AGGREGATOR,2026-05-05,True,,ONE_TIME
+CUST0561,Chatresh Chaudhari,9728106429,customer561@gmail.com,Indiranagar,560038,Bengaluru,OUT03,AGGREGATOR,2025-10-01,True,,CRM_ONLY
+CUST0562,Harini Ranganathan,9155020674,customer562@gmail.com,Electronic City,560100,Bengaluru,OUT02,AGGREGATOR,2026-10-09,True,,LAPSED
+CUST0563,Ayushman Mahajan,9554466920,customer563@gmail.com,Koramangala,560034,Bengaluru,OUT05,WEB,2026-06-01,True,,LAPSED
+CUST0564,Vritti Kari,9012673178,customer564@gmail.com,Electronic City,560100,Bengaluru,OUT04,APP,2025-08-06,True,,OCCASIONAL
+CUST0565,Rachana Grewal,9732570574,customer565@gmail.com,Electronic City,560100,Bengaluru,OUT02,APP,2026-03-20,False,,OCCASIONAL
+CUST0566,Frederick Merchant,9613496409,customer566@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2026-06-11,False,,LOYAL
+CUST0567,Fitan Loyal,9954218598,customer567@gmail.com,Whitefield,560066,Bengaluru,OUT02,POS,2025-03-17,True,,ONE_TIME
+CUST0568,Lopa Nadig,9374792430,customer568@gmail.com,BTM Layout,560076,Bengaluru,OUT03,WEB,2025-08-09,False,,OCCASIONAL
+CUST0569,Abdul Morar,9167098614,customer569@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2025-10-07,False,,LOYAL
+CUST0570,Harsh Deo,9209312659,customer570@gmail.com,Whitefield,560066,Bengaluru,OUT03,WEB,2025-01-30,False,,ONE_TIME
+CUST0571,Saumya Vala,9349305364,customer571@gmail.com,Bellandur,560103,Bengaluru,OUT05,WEB,2025-09-11,False,,ONE_TIME
+CUST0572,Gaurav Pandya,9109165251,customer572@gmail.com,Bellandur,560103,Bengaluru,OUT03,POS,2025-12-22,False,,OCCASIONAL
+CUST0573,Lekha Arora,9002503460,customer573@gmail.com,Electronic City,560100,Bengaluru,OUT02,WEB,2025-06-22,False,,REGULAR
+CUST0574,Frado Kibe,9759597174,customer574@gmail.com,Indiranagar,560038,Bengaluru,OUT03,APP,2026-01-04,True,,OCCASIONAL
+CUST0575,Lajita Gara,9438649023,customer575@gmail.com,Electronic City,560100,Bengaluru,OUT02,AGGREGATOR,2025-03-07,False,,LOYAL
+CUST0576,Amrita Tailor,9817241329,customer576@gmail.com,Bellandur,560103,Bengaluru,OUT05,APP,2025-03-12,False,,OCCASIONAL
+CUST0577,Radhika Majumdar,9780565633,customer577@gmail.com,Bellandur,560103,Bengaluru,OUT04,AGGREGATOR,2025-09-20,False,,OCCASIONAL
+CUST0578,Faraj Patel,9059476325,customer578@gmail.com,Whitefield,560066,Bengaluru,OUT05,WEB,2025-05-25,True,,ONE_TIME
+CUST0579,Warhi Hayre,9734088400,customer579@gmail.com,Indiranagar,560038,Bengaluru,OUT03,POS,2025-10-16,False,,ONE_TIME
+CUST0580,Daksha Ahuja,9568155775,customer580@gmail.com,Bellandur,560103,Bengaluru,OUT02,APP,2026-09-25,True,,ONE_TIME
+CUST0581,Lajita Narayan,9339046106,customer581@gmail.com,Indiranagar,560038,Bengaluru,OUT05,POS,2025-10-04,True,,REGULAR
+CUST0582,Laban Mital,9248401498,customer582@gmail.com,Electronic City,560100,Bengaluru,OUT05,AGGREGATOR,2025-07-12,True,,ONE_TIME
+CUST0583,Varenya Murthy,9461861754,customer583@gmail.com,Electronic City,560100,Bengaluru,OUT03,POS,2025-04-03,False,,OCCASIONAL
+CUST0584,Eiravati Manne,9323748121,customer584@gmail.com,Marathahalli,560037,Bengaluru,OUT01,WEB,2026-04-28,True,,ONE_TIME
+CUST0585,Xavier Nanda,9686099472,customer585@gmail.com,Whitefield,560066,Bengaluru,OUT03,APP,2025-08-20,False,,REGULAR
+CUST0586,Janya Comar,9955116548,customer586@gmail.com,Whitefield,560066,Bengaluru,OUT03,WEB,2026-09-13,False,,ONE_TIME
+CUST0587,Pranit Bala,9084961756,customer587@gmail.com,Electronic City,560100,Bengaluru,OUT02,WEB,2026-09-28,False,,ONE_TIME
+CUST0588,Shaurya Sarma,9580072646,customer588@gmail.com,BTM Layout,560076,Bengaluru,OUT02,APP,2026-06-11,True,,OCCASIONAL
+CUST0589,Nilima Tata,9818740618,customer589@gmail.com,Indiranagar,560038,Bengaluru,OUT04,WEB,2025-03-07,True,,LAPSED
+CUST0590,Wyatt Krishnan,9936395124,customer590@gmail.com,Electronic City,560100,Bengaluru,OUT02,APP,2026-03-06,True,,ONE_TIME
+CUST0591,Krishna Borah,9457009001,customer591@gmail.com,Koramangala,560034,Bengaluru,OUT03,AGGREGATOR,2025-10-10,True,,OCCASIONAL
+CUST0592,Nandini Warrior,9369751285,customer592@gmail.com,BTM Layout,560076,Bengaluru,OUT05,APP,2025-11-19,True,,OCCASIONAL
+CUST0593,Balhaar Parsa,9468515140,customer593@gmail.com,BTM Layout,560076,Bengaluru,OUT01,APP,2026-04-05,False,,REGULAR
+CUST0594,Ikbal Kothari,9927089058,customer594@gmail.com,Electronic City,560100,Bengaluru,OUT04,POS,2026-03-05,True,,CRM_ONLY
+CUST0595,Ojas Basu,9599604280,customer595@gmail.com,HSR Layout,560102,Bengaluru,OUT05,WEB,2025-12-29,True,,REGULAR
+CUST0596,Garima Sani,9209977099,customer596@gmail.com,Indiranagar,560038,Bengaluru,OUT05,AGGREGATOR,2025-02-12,True,,CRM_ONLY
+CUST0597,Aarna Kapadia,9200564389,customer597@gmail.com,Koramangala,560034,Bengaluru,OUT01,POS,2025-11-22,True,,OCCASIONAL
+CUST0598,Sanaya Prasad,9586750764,customer598@gmail.com,Marathahalli,560037,Bengaluru,OUT05,APP,2025-08-30,True,,LAPSED
+CUST0599,Hemani Bakshi,9489314025,customer599@gmail.com,HSR Layout,560102,Bengaluru,OUT04,POS,2025-11-02,True,,LAPSED
+CUST0600,Ojasvi Chada,9820042368,customer600@gmail.com,Electronic City,560100,Bengaluru,OUT02,AGGREGATOR,2025-02-19,False,,REGULAR
+CUST0601,Ijaya Muni,9660927888,customer601@gmail.com,Bellandur,560103,Bengaluru,OUT03,WEB,2025-07-28,False,,ONE_TIME
+CUST0602,Vasudha Pall,9828351349,customer602@gmail.com,Bellandur,560103,Bengaluru,OUT03,POS,2025-10-29,True,,REGULAR
+CUST0603,Sneha Nagar,9985351770,customer603@gmail.com,HSR Layout,560102,Bengaluru,OUT04,AGGREGATOR,2025-01-16,True,,OCCASIONAL
+CUST0604,Ishwar Bajaj,9082539083,customer604@gmail.com,Koramangala,560034,Bengaluru,OUT04,AGGREGATOR,2026-07-17,False,,CRM_ONLY
+CUST0605,Nitesh Kohli,9021403530,customer605@gmail.com,BTM Layout,560076,Bengaluru,OUT03,APP,2025-11-26,True,,ONE_TIME
+CUST0606,Ganga Sandhu,9384477013,customer606@gmail.com,Electronic City,560100,Bengaluru,OUT05,AGGREGATOR,2026-10-01,False,,ONE_TIME
+CUST0607,Nidhi Gour,9555137910,customer607@gmail.com,Electronic City,560100,Bengaluru,OUT01,APP,2025-04-09,False,,LAPSED
+CUST0608,Meghana Balakrishnan,9336367861,customer608@gmail.com,BTM Layout,560076,Bengaluru,OUT03,APP,2026-04-30,False,,CRM_ONLY
+CUST0609,Shivani Sanghvi,9444948209,customer609@gmail.com,Electronic City,560100,Bengaluru,OUT05,WEB,2025-08-29,True,,REGULAR
+CUST0610,Samesh Mallick,9427242186,customer610@gmail.com,HSR Layout,560102,Bengaluru,OUT01,POS,2026-05-10,True,,ONE_TIME
+CUST0611,Harsh Yadav,9685070722,customer611@gmail.com,BTM Layout,560076,Bengaluru,OUT05,POS,2025-04-09,True,,REGULAR
+CUST0612,Ronith Shankar,9304523384,customer612@gmail.com,Marathahalli,560037,Bengaluru,OUT03,APP,2025-02-17,True,,REGULAR
+CUST0613,Dhriti Rama,9373464961,customer613@gmail.com,Koramangala,560034,Bengaluru,OUT03,APP,2026-01-31,True,,REGULAR
+CUST0614,Ijaya Pandey,9123777793,customer614@gmail.com,Koramangala,560034,Bengaluru,OUT02,AGGREGATOR,2026-07-14,True,,OCCASIONAL
+CUST0615,Chameli Chad,9999596751,customer615@gmail.com,Koramangala,560034,Bengaluru,OUT05,AGGREGATOR,2026-03-15,False,,ONE_TIME
+CUST0616,Jacob Khare,9315937923,customer616@gmail.com,Indiranagar,560038,Bengaluru,OUT02,AGGREGATOR,2025-07-01,False,,REGULAR
+CUST0617,Kashvi Dhaliwal,9335966445,customer617@gmail.com,Whitefield,560066,Bengaluru,OUT05,APP,2025-11-22,False,,OCCASIONAL
+CUST0618,Lakshit Rajagopal,9666731451,customer618@gmail.com,Bellandur,560103,Bengaluru,OUT02,APP,2025-09-22,False,,OCCASIONAL
+CUST0619,Oscar Ganesan,9012597104,customer619@gmail.com,Whitefield,560066,Bengaluru,OUT01,APP,2025-11-07,False,,ONE_TIME
+CUST0620,Rachit Murty,9934571885,customer620@gmail.com,Indiranagar,560038,Bengaluru,OUT01,POS,2026-07-12,False,,LAPSED
+CUST0621,Jagrati Andra,9996747777,customer621@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2025-11-04,False,,LAPSED
+CUST0622,Leena Tiwari,9643172724,customer622@gmail.com,Koramangala,560034,Bengaluru,OUT05,AGGREGATOR,2026-03-02,False,,OCCASIONAL
+CUST0623,Vyanjana Sagar,9331187925,customer623@gmail.com,BTM Layout,560076,Bengaluru,OUT01,WEB,2026-04-11,False,,ONE_TIME
+CUST0624,Vrinda Ganesh,9124219261,customer624@gmail.com,HSR Layout,560102,Bengaluru,OUT03,APP,2025-01-26,True,,LAPSED
+CUST0625,Thomas Master,9287099570,customer625@gmail.com,Koramangala,560034,Bengaluru,OUT03,APP,2024-12-22,False,,ONE_TIME
+CUST0626,Bhavya Ganguly,9957582178,customer626@gmail.com,Bellandur,560103,Bengaluru,OUT04,AGGREGATOR,2026-05-30,False,,OCCASIONAL
+CUST0627,Yasti Chowdhury,9012698720,customer627@gmail.com,Whitefield,560066,Bengaluru,OUT05,WEB,2026-01-04,False,,OCCASIONAL
+CUST0628,Jeevika Barman,9476068017,customer628@gmail.com,BTM Layout,560076,Bengaluru,OUT02,POS,2026-05-16,True,,LOYAL
+CUST0629,Tejas Sandal,9258214414,customer629@gmail.com,Whitefield,560066,Bengaluru,OUT02,POS,2025-02-09,True,,ONE_TIME
+CUST0630,Chameli Bali,9005214235,customer630@gmail.com,BTM Layout,560076,Bengaluru,OUT04,APP,2025-10-10,False,,LAPSED
+CUST0631,Gagan Sarna,9886465522,customer631@gmail.com,Electronic City,560100,Bengaluru,OUT04,AGGREGATOR,2026-07-28,False,,CRM_ONLY
+CUST0632,Warjas Kadakia,9241963318,customer632@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2026-06-20,True,,LAPSED
+CUST0633,Priya Gandhi,9022845364,customer633@gmail.com,Bellandur,560103,Bengaluru,OUT04,AGGREGATOR,2026-02-04,False,,ONE_TIME
+CUST0634,Samuel Bhargava,9927383451,customer634@gmail.com,HSR Layout,560102,Bengaluru,OUT01,WEB,2026-01-03,True,,OCCASIONAL
+CUST0635,Om Naik,9607807975,customer635@gmail.com,Koramangala,560034,Bengaluru,OUT05,APP,2026-10-16,False,,ONE_TIME
+CUST0636,Bimala Loke,9598372134,customer636@gmail.com,HSR Layout,560102,Bengaluru,OUT01,POS,2026-09-27,True,,OCCASIONAL
+CUST0637,Krishna Sabharwal,9755702066,customer637@gmail.com,Koramangala,560034,Bengaluru,OUT03,POS,2026-09-04,False,,OCCASIONAL
+CUST0638,Jonathan Deo,9617200774,customer638@gmail.com,Koramangala,560034,Bengaluru,OUT05,APP,2025-05-23,True,,LOYAL
+CUST0639,Yug Ramaswamy,9771633502,customer639@gmail.com,HSR Layout,560102,Bengaluru,OUT01,WEB,2025-11-07,False,,ONE_TIME
+CUST0640,Oeshi Prashad,9342422753,customer640@gmail.com,Bellandur,560103,Bengaluru,OUT04,WEB,2025-10-12,True,,ONE_TIME
+CUST0641,Neha Varma,9450744131,customer641@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2026-05-08,True,,ONE_TIME
+CUST0642,Suhani Sura,9842164752,customer642@gmail.com,Bellandur,560103,Bengaluru,OUT03,AGGREGATOR,2025-07-17,False,,ONE_TIME
+CUST0643,Girik Shanker,9780658225,customer643@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2026-02-17,False,,REGULAR
+CUST0644,Dev Warrior,9924457794,customer644@gmail.com,Indiranagar,560038,Bengaluru,OUT04,APP,2025-09-04,True,,ONE_TIME
+CUST0645,Siddharth Talwar,9171490418,customer645@gmail.com,Bellandur,560103,Bengaluru,OUT02,AGGREGATOR,2025-06-05,False,,ONE_TIME
+CUST0646,Geetika De,9019782385,customer646@gmail.com,Whitefield,560066,Bengaluru,OUT02,WEB,2025-12-31,True,,REGULAR
+CUST0647,Hemal Bava,9893642379,customer647@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2025-01-01,True,,ONE_TIME
+CUST0648,Amol Dash,9314907104,customer648@gmail.com,Indiranagar,560038,Bengaluru,OUT01,AGGREGATOR,2026-09-11,True,,ONE_TIME
+CUST0649,Ridhi Shan,9068301294,customer649@gmail.com,Electronic City,560100,Bengaluru,OUT03,AGGREGATOR,2024-11-30,False,,OCCASIONAL
+CUST0650,Samaksh Deo,9562512151,customer650@gmail.com,Marathahalli,560037,Bengaluru,OUT03,WEB,2026-08-09,False,,OCCASIONAL
+CUST0651,Nathan Mahal,9202296140,customer651@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2025-02-03,False,,ONE_TIME
+CUST0652,Zashil Butala,9443723773,customer652@gmail.com,BTM Layout,560076,Bengaluru,OUT05,POS,2025-08-17,True,,ONE_TIME
+CUST0653,Charles Randhawa,9998785476,customer653@gmail.com,Marathahalli,560037,Bengaluru,OUT03,APP,2026-02-10,True,,OCCASIONAL
+CUST0654,Pushti Chand,9887346891,customer654@gmail.com,BTM Layout,560076,Bengaluru,OUT02,POS,2026-04-06,True,,OCCASIONAL
+CUST0655,Tanay Sood,9450303296,customer655@gmail.com,Koramangala,560034,Bengaluru,OUT03,AGGREGATOR,2025-01-23,False,,OCCASIONAL
+CUST0656,Zilmil Saxena,9062698899,customer656@gmail.com,Bellandur,560103,Bengaluru,OUT04,APP,2024-12-06,False,,ONE_TIME
+CUST0657,Jai Sami,9765136771,customer657@gmail.com,Whitefield,560066,Bengaluru,OUT01,AGGREGATOR,2026-03-30,True,,LOYAL
+CUST0658,Ekavir Karnik,9060059160,customer658@gmail.com,BTM Layout,560076,Bengaluru,OUT02,WEB,2025-08-25,True,,CRM_ONLY
+CUST0659,Harshil Munshi,9948608570,customer659@gmail.com,Bellandur,560103,Bengaluru,OUT01,WEB,2025-08-14,True,,OCCASIONAL
+CUST0660,Laksh Raja,9646893514,customer660@gmail.com,Indiranagar,560038,Bengaluru,OUT05,AGGREGATOR,2026-05-25,True,,OCCASIONAL
+CUST0661,Luke Biswas,9107159772,customer661@gmail.com,BTM Layout,560076,Bengaluru,OUT04,POS,2025-12-06,True,,ONE_TIME
+CUST0662,Nitesh Sarraf,9369877332,customer662@gmail.com,Electronic City,560100,Bengaluru,OUT02,WEB,2025-08-02,False,,ONE_TIME
+CUST0663,Max Sabharwal,9218126245,customer663@gmail.com,BTM Layout,560076,Bengaluru,OUT05,AGGREGATOR,2026-02-04,True,,CRM_ONLY
+CUST0664,Teerth Chadha,9083527387,customer664@gmail.com,HSR Layout,560102,Bengaluru,OUT03,WEB,2026-08-19,True,,REGULAR
+CUST0665,Jatin Rajagopalan,9522295644,customer665@gmail.com,BTM Layout,560076,Bengaluru,OUT03,AGGREGATOR,2025-08-03,True,,OCCASIONAL
+CUST0666,Divya Dey,9313914391,customer666@gmail.com,BTM Layout,560076,Bengaluru,OUT03,APP,2025-05-22,False,,CRM_ONLY
+CUST0667,Yuvraj Mane,9574656742,customer667@gmail.com,BTM Layout,560076,Bengaluru,OUT05,WEB,2026-05-29,False,,CRM_ONLY
+CUST0668,Charvi Jha,9639879547,customer668@gmail.com,Marathahalli,560037,Bengaluru,OUT05,POS,2025-11-27,True,,ONE_TIME
+CUST0669,Manya Merchant,9598991971,customer669@gmail.com,BTM Layout,560076,Bengaluru,OUT01,POS,2026-02-25,False,,OCCASIONAL
+CUST0670,Warda Raju,9713346213,customer670@gmail.com,Whitefield,560066,Bengaluru,OUT02,APP,2025-02-16,False,,ONE_TIME
+CUST0671,Ekavir Wable,9026834346,customer671@gmail.com,HSR Layout,560102,Bengaluru,OUT04,AGGREGATOR,2026-08-14,False,,ONE_TIME
+CUST0672,Jalsa Nadig,9770171788,customer672@gmail.com,Marathahalli,560037,Bengaluru,OUT05,AGGREGATOR,2025-03-02,True,,OCCASIONAL
+CUST0673,Jasmit Gera,9369081235,customer673@gmail.com,Koramangala,560034,Bengaluru,OUT05,AGGREGATOR,2026-05-17,True,,OCCASIONAL
+CUST0674,Anay Bir,9611243642,customer674@gmail.com,Marathahalli,560037,Bengaluru,OUT04,POS,2024-12-09,False,,OCCASIONAL
+CUST0675,Balveer Bhasin,9941684061,customer675@gmail.com,Marathahalli,560037,Bengaluru,OUT01,APP,2026-09-25,False,,OCCASIONAL
+CUST0676,Yashawini Mangat,9156066404,customer676@gmail.com,Indiranagar,560038,Bengaluru,OUT05,AGGREGATOR,2026-02-12,False,,LAPSED
+CUST0677,Pallavi Ratti,9778911478,customer677@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2025-01-26,False,,OCCASIONAL
+CUST0678,Arunima Chacko,9972568440,customer678@gmail.com,Bellandur,560103,Bengaluru,OUT04,WEB,2025-07-04,True,,LAPSED
+CUST0679,Nachiket Yadav,9862328513,customer679@gmail.com,Koramangala,560034,Bengaluru,OUT04,WEB,2025-07-16,False,,ONE_TIME
+CUST0680,Dayita Sarkar,9653072007,customer680@gmail.com,Bellandur,560103,Bengaluru,OUT04,WEB,2026-04-24,False,,LOYAL
+CUST0681,Dalbir Konda,9962887540,customer681@gmail.com,BTM Layout,560076,Bengaluru,OUT01,APP,2025-01-29,True,,ONE_TIME
+CUST0682,Jack Setty,9390974092,customer682@gmail.com,Indiranagar,560038,Bengaluru,OUT04,POS,2026-02-01,True,,OCCASIONAL
+CUST0683,Dayamai Gill,9596576052,customer683@gmail.com,Marathahalli,560037,Bengaluru,OUT03,APP,2025-02-21,False,,REGULAR
+CUST0684,Advay Gade,9503120276,customer684@gmail.com,Electronic City,560100,Bengaluru,OUT03,AGGREGATOR,2025-11-12,False,,CRM_ONLY
+CUST0685,Zansi Lad,9027267644,customer685@gmail.com,BTM Layout,560076,Bengaluru,OUT05,AGGREGATOR,2025-03-26,False,,OCCASIONAL
+CUST0686,Amruta Dalal,9903344726,customer686@gmail.com,Marathahalli,560037,Bengaluru,OUT03,AGGREGATOR,2026-05-24,True,,CRM_ONLY
+CUST0687,Gautami Sanghvi,9650490753,customer687@gmail.com,BTM Layout,560076,Bengaluru,OUT04,AGGREGATOR,2025-06-08,True,,REGULAR
+CUST0688,Adya Bose,9156547727,customer688@gmail.com,HSR Layout,560102,Bengaluru,OUT04,APP,2025-11-12,False,,OCCASIONAL
+CUST0689,Christopher Tata,9680295117,customer689@gmail.com,Marathahalli,560037,Bengaluru,OUT05,AGGREGATOR,2026-07-24,False,,ONE_TIME
+CUST0690,Jhalak Dugar,9745331897,customer690@gmail.com,BTM Layout,560076,Bengaluru,OUT05,AGGREGATOR,2025-05-27,True,,LAPSED
+CUST0691,Jack Kari,9844849125,customer691@gmail.com,BTM Layout,560076,Bengaluru,OUT04,APP,2026-05-02,True,,OCCASIONAL
+CUST0692,Chaitanya Arora,9369466169,customer692@gmail.com,Marathahalli,560037,Bengaluru,OUT01,WEB,2025-05-20,True,,REGULAR
+CUST0693,Januja Rajagopal,9166906735,customer693@gmail.com,HSR Layout,560102,Bengaluru,OUT02,AGGREGATOR,2026-09-05,False,,LAPSED
+CUST0694,Balendra Saini,9724711005,customer694@gmail.com,Bellandur,560103,Bengaluru,OUT02,AGGREGATOR,2025-05-06,True,,OCCASIONAL
+CUST0695,Omaja Nagarajan,9795163914,customer695@gmail.com,Indiranagar,560038,Bengaluru,OUT01,POS,2025-06-07,False,,REGULAR
+CUST0696,Kashish Dar,9898042717,customer696@gmail.com,Koramangala,560034,Bengaluru,OUT04,AGGREGATOR,2025-11-16,True,,REGULAR
+CUST0697,Praneel Kapoor,9238737564,customer697@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2026-06-16,False,,CRM_ONLY
+CUST0698,Nandini Biswas,9757736124,customer698@gmail.com,Electronic City,560100,Bengaluru,OUT01,WEB,2026-08-05,True,,ONE_TIME
+CUST0699,Deepa Narang,9477736342,customer699@gmail.com,Electronic City,560100,Bengaluru,OUT05,POS,2025-01-29,True,,LAPSED
+CUST0700,Abhiram Pillay,9122332916,customer700@gmail.com,Bellandur,560103,Bengaluru,OUT04,WEB,2025-04-19,True,,ONE_TIME
+CUST0701,Xavier Shetty,9761236023,customer701@gmail.com,Koramangala,560034,Bengaluru,OUT03,WEB,2025-08-14,False,,REGULAR
+CUST0702,Rohan Korpal,9499655539,customer702@gmail.com,Whitefield,560066,Bengaluru,OUT05,AGGREGATOR,2025-03-15,True,,OCCASIONAL
+CUST0703,Arjun Kaul,9436022167,customer703@gmail.com,Indiranagar,560038,Bengaluru,OUT02,WEB,2025-12-14,False,,LAPSED
+CUST0704,Gautami Agarwal,9499887522,customer704@gmail.com,Koramangala,560034,Bengaluru,OUT04,POS,2026-05-15,False,,OCCASIONAL
+CUST0705,Damyanti Chawla,9529850745,customer705@gmail.com,HSR Layout,560102,Bengaluru,OUT03,APP,2025-04-22,True,,OCCASIONAL
+CUST0706,Oni Swamy,9271922779,customer706@gmail.com,Whitefield,560066,Bengaluru,OUT05,WEB,2026-10-03,True,,OCCASIONAL
+CUST0707,Ati Chander,9227408070,customer707@gmail.com,Bellandur,560103,Bengaluru,OUT01,AGGREGATOR,2024-12-30,True,,ONE_TIME
+CUST0708,Zinal Sachar,9405520497,customer708@gmail.com,Bellandur,560103,Bengaluru,OUT02,AGGREGATOR,2026-04-04,True,,ONE_TIME
+CUST0709,Tara Chad,9242634262,customer709@gmail.com,HSR Layout,560102,Bengaluru,OUT03,WEB,2026-01-10,False,,LOYAL
+CUST0710,Meera Borde,9617108541,customer710@gmail.com,Marathahalli,560037,Bengaluru,OUT03,POS,2026-01-18,False,,ONE_TIME
+CUST0711,Radhika De,9368112337,customer711@gmail.com,Bellandur,560103,Bengaluru,OUT01,WEB,2025-05-14,True,,ONE_TIME
+CUST0712,Divya Ramaswamy,9511778619,customer712@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2026-04-04,False,,LAPSED
+CUST0713,Eesha Sethi,9229833783,customer713@gmail.com,Electronic City,560100,Bengaluru,OUT04,AGGREGATOR,2025-06-08,False,,ONE_TIME
+CUST0714,Samaksh Deshpande,9090461428,customer714@gmail.com,HSR Layout,560102,Bengaluru,OUT02,WEB,2026-05-29,False,,OCCASIONAL
+CUST0715,Nachiket Cherian,9804357764,customer715@gmail.com,Electronic City,560100,Bengaluru,OUT01,POS,2025-03-25,True,,OCCASIONAL
+CUST0716,Dipta Ray,9179599739,customer716@gmail.com,Bellandur,560103,Bengaluru,OUT02,WEB,2025-02-22,False,,REGULAR
+CUST0717,Sarthak Seth,9003542480,customer717@gmail.com,Marathahalli,560037,Bengaluru,OUT02,APP,2025-07-03,False,,ONE_TIME
+CUST0718,Jagdish Chana,9554356586,customer718@gmail.com,Whitefield,560066,Bengaluru,OUT01,WEB,2025-03-20,False,,REGULAR
+CUST0719,Banjeet Kale,9948144367,customer719@gmail.com,Electronic City,560100,Bengaluru,OUT05,POS,2026-07-08,True,,OCCASIONAL
+CUST0720,Manbir Chand,9143405950,customer720@gmail.com,Marathahalli,560037,Bengaluru,OUT01,WEB,2026-04-11,False,,REGULAR
+CUST0721,Meghana Varghese,9230005115,customer721@gmail.com,Indiranagar,560038,Bengaluru,OUT05,AGGREGATOR,2025-01-03,True,,OCCASIONAL
+CUST0722,Abha Ghosh,9774248760,customer722@gmail.com,BTM Layout,560076,Bengaluru,OUT04,AGGREGATOR,2024-12-21,True,,CRM_ONLY
+CUST0723,Sneha Krish,9426303185,customer723@gmail.com,BTM Layout,560076,Bengaluru,OUT05,AGGREGATOR,2025-02-04,True,,ONE_TIME
+CUST0724,Logan Dara,9753881721,customer724@gmail.com,Koramangala,560034,Bengaluru,OUT05,POS,2024-12-08,True,,ONE_TIME
+CUST0725,Kalpit Hora,9593322342,customer725@gmail.com,HSR Layout,560102,Bengaluru,OUT03,POS,2026-06-29,True,,OCCASIONAL
+CUST0726,Frado Lad,9891908820,customer726@gmail.com,Bellandur,560103,Bengaluru,OUT04,APP,2026-09-03,True,,ONE_TIME
+CUST0727,Anthony Bhattacharyya,9751955512,customer727@gmail.com,Bellandur,560103,Bengaluru,OUT05,WEB,2025-04-17,False,,ONE_TIME
+CUST0728,Kabir Chanda,9420545903,customer728@gmail.com,Marathahalli,560037,Bengaluru,OUT04,POS,2026-08-25,False,,REGULAR
+CUST0729,Jason Basak,9330962768,customer729@gmail.com,Bellandur,560103,Bengaluru,OUT01,WEB,2026-09-20,False,,ONE_TIME
+CUST0730,Om Sant,9081051405,customer730@gmail.com,HSR Layout,560102,Bengaluru,OUT03,WEB,2026-06-28,False,,OCCASIONAL
+CUST0731,Watika Balan,9841518639,customer731@gmail.com,Whitefield,560066,Bengaluru,OUT01,AGGREGATOR,2025-08-24,True,,ONE_TIME
+CUST0732,Orinder Pandya,9369237380,customer732@gmail.com,Whitefield,560066,Bengaluru,OUT04,POS,2025-04-29,False,,CRM_ONLY
+CUST0733,Anvi Mammen,9771132409,customer733@gmail.com,Bellandur,560103,Bengaluru,OUT04,AGGREGATOR,2025-10-08,True,,ONE_TIME
+CUST0734,Bakhshi Korpal,9880482359,customer734@gmail.com,Indiranagar,560038,Bengaluru,OUT04,AGGREGATOR,2026-02-26,True,,OCCASIONAL
+CUST0735,Nisha Srinivas,9158167726,customer735@gmail.com,HSR Layout,560102,Bengaluru,OUT02,WEB,2025-01-11,True,,REGULAR
+CUST0736,Leela Devan,9737455928,customer736@gmail.com,BTM Layout,560076,Bengaluru,OUT04,WEB,2025-09-19,True,,REGULAR
+CUST0737,Anirudh Raja,9590930111,customer737@gmail.com,Koramangala,560034,Bengaluru,OUT02,APP,2026-05-31,False,,OCCASIONAL
+CUST0738,Varsha Sundaram,9354368542,customer738@gmail.com,Electronic City,560100,Bengaluru,OUT05,AGGREGATOR,2025-07-28,True,,ONE_TIME
+CUST0739,Lipika Madan,9765391387,customer739@gmail.com,Bellandur,560103,Bengaluru,OUT01,WEB,2025-04-04,False,,ONE_TIME
+CUST0740,Theodore Balan,9036912415,customer740@gmail.com,Electronic City,560100,Bengaluru,OUT02,WEB,2026-08-19,False,,OCCASIONAL
+CUST0741,Dalbir Sodhi,9459991885,customer741@gmail.com,Whitefield,560066,Bengaluru,OUT02,POS,2025-12-05,True,,OCCASIONAL
+CUST0742,Nathaniel Chaudhry,9736185832,customer742@gmail.com,Whitefield,560066,Bengaluru,OUT03,APP,2025-05-22,True,,CRM_ONLY
+CUST0743,Amaira Walla,9668297594,customer743@gmail.com,HSR Layout,560102,Bengaluru,OUT03,POS,2026-06-24,False,,ONE_TIME
+CUST0744,Theodore Rama,9299841902,customer744@gmail.com,Electronic City,560100,Bengaluru,OUT02,POS,2025-08-05,True,,ONE_TIME
+CUST0745,Patrick Khalsa,9714199931,customer745@gmail.com,Marathahalli,560037,Bengaluru,OUT04,APP,2026-01-18,True,,LOYAL
+CUST0746,Ayaan Pandey,9809281791,customer746@gmail.com,Bellandur,560103,Bengaluru,OUT02,WEB,2026-09-24,False,,ONE_TIME
+CUST0747,Raghav Tailor,9013164621,customer747@gmail.com,Bellandur,560103,Bengaluru,OUT02,POS,2025-12-14,False,,REGULAR
+CUST0748,Vritti Barad,9890826417,customer748@gmail.com,Bellandur,560103,Bengaluru,OUT03,APP,2025-02-01,True,,ONE_TIME
+CUST0749,Theodore Bahri,9079828474,customer749@gmail.com,Koramangala,560034,Bengaluru,OUT01,WEB,2025-12-03,False,,OCCASIONAL
+CUST0750,Garima Jaggi,9963623074,customer750@gmail.com,Bellandur,560103,Bengaluru,OUT02,AGGREGATOR,2026-06-17,False,,OCCASIONAL
+CUST0751,Peter Naik,9177583593,customer751@gmail.com,Indiranagar,560038,Bengaluru,OUT05,POS,2025-01-10,True,,OCCASIONAL
+CUST0752,Lucky Choudhry,9173694373,customer752@gmail.com,Bellandur,560103,Bengaluru,OUT04,POS,2026-07-15,False,,LAPSED
+CUST0753,Elijah Prakash,9867605090,customer753@gmail.com,Marathahalli,560037,Bengaluru,OUT01,AGGREGATOR,2026-04-07,False,,LAPSED
+CUST0754,Harrison Nayar,9363927366,customer754@gmail.com,Whitefield,560066,Bengaluru,OUT02,WEB,2025-06-29,False,,REGULAR
+CUST0755,Nakul Sarkar,9771403589,customer755@gmail.com,BTM Layout,560076,Bengaluru,OUT03,POS,2026-06-07,True,,LAPSED
+CUST0756,Edhitha Ghosh,9634132738,customer756@gmail.com,BTM Layout,560076,Bengaluru,OUT02,APP,2026-04-09,False,,OCCASIONAL
+CUST0757,Udant Gill,9013562516,customer757@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2025-08-21,True,,ONE_TIME
+CUST0758,Joshua Goel,9796813313,customer758@gmail.com,Electronic City,560100,Bengaluru,OUT05,POS,2026-04-24,False,,OCCASIONAL
+CUST0759,Bachittar Gopal,9940562489,customer759@gmail.com,HSR Layout,560102,Bengaluru,OUT02,AGGREGATOR,2026-01-25,True,,OCCASIONAL
+CUST0760,Hemang Taneja,9129844591,customer760@gmail.com,Whitefield,560066,Bengaluru,OUT05,AGGREGATOR,2025-03-08,False,,ONE_TIME
+CUST0761,Wazir Palan,9779823993,customer761@gmail.com,BTM Layout,560076,Bengaluru,OUT01,APP,2026-10-18,False,,OCCASIONAL
+CUST0762,Gaurang Nayak,9892519754,customer762@gmail.com,BTM Layout,560076,Bengaluru,OUT01,APP,2025-10-08,False,,OCCASIONAL
+CUST0763,Shaurya Krish,9765945064,customer763@gmail.com,Marathahalli,560037,Bengaluru,OUT01,APP,2026-03-30,True,,LAPSED
+CUST0764,Aahana Chokshi,9550381607,customer764@gmail.com,Electronic City,560100,Bengaluru,OUT01,AGGREGATOR,2026-04-18,False,,CRM_ONLY
+CUST0765,Libni Sarma,9799245635,customer765@gmail.com,Marathahalli,560037,Bengaluru,OUT02,WEB,2026-04-26,True,,ONE_TIME
+CUST0766,Odika Tailor,9907570041,customer766@gmail.com,HSR Layout,560102,Bengaluru,OUT02,APP,2026-08-09,True,,ONE_TIME
+CUST0767,Keya Chaudhuri,9097304768,customer767@gmail.com,Marathahalli,560037,Bengaluru,OUT04,APP,2026-07-03,False,,LAPSED
+CUST0768,Nicholas Seth,9131420223,customer768@gmail.com,Indiranagar,560038,Bengaluru,OUT03,AGGREGATOR,2025-01-20,True,,OCCASIONAL
+CUST0769,Chaitaly Bahri,9506903195,customer769@gmail.com,Koramangala,560034,Bengaluru,OUT03,AGGREGATOR,2025-07-11,False,,REGULAR
+CUST0770,Ethan Oommen,9095891612,customer770@gmail.com,BTM Layout,560076,Bengaluru,OUT01,APP,2025-03-29,False,,OCCASIONAL
+CUST0771,Naveen Borde,9587811800,customer771@gmail.com,Indiranagar,560038,Bengaluru,OUT03,WEB,2025-12-17,True,,CRM_ONLY
+CUST0772,Hamsini Subramanian,9315946999,customer772@gmail.com,Marathahalli,560037,Bengaluru,OUT04,POS,2026-04-07,True,,OCCASIONAL
+CUST0773,Nitesh Saraf,9332814399,customer773@gmail.com,Indiranagar,560038,Bengaluru,OUT05,POS,2025-03-19,False,,OCCASIONAL
+CUST0774,Garima Jha,9957576217,customer774@gmail.com,Electronic City,560100,Bengaluru,OUT04,AGGREGATOR,2026-10-13,False,,REGULAR
+CUST0775,Alka Manda,9344343472,customer775@gmail.com,Koramangala,560034,Bengaluru,OUT05,POS,2025-06-26,True,,ONE_TIME
+CUST0776,Chandran Ramaswamy,9935956750,customer776@gmail.com,Electronic City,560100,Bengaluru,OUT04,APP,2026-01-04,False,,OCCASIONAL
+CUST0777,Mitesh Bhagat,9908875136,customer777@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2025-08-09,True,,ONE_TIME
+CUST0778,Gagan Menon,9870226092,customer778@gmail.com,Indiranagar,560038,Bengaluru,OUT03,POS,2026-06-29,True,,ONE_TIME
+CUST0779,Ryan Chatterjee,9693132941,customer779@gmail.com,HSR Layout,560102,Bengaluru,OUT05,WEB,2024-12-18,False,,CRM_ONLY
+CUST0780,Bishakha Bumb,9679396940,customer780@gmail.com,Marathahalli,560037,Bengaluru,OUT04,WEB,2025-10-27,True,,ONE_TIME
+CUST0781,Darika Rao,9846636462,customer781@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2025-10-25,False,,ONE_TIME
+CUST0782,Gavin Ram,9051797622,customer782@gmail.com,Electronic City,560100,Bengaluru,OUT01,POS,2025-04-08,False,,CRM_ONLY
+CUST0783,Kala Grover,9889541941,customer783@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2025-10-08,True,,OCCASIONAL
+CUST0784,Ria Shroff,9060437476,customer784@gmail.com,HSR Layout,560102,Bengaluru,OUT02,WEB,2025-06-02,True,,CRM_ONLY
+CUST0785,David Dora,9593993263,customer785@gmail.com,Whitefield,560066,Bengaluru,OUT03,POS,2026-05-10,True,,ONE_TIME
+CUST0786,Frederick Padmanabhan,9116480255,customer786@gmail.com,Whitefield,560066,Bengaluru,OUT05,WEB,2026-06-18,True,,ONE_TIME
+CUST0787,Utkarsh Bhat,9105077309,customer787@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2026-07-11,True,,OCCASIONAL
+CUST0788,Vaishnavi Keer,9587126506,customer788@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2025-10-29,False,,REGULAR
+CUST0789,Megha Banerjee,9639242964,customer789@gmail.com,Whitefield,560066,Bengaluru,OUT04,WEB,2025-11-16,True,,ONE_TIME
+CUST0790,Jai Sen,9161998308,customer790@gmail.com,Whitefield,560066,Bengaluru,OUT01,AGGREGATOR,2025-03-31,False,,CRM_ONLY
+CUST0791,Siddharth Hans,9752483944,customer791@gmail.com,Bellandur,560103,Bengaluru,OUT04,AGGREGATOR,2025-02-26,False,,OCCASIONAL
+CUST0792,Farhan Saran,9333722118,customer792@gmail.com,BTM Layout,560076,Bengaluru,OUT04,AGGREGATOR,2025-04-20,False,,LAPSED
+CUST0793,Aarna Nagarajan,9621163876,customer793@gmail.com,Koramangala,560034,Bengaluru,OUT02,APP,2026-08-29,False,,OCCASIONAL
+CUST0794,Gagan Rama,9513514636,customer794@gmail.com,Electronic City,560100,Bengaluru,OUT05,APP,2025-12-24,False,,LAPSED
+CUST0795,Anya Venkatesh,9581327746,customer795@gmail.com,Koramangala,560034,Bengaluru,OUT01,POS,2025-10-16,True,,OCCASIONAL
+CUST0796,Oni Chowdhury,9098309379,customer796@gmail.com,Electronic City,560100,Bengaluru,OUT01,WEB,2025-09-16,False,,LAPSED
+CUST0797,Harish Cherian,9584721591,customer797@gmail.com,Marathahalli,560037,Bengaluru,OUT01,AGGREGATOR,2025-12-28,True,,ONE_TIME
+CUST0798,Bhavika Wason,9566282199,customer798@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2026-08-08,False,,REGULAR
+CUST0799,Aishani Rajagopal,9447593454,customer799@gmail.com,Koramangala,560034,Bengaluru,OUT04,WEB,2026-03-03,False,,CRM_ONLY
+CUST0800,Baljiwan Gera,9980133197,customer800@gmail.com,HSR Layout,560102,Bengaluru,OUT03,WEB,2025-06-10,True,,ONE_TIME
+CUST0801,Neelima Barad,9394659325,customer801@gmail.com,Koramangala,560034,Bengaluru,OUT04,WEB,2025-09-03,True,,ONE_TIME
+CUST0802,Wazir Bawa,9023440774,customer802@gmail.com,Indiranagar,560038,Bengaluru,OUT03,POS,2026-05-06,True,,CRM_ONLY
+CUST0803,Kashish Bahri,9890531436,customer803@gmail.com,Electronic City,560100,Bengaluru,OUT04,WEB,2025-07-24,False,,LAPSED
+CUST0804,Deepa Mand,9887439754,customer804@gmail.com,Electronic City,560100,Bengaluru,OUT01,AGGREGATOR,2026-07-12,True,,OCCASIONAL
+CUST0805,Vedant Desai,9898801721,customer805@gmail.com,Indiranagar,560038,Bengaluru,OUT02,APP,2025-06-28,True,,ONE_TIME
+CUST0806,Ekani Luthra,9800886168,customer806@gmail.com,Bellandur,560103,Bengaluru,OUT03,POS,2026-04-24,True,,ONE_TIME
+CUST0807,Raghav Sathe,9019917046,customer807@gmail.com,HSR Layout,560102,Bengaluru,OUT01,POS,2025-04-26,False,,OCCASIONAL
+CUST0808,Vedhika Varty,9354196126,customer808@gmail.com,Koramangala,560034,Bengaluru,OUT04,APP,2026-07-30,True,,ONE_TIME
+CUST0809,Yutika Dutt,9092851171,customer809@gmail.com,BTM Layout,560076,Bengaluru,OUT02,APP,2025-01-14,False,,ONE_TIME
+CUST0810,Krishna Viswanathan,9656524875,customer810@gmail.com,Electronic City,560100,Bengaluru,OUT03,APP,2026-08-07,True,,OCCASIONAL
+CUST0811,Oscar Hans,9049074684,customer811@gmail.com,Indiranagar,560038,Bengaluru,OUT03,WEB,2026-08-04,True,,REGULAR
+CUST0812,Dalbir Krish,9573383345,customer812@gmail.com,HSR Layout,560102,Bengaluru,OUT02,APP,2024-12-23,True,,ONE_TIME
+CUST0813,Jalsa Issac,9648379484,customer813@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2025-06-09,False,,OCCASIONAL
+CUST0814,Yashasvi Ranganathan,9987381348,customer814@gmail.com,Whitefield,560066,Bengaluru,OUT02,APP,2026-02-17,True,,OCCASIONAL
+CUST0815,Azaan Khurana,9031303395,customer815@gmail.com,HSR Layout,560102,Bengaluru,OUT02,AGGREGATOR,2025-08-17,False,,LOYAL
+CUST0816,Peter Som,9491909034,customer816@gmail.com,Electronic City,560100,Bengaluru,OUT02,APP,2026-01-14,False,,REGULAR
+CUST0817,Hemangini Gade,9840316641,customer817@gmail.com,Whitefield,560066,Bengaluru,OUT05,WEB,2026-07-09,False,,ONE_TIME
+CUST0818,Gautam Mane,9788390442,customer818@gmail.com,BTM Layout,560076,Bengaluru,OUT02,WEB,2024-12-19,False,,ONE_TIME
+CUST0819,Nicholas Kala,9755311369,customer819@gmail.com,HSR Layout,560102,Bengaluru,OUT05,APP,2026-07-22,True,,OCCASIONAL
+CUST0820,Samuel Luthra,9440507604,customer820@gmail.com,Electronic City,560100,Bengaluru,OUT01,AGGREGATOR,2026-03-01,False,,LOYAL
+CUST0821,Aditya Som,9772180263,customer821@gmail.com,Bellandur,560103,Bengaluru,OUT05,APP,2026-08-30,False,,ONE_TIME
+CUST0822,Abhiram Kapur,9943828196,customer822@gmail.com,Electronic City,560100,Bengaluru,OUT01,APP,2025-05-25,False,,ONE_TIME
+CUST0823,Anvi Sampath,9237822206,customer823@gmail.com,Marathahalli,560037,Bengaluru,OUT01,WEB,2026-08-18,False,,CRM_ONLY
+CUST0824,Tripti Krishnan,9794314394,customer824@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2025-05-01,False,,OCCASIONAL
+CUST0825,Mekhala Chaudry,9119185337,customer825@gmail.com,Koramangala,560034,Bengaluru,OUT04,WEB,2024-12-05,False,,CRM_ONLY
+CUST0826,Barkha Misra,9167637057,customer826@gmail.com,Whitefield,560066,Bengaluru,OUT04,POS,2026-03-24,True,,CRM_ONLY
+CUST0827,Devansh Nayar,9111703303,customer827@gmail.com,Indiranagar,560038,Bengaluru,OUT04,AGGREGATOR,2026-10-22,True,,ONE_TIME
+CUST0828,Aradhana Lal,9563188419,customer828@gmail.com,Electronic City,560100,Bengaluru,OUT02,APP,2026-03-04,True,,ONE_TIME
+CUST0829,Raghav Doctor,9650820221,customer829@gmail.com,Whitefield,560066,Bengaluru,OUT05,WEB,2025-11-27,False,,LAPSED
+CUST0830,Dakshesh Raval,9363520740,customer830@gmail.com,HSR Layout,560102,Bengaluru,OUT05,POS,2026-03-07,True,,REGULAR
+CUST0831,Atharv Tank,9243085831,customer831@gmail.com,Koramangala,560034,Bengaluru,OUT05,WEB,2026-10-29,False,,OCCASIONAL
+CUST0832,Omya Ravel,9551263321,customer832@gmail.com,Electronic City,560100,Bengaluru,OUT04,POS,2025-08-28,False,,LAPSED
+CUST0833,Ranveer Oza,9665410878,customer833@gmail.com,HSR Layout,560102,Bengaluru,OUT05,WEB,2026-04-22,True,,ONE_TIME
+CUST0834,Vamakshi Parmer,9883065825,customer834@gmail.com,Electronic City,560100,Bengaluru,OUT01,APP,2025-11-20,True,,ONE_TIME
+CUST0835,Pratyush Memon,9829339614,customer835@gmail.com,Electronic City,560100,Bengaluru,OUT02,POS,2025-02-06,True,,REGULAR
+CUST0836,Aarna Goswami,9886899335,customer836@gmail.com,Whitefield,560066,Bengaluru,OUT01,POS,2026-09-23,False,,ONE_TIME
+CUST0837,Gaurav Kapadia,9214804078,customer837@gmail.com,Electronic City,560100,Bengaluru,OUT02,WEB,2025-08-05,False,,OCCASIONAL
+CUST0838,Osha Narula,9988297609,customer838@gmail.com,Bellandur,560103,Bengaluru,OUT02,POS,2025-08-17,True,,ONE_TIME
+CUST0839,Ubika Dalal,9028552747,customer839@gmail.com,Whitefield,560066,Bengaluru,OUT02,POS,2025-10-25,False,,ONE_TIME
+CUST0840,Urmi Hayer,9604849500,customer840@gmail.com,Electronic City,560100,Bengaluru,OUT03,AGGREGATOR,2025-11-15,True,,ONE_TIME
+CUST0841,Chanchal Sachdev,9802824068,customer841@gmail.com,Marathahalli,560037,Bengaluru,OUT05,AGGREGATOR,2025-01-06,True,,OCCASIONAL
+CUST0842,Laksh Iyer,9772038539,customer842@gmail.com,Whitefield,560066,Bengaluru,OUT03,WEB,2025-07-27,False,,ONE_TIME
+CUST0843,Luke Mutti,9144328745,customer843@gmail.com,BTM Layout,560076,Bengaluru,OUT04,POS,2026-07-26,False,,ONE_TIME
+CUST0844,Faris Sura,9833478105,customer844@gmail.com,Whitefield,560066,Bengaluru,OUT05,WEB,2025-07-20,True,,LOYAL
+CUST0845,Dhriti Bhardwaj,9859783889,customer845@gmail.com,Koramangala,560034,Bengaluru,OUT05,POS,2024-12-03,True,,OCCASIONAL
+CUST0846,Shaurya Ganguly,9259767438,customer846@gmail.com,BTM Layout,560076,Bengaluru,OUT05,AGGREGATOR,2026-01-07,False,,ONE_TIME
+CUST0847,Vrishti Chakrabarti,9234716488,customer847@gmail.com,HSR Layout,560102,Bengaluru,OUT01,POS,2025-02-28,False,,CRM_ONLY
+CUST0848,Pushti Raval,9109248508,customer848@gmail.com,Koramangala,560034,Bengaluru,OUT01,POS,2025-09-26,False,,CRM_ONLY
+CUST0849,Leela Agrawal,9117029434,customer849@gmail.com,Electronic City,560100,Bengaluru,OUT03,AGGREGATOR,2024-12-26,False,,ONE_TIME
+CUST0850,Kashvi Atwal,9245460403,customer850@gmail.com,Koramangala,560034,Bengaluru,OUT03,AGGREGATOR,2026-08-16,False,,ONE_TIME
+CUST0851,Andrew Agrawal,9774589693,customer851@gmail.com,Bellandur,560103,Bengaluru,OUT01,AGGREGATOR,2026-02-11,False,,OCCASIONAL
+CUST0852,Upkaar Padmanabhan,9507794729,customer852@gmail.com,Koramangala,560034,Bengaluru,OUT03,WEB,2025-07-06,False,,REGULAR
+CUST0853,Leela Thakur,9240187945,customer853@gmail.com,Bellandur,560103,Bengaluru,OUT03,AGGREGATOR,2026-01-16,True,,LAPSED
+CUST0854,Dhruv Bath,9215148064,customer854@gmail.com,Whitefield,560066,Bengaluru,OUT01,APP,2025-06-26,False,,LAPSED
+CUST0855,Tamanna Venkatesh,9407897013,customer855@gmail.com,Bellandur,560103,Bengaluru,OUT02,AGGREGATOR,2026-01-21,True,,OCCASIONAL
+CUST0856,Radha Desai,9117954360,customer856@gmail.com,BTM Layout,560076,Bengaluru,OUT05,POS,2025-07-27,False,,LOYAL
+CUST0857,Jagrati Guha,9425402934,customer857@gmail.com,HSR Layout,560102,Bengaluru,OUT02,POS,2025-03-25,True,,ONE_TIME
+CUST0858,Anirudh Kari,9156493207,customer858@gmail.com,Whitefield,560066,Bengaluru,OUT05,AGGREGATOR,2025-05-06,True,,LAPSED
+CUST0859,Siddharth Bains,9521170071,customer859@gmail.com,Electronic City,560100,Bengaluru,OUT05,POS,2026-01-16,False,,ONE_TIME
+CUST0860,Jatin Peri,9819881440,customer860@gmail.com,Marathahalli,560037,Bengaluru,OUT05,POS,2026-04-11,True,,OCCASIONAL
+CUST0861,Keya Kumer,9681749016,customer861@gmail.com,Marathahalli,560037,Bengaluru,OUT03,APP,2026-05-23,False,,ONE_TIME
+CUST0862,Chanakya Chokshi,9470331734,customer862@gmail.com,HSR Layout,560102,Bengaluru,OUT02,AGGREGATOR,2026-03-02,False,,CRM_ONLY
+CUST0863,Chanakya D’Alia,9671527400,customer863@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2025-09-17,False,,OCCASIONAL
+CUST0864,Jatin Krishnan,9226938698,customer864@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2025-10-28,False,,ONE_TIME
+CUST0865,Samesh Andra,9785565713,customer865@gmail.com,Bellandur,560103,Bengaluru,OUT03,POS,2025-06-28,False,,ONE_TIME
+CUST0866,Zinal Madan,9698529321,customer866@gmail.com,Electronic City,560100,Bengaluru,OUT02,WEB,2026-02-08,False,,ONE_TIME
+CUST0867,Omya Cheema,9256167861,customer867@gmail.com,BTM Layout,560076,Bengaluru,OUT05,WEB,2025-11-23,True,,OCCASIONAL
+CUST0868,Barkha Comar,9751786278,customer868@gmail.com,Whitefield,560066,Bengaluru,OUT04,WEB,2026-06-02,True,,OCCASIONAL
+CUST0869,Rushil Iyengar,9379432013,customer869@gmail.com,Marathahalli,560037,Bengaluru,OUT01,POS,2026-05-28,True,,LAPSED
+CUST0870,Ishita Rout,9824958542,customer870@gmail.com,Marathahalli,560037,Bengaluru,OUT04,POS,2025-06-24,False,,ONE_TIME
+CUST0871,Watika Johal,9431179001,customer871@gmail.com,Electronic City,560100,Bengaluru,OUT02,POS,2026-03-26,False,,ONE_TIME
+CUST0872,Ganga Keer,9285036242,customer872@gmail.com,Electronic City,560100,Bengaluru,OUT05,WEB,2024-12-01,True,,OCCASIONAL
+CUST0873,Indrajit Tak,9153288269,customer873@gmail.com,Indiranagar,560038,Bengaluru,OUT05,WEB,2025-03-14,False,,ONE_TIME
+CUST0874,Yasti Borde,9124268920,customer874@gmail.com,Electronic City,560100,Bengaluru,OUT04,AGGREGATOR,2026-04-20,False,,ONE_TIME
+CUST0875,Aahana Kashyap,9210747363,customer875@gmail.com,Electronic City,560100,Bengaluru,OUT02,AGGREGATOR,2025-10-15,False,,LAPSED
+CUST0876,Aishani Shetty,9753468637,customer876@gmail.com,Marathahalli,560037,Bengaluru,OUT02,AGGREGATOR,2025-01-04,True,,ONE_TIME
+CUST0877,Balveer Mannan,9232783896,customer877@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2025-08-09,True,,CRM_ONLY
+CUST0878,Pooja D’Alia,9333479022,customer878@gmail.com,BTM Layout,560076,Bengaluru,OUT03,AGGREGATOR,2025-02-04,True,,REGULAR
+CUST0879,Aditya Devi,9186588937,customer879@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2026-03-09,True,,ONE_TIME
+CUST0880,Falguni Parmar,9252114814,customer880@gmail.com,Whitefield,560066,Bengaluru,OUT05,POS,2026-08-18,True,,ONE_TIME
+CUST0881,Girik Pradhan,9865788724,customer881@gmail.com,Marathahalli,560037,Bengaluru,OUT02,APP,2026-06-23,True,,REGULAR
+CUST0882,Ishaan Rattan,9817018114,customer882@gmail.com,BTM Layout,560076,Bengaluru,OUT02,APP,2025-09-06,True,,OCCASIONAL
+CUST0883,Anita Rajan,9208750501,customer883@gmail.com,Koramangala,560034,Bengaluru,OUT04,APP,2026-03-27,True,,OCCASIONAL
+CUST0884,Oviya Ganesan,9263744771,customer884@gmail.com,Koramangala,560034,Bengaluru,OUT01,AGGREGATOR,2025-02-17,True,,OCCASIONAL
+CUST0885,Nathaniel Chawla,9047635459,customer885@gmail.com,BTM Layout,560076,Bengaluru,OUT05,AGGREGATOR,2025-09-17,False,,ONE_TIME
+CUST0886,Raksha Golla,9545482532,customer886@gmail.com,Marathahalli,560037,Bengaluru,OUT04,AGGREGATOR,2026-01-31,False,,ONE_TIME
+CUST0887,Ayush De,9331046187,customer887@gmail.com,Whitefield,560066,Bengaluru,OUT03,AGGREGATOR,2025-11-03,True,,ONE_TIME
+CUST0888,Isaiah Sabharwal,9199237321,customer888@gmail.com,Koramangala,560034,Bengaluru,OUT02,APP,2025-10-04,True,,REGULAR
+CUST0889,Advika Murthy,9204364535,customer889@gmail.com,Bellandur,560103,Bengaluru,OUT01,AGGREGATOR,2024-12-08,True,,LOYAL
+CUST0890,Hamsini Venkataraman,9319191720,customer890@gmail.com,HSR Layout,560102,Bengaluru,OUT05,WEB,2025-12-01,True,,ONE_TIME
+CUST0891,Rachita Kothari,9436333858,customer891@gmail.com,Bellandur,560103,Bengaluru,OUT04,POS,2025-11-02,True,,CRM_ONLY
+CUST0892,Manthan Bhagat,9918377617,customer892@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2024-12-08,False,,CRM_ONLY
+CUST0893,Yashasvi Singh,9303915481,customer893@gmail.com,Electronic City,560100,Bengaluru,OUT02,POS,2026-07-19,True,,ONE_TIME
+CUST0894,Falan Swamy,9107729161,customer894@gmail.com,Bellandur,560103,Bengaluru,OUT03,WEB,2025-07-12,False,,OCCASIONAL
+CUST0895,Arunima Bedi,9925883656,customer895@gmail.com,Electronic City,560100,Bengaluru,OUT05,APP,2025-11-19,True,,LAPSED
+CUST0896,Neha Keer,9842939905,customer896@gmail.com,Electronic City,560100,Bengaluru,OUT01,APP,2025-01-24,True,,REGULAR
+CUST0897,Sara Chakrabarti,9829410537,customer897@gmail.com,Marathahalli,560037,Bengaluru,OUT05,WEB,2026-07-22,False,,ONE_TIME
+CUST0898,Diya Dani,9014903848,customer898@gmail.com,Whitefield,560066,Bengaluru,OUT04,AGGREGATOR,2026-10-17,True,,ONE_TIME
+CUST0899,Harshil Raval,9333499324,customer899@gmail.com,HSR Layout,560102,Bengaluru,OUT03,APP,2025-09-14,True,,ONE_TIME
+CUST0900,Gavin Modi,9355810714,customer900@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2026-08-15,True,,OCCASIONAL
+CUST0901,Tanmayi Om,9402869660,customer901@gmail.com,Whitefield,560066,Bengaluru,OUT03,WEB,2025-08-11,True,,OCCASIONAL
+CUST0902,Udant Sha,9059681139,customer902@gmail.com,Indiranagar,560038,Bengaluru,OUT03,WEB,2025-07-20,True,,ONE_TIME
+CUST0903,Januja Sethi,9820626606,customer903@gmail.com,Electronic City,560100,Bengaluru,OUT01,AGGREGATOR,2025-02-17,False,,ONE_TIME
+CUST0904,Aarnav Om,9668352748,customer904@gmail.com,HSR Layout,560102,Bengaluru,OUT03,WEB,2025-08-05,True,,OCCASIONAL
+CUST0905,Kashvi Cherian,9211051141,customer905@gmail.com,Indiranagar,560038,Bengaluru,OUT03,WEB,2025-01-01,False,,ONE_TIME
+CUST0906,Waida Dey,9574169559,customer906@gmail.com,HSR Layout,560102,Bengaluru,OUT04,POS,2026-06-28,False,,REGULAR
+CUST0907,Hredhaan Kumar,9110082146,customer907@gmail.com,Marathahalli,560037,Bengaluru,OUT03,AGGREGATOR,2026-01-31,True,,REGULAR
+CUST0908,Jai Ramaswamy,9877697818,customer908@gmail.com,Whitefield,560066,Bengaluru,OUT03,AGGREGATOR,2025-04-29,True,,OCCASIONAL
+CUST0909,Hamsini Chokshi,9491826997,customer909@gmail.com,Marathahalli,560037,Bengaluru,OUT01,POS,2026-05-14,False,,ONE_TIME
+CUST0910,Jatin Seshadri,9783048523,customer910@gmail.com,Electronic City,560100,Bengaluru,OUT05,AGGREGATOR,2025-10-16,True,,OCCASIONAL
+CUST0911,Wishi Agrawal,9498475570,customer911@gmail.com,BTM Layout,560076,Bengaluru,OUT01,AGGREGATOR,2025-12-06,True,,ONE_TIME
+CUST0912,Rachita Subramanian,9489962354,customer912@gmail.com,Electronic City,560100,Bengaluru,OUT01,APP,2026-09-08,False,,OCCASIONAL
+CUST0913,Oscar Dave,9302282000,customer913@gmail.com,Electronic City,560100,Bengaluru,OUT05,AGGREGATOR,2025-02-10,True,,OCCASIONAL
+CUST0914,Yamini Rajagopalan,9597636092,customer914@gmail.com,Electronic City,560100,Bengaluru,OUT01,APP,2025-09-19,False,,ONE_TIME
+CUST0915,Anusha Rao,9535260690,customer915@gmail.com,Whitefield,560066,Bengaluru,OUT03,APP,2026-10-05,False,,ONE_TIME
+CUST0916,Sneha Deol,9649210935,customer916@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2025-03-06,True,,CRM_ONLY
+CUST0917,Dipta Kalla,9802779914,customer917@gmail.com,Indiranagar,560038,Bengaluru,OUT05,AGGREGATOR,2025-04-19,True,,OCCASIONAL
+CUST0918,Hemani Deo,9467301852,customer918@gmail.com,Koramangala,560034,Bengaluru,OUT05,POS,2026-10-17,True,,ONE_TIME
+CUST0919,Yahvi Naidu,9135619733,customer919@gmail.com,Marathahalli,560037,Bengaluru,OUT04,POS,2026-04-11,False,,OCCASIONAL
+CUST0920,Varsha Sahni,9216770926,customer920@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2026-03-16,False,,OCCASIONAL
+CUST0921,Pahal Arya,9338015063,customer921@gmail.com,BTM Layout,560076,Bengaluru,OUT04,POS,2025-11-30,False,,OCCASIONAL
+CUST0922,Lakshmi Dhillon,9808551149,customer922@gmail.com,BTM Layout,560076,Bengaluru,OUT01,POS,2025-01-06,False,,REGULAR
+CUST0923,Ryan Loke,9254019696,customer923@gmail.com,Marathahalli,560037,Bengaluru,OUT02,WEB,2026-05-09,False,,ONE_TIME
+CUST0924,Bhavini Krishna,9899347402,customer924@gmail.com,Whitefield,560066,Bengaluru,OUT01,APP,2025-03-12,True,,CRM_ONLY
+CUST0925,Chakrika Jani,9302381282,customer925@gmail.com,Electronic City,560100,Bengaluru,OUT03,POS,2026-05-11,False,,LOYAL
+CUST0926,Jagrati Sethi,9961493803,customer926@gmail.com,Koramangala,560034,Bengaluru,OUT02,POS,2025-02-09,True,,OCCASIONAL
+CUST0927,Lopa Khanna,9951443525,customer927@gmail.com,HSR Layout,560102,Bengaluru,OUT01,WEB,2025-11-22,True,,LOYAL
+CUST0928,Champak Raj,9197184717,customer928@gmail.com,HSR Layout,560102,Bengaluru,OUT04,POS,2025-08-28,False,,ONE_TIME
+CUST0929,Chatura Arya,9578424638,customer929@gmail.com,Electronic City,560100,Bengaluru,OUT03,APP,2026-05-04,False,,ONE_TIME
+CUST0930,Saanvi Kar,9945268726,customer930@gmail.com,Koramangala,560034,Bengaluru,OUT01,AGGREGATOR,2026-08-30,True,,LAPSED
+CUST0931,Ronith Hari,9765859272,customer931@gmail.com,HSR Layout,560102,Bengaluru,OUT01,POS,2025-06-23,False,,OCCASIONAL
+CUST0932,Falan Grover,9129567801,customer932@gmail.com,HSR Layout,560102,Bengaluru,OUT04,APP,2026-10-04,True,,ONE_TIME
+CUST0933,Krishna Baria,9778346642,customer933@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2025-09-25,False,,OCCASIONAL
+CUST0934,Kalpit Dyal,9169242004,customer934@gmail.com,Koramangala,560034,Bengaluru,OUT01,AGGREGATOR,2026-01-12,False,,LAPSED
+CUST0935,Abdul Narayanan,9212217470,customer935@gmail.com,Bellandur,560103,Bengaluru,OUT03,WEB,2025-10-22,True,,ONE_TIME
+CUST0936,Balveer Dube,9462431290,customer936@gmail.com,HSR Layout,560102,Bengaluru,OUT04,AGGREGATOR,2026-09-11,True,,LAPSED
+CUST0937,Charvi Swaminathan,9956123208,customer937@gmail.com,Electronic City,560100,Bengaluru,OUT04,POS,2026-06-05,True,,REGULAR
+CUST0938,Elijah Nadkarni,9582287656,customer938@gmail.com,Whitefield,560066,Bengaluru,OUT04,POS,2025-12-02,True,,CRM_ONLY
+CUST0939,Ekansh Tiwari,9936550113,customer939@gmail.com,Marathahalli,560037,Bengaluru,OUT03,WEB,2025-03-21,True,,LOYAL
+CUST0940,George Palla,9669533683,customer940@gmail.com,BTM Layout,560076,Bengaluru,OUT03,AGGREGATOR,2025-05-03,True,,OCCASIONAL
+CUST0941,Garima Narula,9544561828,customer941@gmail.com,HSR Layout,560102,Bengaluru,OUT04,AGGREGATOR,2025-08-09,True,,CRM_ONLY
+CUST0942,Vaishnavi Andra,9195722300,customer942@gmail.com,Marathahalli,560037,Bengaluru,OUT01,WEB,2025-02-18,False,,OCCASIONAL
+CUST0943,Sanaya Khosla,9809602579,customer943@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2026-08-25,False,,OCCASIONAL
+CUST0944,Balveer Nagi,9566088243,customer944@gmail.com,Indiranagar,560038,Bengaluru,OUT05,APP,2025-08-23,False,,OCCASIONAL
+CUST0945,Libni Kunda,9069751795,customer945@gmail.com,Electronic City,560100,Bengaluru,OUT02,APP,2025-12-13,True,,ONE_TIME
+CUST0946,Aryan Varughese,9201812046,customer946@gmail.com,Koramangala,560034,Bengaluru,OUT01,APP,2026-06-28,False,,ONE_TIME
+CUST0947,Yoshita Trivedi,9682610940,customer947@gmail.com,BTM Layout,560076,Bengaluru,OUT01,APP,2025-10-07,False,,OCCASIONAL
+CUST0948,Chaman Hans,9172112825,customer948@gmail.com,BTM Layout,560076,Bengaluru,OUT04,APP,2025-07-12,True,,OCCASIONAL
+CUST0949,Gopal Ganesh,9946722277,customer949@gmail.com,Koramangala,560034,Bengaluru,OUT02,AGGREGATOR,2026-10-11,False,,OCCASIONAL
+CUST0950,Dominic Kade,9359816927,customer950@gmail.com,Indiranagar,560038,Bengaluru,OUT05,AGGREGATOR,2026-03-14,False,,ONE_TIME
+CUST0951,Panini Chawla,9957155219,customer951@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2025-04-22,False,,LOYAL
+CUST0952,Ekbal Dube,9502580481,customer952@gmail.com,HSR Layout,560102,Bengaluru,OUT01,APP,2024-12-16,False,,OCCASIONAL
+CUST0953,Baljiwan Chahal,9075731280,customer953@gmail.com,Koramangala,560034,Bengaluru,OUT01,POS,2025-01-20,True,,OCCASIONAL
+CUST0954,Zayan Bobal,9017606484,customer954@gmail.com,BTM Layout,560076,Bengaluru,OUT01,POS,2026-01-06,True,,REGULAR
+CUST0955,Aarna Reddy,9936752215,customer955@gmail.com,Whitefield,560066,Bengaluru,OUT05,AGGREGATOR,2025-08-28,False,,OCCASIONAL
+CUST0956,Rachita Mutti,9490175734,customer956@gmail.com,Marathahalli,560037,Bengaluru,OUT04,POS,2024-12-11,True,,OCCASIONAL
+CUST0957,Abeer Bhatnagar,9502233355,customer957@gmail.com,Marathahalli,560037,Bengaluru,OUT04,POS,2026-05-13,True,,OCCASIONAL
+CUST0958,Elijah Parmar,9475930315,customer958@gmail.com,Koramangala,560034,Bengaluru,OUT05,POS,2026-09-10,False,,ONE_TIME
+CUST0959,Bimala Mitra,9024856706,customer959@gmail.com,Whitefield,560066,Bengaluru,OUT02,POS,2026-01-28,True,,REGULAR
+CUST0960,Raksha Raj,9201381550,customer960@gmail.com,Electronic City,560100,Bengaluru,OUT02,AGGREGATOR,2025-09-02,False,,LOYAL
+CUST0961,Urvi Dugar,9821716326,customer961@gmail.com,Whitefield,560066,Bengaluru,OUT04,WEB,2025-12-08,True,,OCCASIONAL
+CUST0962,Mahika Merchant,9566320871,customer962@gmail.com,Marathahalli,560037,Bengaluru,OUT02,POS,2026-10-03,False,,ONE_TIME
+CUST0963,Chanchal Prakash,9924039619,customer963@gmail.com,BTM Layout,560076,Bengaluru,OUT03,POS,2026-10-01,True,,ONE_TIME
+CUST0964,Lohit Dasgupta,9426362990,customer964@gmail.com,Indiranagar,560038,Bengaluru,OUT04,AGGREGATOR,2024-12-29,False,,ONE_TIME
+CUST0965,Frederick Mody,9422585977,customer965@gmail.com,BTM Layout,560076,Bengaluru,OUT02,APP,2025-04-26,False,,OCCASIONAL
+CUST0966,Siddharth Sachar,9394806060,customer966@gmail.com,Electronic City,560100,Bengaluru,OUT02,APP,2026-08-25,True,,ONE_TIME
+CUST0967,Naveen Gour,9273823732,customer967@gmail.com,Whitefield,560066,Bengaluru,OUT01,POS,2025-05-03,True,,OCCASIONAL
+CUST0968,Rishi Contractor,9744810920,customer968@gmail.com,HSR Layout,560102,Bengaluru,OUT04,APP,2025-04-05,True,,ONE_TIME
+CUST0969,Triya Bora,9432887996,customer969@gmail.com,Bellandur,560103,Bengaluru,OUT03,AGGREGATOR,2025-06-21,True,,ONE_TIME
+CUST0970,Zashil Chaudhari,9454588018,customer970@gmail.com,Koramangala,560034,Bengaluru,OUT05,POS,2025-04-17,False,,REGULAR
+CUST0971,Ganga Parikh,9711592347,customer971@gmail.com,Electronic City,560100,Bengaluru,OUT03,POS,2025-02-27,False,,ONE_TIME
+CUST0972,Harish Mane,9986363806,customer972@gmail.com,Indiranagar,560038,Bengaluru,OUT05,WEB,2026-02-06,True,,LAPSED
+CUST0973,Eesha Sunder,9523485741,customer973@gmail.com,Whitefield,560066,Bengaluru,OUT02,APP,2025-10-11,True,,OCCASIONAL
+CUST0974,Michael Patla,9223020771,customer974@gmail.com,Marathahalli,560037,Bengaluru,OUT01,WEB,2026-06-18,True,,ONE_TIME
+CUST0975,Om Agrawal,9734347061,customer975@gmail.com,Whitefield,560066,Bengaluru,OUT04,POS,2025-07-07,True,,OCCASIONAL
+CUST0976,Rajata Malhotra,9980833687,customer976@gmail.com,Marathahalli,560037,Bengaluru,OUT02,AGGREGATOR,2026-07-11,True,,ONE_TIME
+CUST0977,Garima Srinivasan,9370128385,customer977@gmail.com,Whitefield,560066,Bengaluru,OUT04,POS,2025-10-19,False,,ONE_TIME
+CUST0978,Dalaja Sur,9647612527,customer978@gmail.com,Koramangala,560034,Bengaluru,OUT01,APP,2025-12-21,False,,LAPSED
+CUST0979,Finn Mand,9805412465,customer979@gmail.com,Whitefield,560066,Bengaluru,OUT04,POS,2026-07-24,True,,ONE_TIME
+CUST0980,Ronith Lall,9237064660,customer980@gmail.com,BTM Layout,560076,Bengaluru,OUT05,POS,2026-04-27,False,,ONE_TIME
+CUST0981,Faqid Bahl,9210995177,customer981@gmail.com,Marathahalli,560037,Bengaluru,OUT05,AGGREGATOR,2026-07-17,False,,OCCASIONAL
+CUST0982,Nidhi Kala,9867767805,customer982@gmail.com,Whitefield,560066,Bengaluru,OUT05,WEB,2026-08-26,False,,OCCASIONAL
+CUST0983,Urmi Dixit,9651527857,customer983@gmail.com,HSR Layout,560102,Bengaluru,OUT02,APP,2025-08-13,True,,ONE_TIME
+CUST0984,Bina Desai,9178219459,customer984@gmail.com,Marathahalli,560037,Bengaluru,OUT05,POS,2025-10-21,False,,LAPSED
+CUST0985,Mekhala Patla,9164486125,customer985@gmail.com,HSR Layout,560102,Bengaluru,OUT05,APP,2025-11-16,False,,ONE_TIME
+CUST0986,Noah Varkey,9663291878,customer986@gmail.com,Electronic City,560100,Bengaluru,OUT01,WEB,2025-03-08,False,,OCCASIONAL
+CUST0987,Praneel Dhingra,9811663581,customer987@gmail.com,BTM Layout,560076,Bengaluru,OUT05,APP,2026-04-29,False,,LOYAL
+CUST0988,Jagrati Baria,9605536925,customer988@gmail.com,Marathahalli,560037,Bengaluru,OUT01,APP,2025-05-02,True,,REGULAR
+CUST0989,Vincent Bhatnagar,9833918731,customer989@gmail.com,Electronic City,560100,Bengaluru,OUT05,WEB,2025-06-03,True,,REGULAR
+CUST0990,Brijesh Jhaveri,9881706569,customer990@gmail.com,Marathahalli,560037,Bengaluru,OUT01,POS,2025-11-27,True,,OCCASIONAL
+CUST0991,Lipika Singh,9875068398,customer991@gmail.com,Koramangala,560034,Bengaluru,OUT01,AGGREGATOR,2026-09-03,True,,OCCASIONAL
+CUST0992,Balveer Naik,9622683478,customer992@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2025-02-10,False,,ONE_TIME
+CUST0993,Adya Ghosh,9603628453,customer993@gmail.com,Koramangala,560034,Bengaluru,OUT04,APP,2025-08-20,False,,REGULAR
+CUST0994,Jasmit Brahmbhatt,9741107746,customer994@gmail.com,Bellandur,560103,Bengaluru,OUT04,POS,2025-11-26,True,,OCCASIONAL
+CUST0995,Udant Varty,9590709629,customer995@gmail.com,HSR Layout,560102,Bengaluru,OUT02,AGGREGATOR,2025-09-10,True,,OCCASIONAL
+CUST0996,Vidhi Subramaniam,9019392944,customer996@gmail.com,Indiranagar,560038,Bengaluru,OUT04,POS,2026-08-13,True,,ONE_TIME
+CUST0997,Yachana Dewan,9881160172,customer997@gmail.com,BTM Layout,560076,Bengaluru,OUT02,AGGREGATOR,2025-10-03,False,,REGULAR
+CUST0998,Faraj Varkey,9593148535,customer998@gmail.com,Whitefield,560066,Bengaluru,OUT05,WEB,2026-02-23,True,,OCCASIONAL
+CUST0999,Mason Grover,9135902922,customer999@gmail.com,Electronic City,560100,Bengaluru,OUT01,AGGREGATOR,2025-03-20,False,,OCCASIONAL
+CUST1000,Victor Sachdeva,9599745908,customer1000@gmail.com,Indiranagar,560038,Bengaluru,OUT04,APP,2026-06-20,True,,OCCASIONAL
+CUST1001,Vasatika Srinivas,9629453876,customer1001@gmail.com,Bellandur,560103,Bengaluru,OUT02,AGGREGATOR,2025-10-31,True,,ONE_TIME
+CUST1002,Nirja Bains,9858816302,customer1002@gmail.com,Bellandur,560103,Bengaluru,OUT01,AGGREGATOR,2025-05-19,False,,REGULAR
+CUST1003,Naveen Desai,9491408495,customer1003@gmail.com,Whitefield,560066,Bengaluru,OUT01,WEB,2026-02-13,True,,ONE_TIME
+CUST1004,Manan Bhalla,9316123603,customer1004@gmail.com,BTM Layout,560076,Bengaluru,OUT01,WEB,2025-03-26,False,,ONE_TIME
+CUST1005,Zansi Ravi,9964106905,customer1005@gmail.com,BTM Layout,560076,Bengaluru,OUT05,AGGREGATOR,2026-01-23,False,,ONE_TIME
+CUST1006,Bhanumati Chada,9795562657,customer1006@gmail.com,Koramangala,560034,Bengaluru,OUT02,APP,2025-04-30,True,,ONE_TIME
+CUST1007,Vasatika Garde,9879628477,customer1007@gmail.com,Electronic City,560100,Bengaluru,OUT05,WEB,2025-05-02,True,,ONE_TIME
+CUST1008,Luke Gopal,9268650036,customer1008@gmail.com,Bellandur,560103,Bengaluru,OUT01,AGGREGATOR,2026-02-09,True,,OCCASIONAL
+CUST1009,Oliver Oommen,9318431760,customer1009@gmail.com,Bellandur,560103,Bengaluru,OUT03,AGGREGATOR,2026-09-06,True,,ONE_TIME
+CUST1010,Victor Radhakrishnan,9906945316,customer1010@gmail.com,Marathahalli,560037,Bengaluru,OUT05,AGGREGATOR,2025-08-26,True,,ONE_TIME
+CUST1011,Amol Jain,9815190635,customer1011@gmail.com,Marathahalli,560037,Bengaluru,OUT02,APP,2025-11-30,False,,OCCASIONAL
+CUST1012,Mason Char,9020839366,customer1012@gmail.com,Koramangala,560034,Bengaluru,OUT01,POS,2025-04-03,True,,REGULAR
+CUST1013,Yahvi Dalal,9257332935,customer1013@gmail.com,HSR Layout,560102,Bengaluru,OUT02,WEB,2025-02-03,False,,OCCASIONAL
+CUST1014,Aarav Sankar,9129678782,customer1014@gmail.com,HSR Layout,560102,Bengaluru,OUT05,POS,2025-11-30,False,,OCCASIONAL
+CUST1015,Caleb Wagle,9426917791,customer1015@gmail.com,BTM Layout,560076,Bengaluru,OUT04,APP,2025-09-26,True,,REGULAR
+CUST1016,Lakshmi Palla,9458257329,customer1016@gmail.com,Indiranagar,560038,Bengaluru,OUT05,AGGREGATOR,2026-01-16,False,,OCCASIONAL
+CUST1017,Pavani Desai,9394238367,customer1017@gmail.com,Electronic City,560100,Bengaluru,OUT03,APP,2025-05-27,True,,LAPSED
+CUST1018,Fiyaz Mander,9161655914,customer1018@gmail.com,Bellandur,560103,Bengaluru,OUT02,POS,2026-01-22,True,,OCCASIONAL
+CUST1019,Aarini Gulati,9575208233,customer1019@gmail.com,Bellandur,560103,Bengaluru,OUT01,WEB,2024-12-03,False,,OCCASIONAL
+CUST1020,Jacob Venkatesh,9221624790,customer1020@gmail.com,Marathahalli,560037,Bengaluru,OUT04,WEB,2024-12-05,True,,ONE_TIME
+CUST1021,Diya Rege,9069188270,customer1021@gmail.com,BTM Layout,560076,Bengaluru,OUT02,AGGREGATOR,2025-08-10,False,,REGULAR
+CUST1022,Pooja Kulkarni,9691540714,customer1022@gmail.com,Electronic City,560100,Bengaluru,OUT03,APP,2025-05-31,True,,ONE_TIME
+CUST1023,Jasmit Majumdar,9858311388,customer1023@gmail.com,Marathahalli,560037,Bengaluru,OUT04,POS,2026-10-25,False,,ONE_TIME
+CUST1024,Samar Sachdev,9854752817,customer1024@gmail.com,BTM Layout,560076,Bengaluru,OUT03,WEB,2025-12-21,False,,ONE_TIME
+CUST1025,Praneel Prabhakar,9973761199,customer1025@gmail.com,Indiranagar,560038,Bengaluru,OUT04,WEB,2025-12-26,True,,OCCASIONAL
+CUST1026,Zehaan Mohanty,9188083262,customer1026@gmail.com,HSR Layout,560102,Bengaluru,OUT02,POS,2026-01-08,False,,ONE_TIME
+CUST1027,Lakshit Dani,9800302651,customer1027@gmail.com,Indiranagar,560038,Bengaluru,OUT03,WEB,2026-05-07,False,,OCCASIONAL
+CUST1028,Neel Chaudhry,9853594489,customer1028@gmail.com,HSR Layout,560102,Bengaluru,OUT04,AGGREGATOR,2025-04-29,False,,ONE_TIME
+CUST1029,Hamsini Ben,9724718979,customer1029@gmail.com,Electronic City,560100,Bengaluru,OUT02,POS,2025-03-22,True,,OCCASIONAL
+CUST1030,Gavin Dhillon,9815871021,customer1030@gmail.com,Koramangala,560034,Bengaluru,OUT03,POS,2025-10-26,True,,OCCASIONAL
+CUST1031,Gaurang Bhatt,9300221740,customer1031@gmail.com,Whitefield,560066,Bengaluru,OUT04,AGGREGATOR,2025-06-02,True,,ONE_TIME
+CUST1032,Fariq Barad,9611342952,customer1032@gmail.com,Whitefield,560066,Bengaluru,OUT04,APP,2026-04-21,True,,REGULAR
+CUST1033,Bhavini Bhandari,9365764857,customer1033@gmail.com,Marathahalli,560037,Bengaluru,OUT01,APP,2026-09-23,False,,LAPSED
+CUST1034,Warda Sarna,9961424725,customer1034@gmail.com,Whitefield,560066,Bengaluru,OUT01,WEB,2024-12-07,True,,OCCASIONAL
+CUST1035,Robert Bandi,9155678977,customer1035@gmail.com,Indiranagar,560038,Bengaluru,OUT03,APP,2026-06-01,True,,OCCASIONAL
+CUST1036,Omkaar Banik,9216725825,customer1036@gmail.com,Electronic City,560100,Bengaluru,OUT03,AGGREGATOR,2025-08-08,True,,REGULAR
+CUST1037,Nakul Chadha,9467828295,customer1037@gmail.com,Electronic City,560100,Bengaluru,OUT03,AGGREGATOR,2026-10-28,True,,CRM_ONLY
+CUST1038,Ira Rana,9148841100,customer1038@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2025-09-09,False,,LOYAL
+CUST1039,Zarna Aurora,9727819951,customer1039@gmail.com,Koramangala,560034,Bengaluru,OUT01,APP,2026-04-29,False,,CRM_ONLY
+CUST1040,Gautam Mane,9378518256,customer1040@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2026-04-22,False,,ONE_TIME
+CUST1041,Idika Malhotra,9667863259,customer1041@gmail.com,Koramangala,560034,Bengaluru,OUT02,POS,2025-05-07,False,,OCCASIONAL
+CUST1042,Suhani Raval,9923057343,customer1042@gmail.com,Whitefield,560066,Bengaluru,OUT02,POS,2026-01-06,True,,LAPSED
+CUST1043,Parth Ray,9761997601,customer1043@gmail.com,Electronic City,560100,Bengaluru,OUT05,APP,2025-11-19,True,,OCCASIONAL
+CUST1044,Yahvi Menon,9610442509,customer1044@gmail.com,Whitefield,560066,Bengaluru,OUT04,POS,2025-07-25,True,,ONE_TIME
+CUST1045,Yochana Kurian,9711899471,customer1045@gmail.com,Indiranagar,560038,Bengaluru,OUT05,POS,2026-08-05,True,,CRM_ONLY
+CUST1046,Saanvi Purohit,9141117476,customer1046@gmail.com,Bellandur,560103,Bengaluru,OUT02,APP,2025-12-29,True,,CRM_ONLY
+CUST1047,Harinakshi Shanker,9054356488,customer1047@gmail.com,Indiranagar,560038,Bengaluru,OUT02,WEB,2026-03-22,True,,LAPSED
+CUST1048,Vasatika Dada,9127661306,customer1048@gmail.com,Whitefield,560066,Bengaluru,OUT02,WEB,2025-05-29,False,,ONE_TIME
+CUST1049,Thomas Karpe,9185739780,customer1049@gmail.com,Koramangala,560034,Bengaluru,OUT02,WEB,2026-06-13,True,,OCCASIONAL
+CUST1050,Ira Varty,9758724119,customer1050@gmail.com,BTM Layout,560076,Bengaluru,OUT05,WEB,2025-12-09,False,,OCCASIONAL
+CUST1051,Yuvraj Mani,9392098709,customer1051@gmail.com,Koramangala,560034,Bengaluru,OUT04,POS,2025-02-03,False,,ONE_TIME
+CUST1052,Faqid Gokhale,9645216470,customer1052@gmail.com,Marathahalli,560037,Bengaluru,OUT05,POS,2025-10-29,False,,CRM_ONLY
+CUST1053,Tejas Luthra,9212693288,customer1053@gmail.com,Koramangala,560034,Bengaluru,OUT02,WEB,2025-04-06,True,,ONE_TIME
+CUST1054,Wishi Iyengar,9216944963,customer1054@gmail.com,Electronic City,560100,Bengaluru,OUT05,POS,2025-05-13,False,,OCCASIONAL
+CUST1055,Alka Jhaveri,9469341241,customer1055@gmail.com,Electronic City,560100,Bengaluru,OUT04,AGGREGATOR,2025-05-09,True,,OCCASIONAL
+CUST1056,Ishani Dugal,9157750097,customer1056@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2026-05-29,False,,LAPSED
+CUST1057,Farhan Tailor,9294400073,customer1057@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2026-02-02,True,,OCCASIONAL
+CUST1058,Vasatika Prabhu,9974104242,customer1058@gmail.com,Indiranagar,560038,Bengaluru,OUT01,WEB,2026-02-07,False,,OCCASIONAL
+CUST1059,Anvi Swaminathan,9994141104,customer1059@gmail.com,BTM Layout,560076,Bengaluru,OUT05,WEB,2025-04-07,False,,OCCASIONAL
+CUST1060,Mitali Kapadia,9442010168,customer1060@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2026-05-09,True,,ONE_TIME
+CUST1061,Chatura Vora,9894243805,customer1061@gmail.com,HSR Layout,560102,Bengaluru,OUT02,AGGREGATOR,2026-06-12,True,,REGULAR
+CUST1062,Bachittar Thakkar,9094433577,customer1062@gmail.com,Koramangala,560034,Bengaluru,OUT04,AGGREGATOR,2025-07-31,False,,LAPSED
+CUST1063,Tanvi Dara,9120655907,customer1063@gmail.com,Electronic City,560100,Bengaluru,OUT05,POS,2026-04-02,False,,ONE_TIME
+CUST1064,Diya Anand,9290706582,customer1064@gmail.com,Bellandur,560103,Bengaluru,OUT04,AGGREGATOR,2024-12-08,True,,CRM_ONLY
+CUST1065,Ladli Chaudhuri,9615683524,customer1065@gmail.com,Marathahalli,560037,Bengaluru,OUT01,APP,2025-07-15,True,,OCCASIONAL
+CUST1066,Rachit Lall,9494528742,customer1066@gmail.com,Electronic City,560100,Bengaluru,OUT05,POS,2025-05-14,False,,OCCASIONAL
+CUST1067,Hemal Pau,9808288912,customer1067@gmail.com,Koramangala,560034,Bengaluru,OUT05,AGGREGATOR,2025-04-07,True,,ONE_TIME
+CUST1068,Shivansh Saini,9148666628,customer1068@gmail.com,Indiranagar,560038,Bengaluru,OUT02,WEB,2026-04-04,False,,ONE_TIME
+CUST1069,Janya Rattan,9980408552,customer1069@gmail.com,Koramangala,560034,Bengaluru,OUT01,AGGREGATOR,2025-06-13,False,,ONE_TIME
+CUST1070,Karan Karnik,9317483595,customer1070@gmail.com,Bellandur,560103,Bengaluru,OUT05,WEB,2026-06-22,False,,ONE_TIME
+CUST1071,Warinder Sankaran,9950054368,customer1071@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2026-07-22,True,,CRM_ONLY
+CUST1072,Madhav Doctor,9247695482,customer1072@gmail.com,Whitefield,560066,Bengaluru,OUT05,AGGREGATOR,2025-10-27,True,,OCCASIONAL
+CUST1073,Patrick Sama,9475994625,customer1073@gmail.com,HSR Layout,560102,Bengaluru,OUT01,WEB,2025-11-14,True,,OCCASIONAL
+CUST1074,Vidhi Mital,9743086128,customer1074@gmail.com,HSR Layout,560102,Bengaluru,OUT03,AGGREGATOR,2025-05-24,False,,LAPSED
+CUST1075,Mitali Chaudhary,9195866168,customer1075@gmail.com,Marathahalli,560037,Bengaluru,OUT03,AGGREGATOR,2026-03-28,False,,ONE_TIME
+CUST1076,Tanveer Kumar,9579425141,customer1076@gmail.com,BTM Layout,560076,Bengaluru,OUT01,AGGREGATOR,2025-10-29,True,,LAPSED
+CUST1077,Shivani Natt,9195262509,customer1077@gmail.com,HSR Layout,560102,Bengaluru,OUT03,AGGREGATOR,2025-05-30,True,,ONE_TIME
+CUST1078,Aarini Padmanabhan,9681249745,customer1078@gmail.com,Marathahalli,560037,Bengaluru,OUT01,POS,2024-12-13,True,,ONE_TIME
+CUST1079,Indali Issac,9228577375,customer1079@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2026-01-07,True,,LAPSED
+CUST1080,Bhavani Pant,9244012935,customer1080@gmail.com,Marathahalli,560037,Bengaluru,OUT03,POS,2025-07-15,True,,CRM_ONLY
+CUST1081,Sanya Brar,9397426468,customer1081@gmail.com,Electronic City,560100,Bengaluru,OUT03,POS,2025-08-23,False,,REGULAR
+CUST1082,Ubika Dhillon,9407497712,customer1082@gmail.com,Koramangala,560034,Bengaluru,OUT05,POS,2026-07-30,False,,OCCASIONAL
+CUST1083,Oviya Ravel,9450025978,customer1083@gmail.com,Whitefield,560066,Bengaluru,OUT04,AGGREGATOR,2026-07-17,False,,ONE_TIME
+CUST1084,Fariq Edwin,9565829364,customer1084@gmail.com,Marathahalli,560037,Bengaluru,OUT05,WEB,2025-07-28,True,,CRM_ONLY
+CUST1085,Edhitha Manne,9359801151,customer1085@gmail.com,Bellandur,560103,Bengaluru,OUT03,APP,2026-04-11,False,,ONE_TIME
+CUST1086,Anika Saxena,9801447257,customer1086@gmail.com,Marathahalli,560037,Bengaluru,OUT02,AGGREGATOR,2026-05-30,False,,ONE_TIME
+CUST1087,Shravya Sachdev,9296153530,customer1087@gmail.com,Koramangala,560034,Bengaluru,OUT05,WEB,2025-03-27,True,,ONE_TIME
+CUST1088,Jeremiah Keer,9292099629,customer1088@gmail.com,Marathahalli,560037,Bengaluru,OUT04,AGGREGATOR,2026-03-08,False,,OCCASIONAL
+CUST1089,Shivansh Ganesan,9072073437,customer1089@gmail.com,BTM Layout,560076,Bengaluru,OUT05,POS,2025-09-03,False,,CRM_ONLY
+CUST1090,Devansh Solanki,9733278018,customer1090@gmail.com,BTM Layout,560076,Bengaluru,OUT03,AGGREGATOR,2025-12-18,False,,OCCASIONAL
+CUST1091,Mekhala Viswanathan,9781470336,customer1091@gmail.com,HSR Layout,560102,Bengaluru,OUT01,POS,2026-05-19,False,,OCCASIONAL
+CUST1092,Hemang Lala,9111297486,customer1092@gmail.com,Bellandur,560103,Bengaluru,OUT03,AGGREGATOR,2026-02-05,True,,LAPSED
+CUST1093,Madhavi More,9763117039,customer1093@gmail.com,Electronic City,560100,Bengaluru,OUT05,AGGREGATOR,2025-05-09,True,,CRM_ONLY
+CUST1094,Saanvi Date,9095159445,customer1094@gmail.com,HSR Layout,560102,Bengaluru,OUT01,APP,2025-03-01,False,,ONE_TIME
+CUST1095,Ayush Banerjee,9470849421,customer1095@gmail.com,Marathahalli,560037,Bengaluru,OUT01,APP,2026-03-09,True,,OCCASIONAL
+CUST1096,Vamakshi Sibal,9905274235,customer1096@gmail.com,Marathahalli,560037,Bengaluru,OUT05,POS,2026-10-13,False,,OCCASIONAL
+CUST1097,Sai Deshmukh,9596325315,customer1097@gmail.com,HSR Layout,560102,Bengaluru,OUT05,WEB,2026-10-09,False,,OCCASIONAL
+CUST1098,Tanmayi Saran,9379064336,customer1098@gmail.com,BTM Layout,560076,Bengaluru,OUT02,APP,2025-12-01,True,,OCCASIONAL
+CUST1099,Idika Subramaniam,9191747679,customer1099@gmail.com,Indiranagar,560038,Bengaluru,OUT04,AGGREGATOR,2025-12-12,False,,REGULAR
+CUST1100,Riya Morar,9722674085,customer1100@gmail.com,Marathahalli,560037,Bengaluru,OUT02,POS,2025-08-13,False,,ONE_TIME
+CUST1101,Nachiket Mitter,9305807982,customer1101@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2024-12-07,True,,OCCASIONAL
+CUST1102,Hemangini Mangat,9358283230,customer1102@gmail.com,Indiranagar,560038,Bengaluru,OUT05,POS,2025-10-24,False,,REGULAR
+CUST1103,Vyanjana Sood,9455049226,customer1103@gmail.com,BTM Layout,560076,Bengaluru,OUT03,WEB,2025-06-27,False,,ONE_TIME
+CUST1104,Brinda Kashyap,9058864647,customer1104@gmail.com,Indiranagar,560038,Bengaluru,OUT01,WEB,2026-06-10,True,,CRM_ONLY
+CUST1105,Ranbir Sabharwal,9615952536,customer1105@gmail.com,Marathahalli,560037,Bengaluru,OUT05,APP,2026-08-09,True,,CRM_ONLY
+CUST1106,Megha Krish,9394781862,customer1106@gmail.com,HSR Layout,560102,Bengaluru,OUT01,POS,2025-03-24,False,,CRM_ONLY
+CUST1107,Kritika Kannan,9711252452,customer1107@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2025-06-02,False,,OCCASIONAL
+CUST1108,Wriddhish Varughese,9091821897,customer1108@gmail.com,HSR Layout,560102,Bengaluru,OUT02,APP,2026-05-19,True,,OCCASIONAL
+CUST1109,Bhavani Wali,9011100543,customer1109@gmail.com,Koramangala,560034,Bengaluru,OUT01,AGGREGATOR,2026-06-19,False,,OCCASIONAL
+CUST1110,Raghav Biswas,9158130078,customer1110@gmail.com,Electronic City,560100,Bengaluru,OUT03,APP,2025-04-06,True,,ONE_TIME
+CUST1111,Indrajit Shah,9577277513,customer1111@gmail.com,Marathahalli,560037,Bengaluru,OUT05,WEB,2026-02-05,True,,OCCASIONAL
+CUST1112,Vyanjana Guha,9017084138,customer1112@gmail.com,BTM Layout,560076,Bengaluru,OUT05,AGGREGATOR,2025-07-12,False,,OCCASIONAL
+CUST1113,Chandran Warrior,9839048320,customer1113@gmail.com,Marathahalli,560037,Bengaluru,OUT03,WEB,2024-12-15,True,,ONE_TIME
+CUST1114,Baghyawati Luthra,9778990433,customer1114@gmail.com,Electronic City,560100,Bengaluru,OUT05,AGGREGATOR,2025-02-25,True,,OCCASIONAL
+CUST1115,Abhiram Kaul,9507745215,customer1115@gmail.com,Marathahalli,560037,Bengaluru,OUT02,AGGREGATOR,2025-02-01,False,,OCCASIONAL
+CUST1116,Wakeeta Kalla,9755556156,customer1116@gmail.com,Bellandur,560103,Bengaluru,OUT05,POS,2025-07-27,False,,OCCASIONAL
+CUST1117,Wishi Prabhu,9084385805,customer1117@gmail.com,Whitefield,560066,Bengaluru,OUT01,POS,2025-10-20,True,,LAPSED
+CUST1118,Ganga Buch,9479495583,customer1118@gmail.com,Electronic City,560100,Bengaluru,OUT01,POS,2026-07-13,False,,ONE_TIME
+CUST1119,Daksh Lata,9997359142,customer1119@gmail.com,Indiranagar,560038,Bengaluru,OUT02,AGGREGATOR,2026-05-26,False,,ONE_TIME
+CUST1120,Upma Golla,9310576107,customer1120@gmail.com,Marathahalli,560037,Bengaluru,OUT02,AGGREGATOR,2025-04-13,False,,OCCASIONAL
+CUST1121,Lakshmi Arora,9119354889,customer1121@gmail.com,Electronic City,560100,Bengaluru,OUT03,WEB,2025-02-23,True,,LOYAL
+CUST1122,Lekha Savant,9156380450,customer1122@gmail.com,Whitefield,560066,Bengaluru,OUT02,WEB,2025-05-22,False,,REGULAR
+CUST1123,Rushil Sharma,9870703984,customer1123@gmail.com,Koramangala,560034,Bengaluru,OUT04,APP,2026-04-28,True,,OCCASIONAL
+CUST1124,Sathvik Solanki,9828959688,customer1124@gmail.com,Electronic City,560100,Bengaluru,OUT01,POS,2025-08-29,True,,OCCASIONAL
+CUST1125,Ekantika Dutt,9469512409,customer1125@gmail.com,Indiranagar,560038,Bengaluru,OUT04,WEB,2026-02-13,True,,OCCASIONAL
+CUST1126,Jason Kulkarni,9403569059,customer1126@gmail.com,Whitefield,560066,Bengaluru,OUT04,POS,2025-11-01,True,,ONE_TIME
+CUST1127,Rushil Patel,9347039848,customer1127@gmail.com,Whitefield,560066,Bengaluru,OUT02,POS,2026-08-13,True,,ONE_TIME
+CUST1128,Isaiah Keer,9485604986,customer1128@gmail.com,Electronic City,560100,Bengaluru,OUT05,WEB,2026-02-16,False,,ONE_TIME
+CUST1129,Alexander Ganesh,9267545283,customer1129@gmail.com,Electronic City,560100,Bengaluru,OUT03,AGGREGATOR,2026-06-09,True,,LAPSED
+CUST1130,Meghana Kibe,9479751488,customer1130@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2024-12-06,True,,CRM_ONLY
+CUST1131,Vaishnavi Dubey,9203562142,customer1131@gmail.com,BTM Layout,560076,Bengaluru,OUT04,WEB,2025-08-16,True,,ONE_TIME
+CUST1132,Yuvraj Dugar,9394089474,customer1132@gmail.com,HSR Layout,560102,Bengaluru,OUT03,WEB,2025-11-14,True,,ONE_TIME
+CUST1133,Darpan Bhasin,9593297684,customer1133@gmail.com,Whitefield,560066,Bengaluru,OUT05,POS,2025-08-05,False,,ONE_TIME
+CUST1134,Hredhaan Dass,9344203633,customer1134@gmail.com,Marathahalli,560037,Bengaluru,OUT02,APP,2025-11-06,True,,CRM_ONLY
+CUST1135,Idika Sarna,9700993063,customer1135@gmail.com,Koramangala,560034,Bengaluru,OUT05,POS,2026-04-27,True,,OCCASIONAL
+CUST1136,Krishna Parmar,9001790903,customer1136@gmail.com,Electronic City,560100,Bengaluru,OUT04,AGGREGATOR,2026-04-21,True,,REGULAR
+CUST1137,Balveer Sundaram,9616469392,customer1137@gmail.com,Indiranagar,560038,Bengaluru,OUT02,POS,2026-04-08,True,,ONE_TIME
+CUST1138,Vrishti Gupta,9619793908,customer1138@gmail.com,Koramangala,560034,Bengaluru,OUT01,WEB,2025-12-31,True,,CRM_ONLY
+CUST1139,Ekiya Sidhu,9389937654,customer1139@gmail.com,BTM Layout,560076,Bengaluru,OUT01,AGGREGATOR,2025-06-10,False,,ONE_TIME
+CUST1140,Ekapad Wali,9080411503,customer1140@gmail.com,BTM Layout,560076,Bengaluru,OUT01,APP,2025-03-18,True,,OCCASIONAL
+CUST1141,Adya Peri,9092623728,customer1141@gmail.com,Indiranagar,560038,Bengaluru,OUT01,WEB,2025-10-13,False,,REGULAR
+CUST1142,Qasim Bahl,9102069202,customer1142@gmail.com,Indiranagar,560038,Bengaluru,OUT02,WEB,2026-02-06,True,,OCCASIONAL
+CUST1143,William Nagi,9937235130,customer1143@gmail.com,Koramangala,560034,Bengaluru,OUT04,AGGREGATOR,2026-04-18,True,,REGULAR
+CUST1144,Ranveer Viswanathan,9634980574,customer1144@gmail.com,Koramangala,560034,Bengaluru,OUT02,AGGREGATOR,2026-03-23,False,,ONE_TIME
+CUST1145,Barkha Naidu,9618218369,customer1145@gmail.com,HSR Layout,560102,Bengaluru,OUT01,POS,2025-09-12,False,,OCCASIONAL
+CUST1146,Indrajit Char,9438132680,customer1146@gmail.com,HSR Layout,560102,Bengaluru,OUT04,WEB,2025-12-01,False,,REGULAR
+CUST1147,Caleb Dayal,9132425665,customer1147@gmail.com,Whitefield,560066,Bengaluru,OUT02,APP,2025-04-04,False,,OCCASIONAL
+CUST1148,Saksham Chhabra,9300756880,customer1148@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2025-11-04,False,,ONE_TIME
+CUST1149,Azad Rama,9219032192,customer1149@gmail.com,BTM Layout,560076,Bengaluru,OUT04,WEB,2026-03-05,False,,ONE_TIME
+CUST1150,Chandran Peri,9351177332,customer1150@gmail.com,HSR Layout,560102,Bengaluru,OUT04,APP,2025-05-03,True,,ONE_TIME
+CUST1151,Agastya Joshi,9813504405,customer1151@gmail.com,Koramangala,560034,Bengaluru,OUT04,POS,2026-03-04,True,,REGULAR
+CUST1152,Upadhriti Bhat,9882701716,customer1152@gmail.com,Whitefield,560066,Bengaluru,OUT01,WEB,2025-08-09,True,,REGULAR
+CUST1153,Jyoti Bhardwaj,9597654752,customer1153@gmail.com,BTM Layout,560076,Bengaluru,OUT03,POS,2026-06-29,False,,CRM_ONLY
+CUST1154,Banjeet Bobal,9549163577,customer1154@gmail.com,BTM Layout,560076,Bengaluru,OUT02,AGGREGATOR,2026-07-07,True,,ONE_TIME
+CUST1155,Tarak Venkataraman,9096194153,customer1155@gmail.com,Electronic City,560100,Bengaluru,OUT01,POS,2025-02-05,True,,CRM_ONLY
+CUST1156,Lekha Gupta,9171056568,customer1156@gmail.com,HSR Layout,560102,Bengaluru,OUT02,APP,2025-04-14,True,,REGULAR
+CUST1157,Praneel Sagar,9224221751,customer1157@gmail.com,Marathahalli,560037,Bengaluru,OUT03,APP,2026-05-06,True,,ONE_TIME
+CUST1158,Tara Sane,9677169271,customer1158@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2026-08-09,False,,ONE_TIME
+CUST1159,Pranit Ratti,9396131875,customer1159@gmail.com,Marathahalli,560037,Bengaluru,OUT03,POS,2025-11-18,False,,LAPSED
+CUST1160,Saanvi Pandey,9216837284,customer1160@gmail.com,BTM Layout,560076,Bengaluru,OUT04,POS,2026-08-23,True,,OCCASIONAL
+CUST1161,Kamya Sachar,9100154867,customer1161@gmail.com,Bellandur,560103,Bengaluru,OUT03,AGGREGATOR,2026-05-18,True,,ONE_TIME
+CUST1162,Ekiya Khosla,9817517287,customer1162@gmail.com,Electronic City,560100,Bengaluru,OUT01,AGGREGATOR,2025-12-29,False,,ONE_TIME
+CUST1163,Keya Kumar,9158214535,customer1163@gmail.com,BTM Layout,560076,Bengaluru,OUT04,AGGREGATOR,2025-08-09,False,,OCCASIONAL
+CUST1164,Sara Ranganathan,9980231583,customer1164@gmail.com,Koramangala,560034,Bengaluru,OUT03,WEB,2024-11-30,False,,LAPSED
+CUST1165,Bhavani Babu,9309313775,customer1165@gmail.com,BTM Layout,560076,Bengaluru,OUT01,WEB,2025-11-27,False,,OCCASIONAL
+CUST1166,Abeer Mital,9118348092,customer1166@gmail.com,Marathahalli,560037,Bengaluru,OUT02,WEB,2026-10-20,False,,REGULAR
+CUST1167,Divya Bains,9216869549,customer1167@gmail.com,Indiranagar,560038,Bengaluru,OUT05,AGGREGATOR,2026-05-24,True,,LAPSED
+CUST1168,Yasti Dubey,9679765325,customer1168@gmail.com,HSR Layout,560102,Bengaluru,OUT02,WEB,2025-02-04,False,,OCCASIONAL
+CUST1169,Ishani Dugal,9913052228,customer1169@gmail.com,HSR Layout,560102,Bengaluru,OUT01,POS,2025-03-06,False,,OCCASIONAL
+CUST1170,Zaid Kaul,9854373479,customer1170@gmail.com,Electronic City,560100,Bengaluru,OUT04,WEB,2025-05-28,False,,ONE_TIME
+CUST1171,George Ratta,9477979931,customer1171@gmail.com,HSR Layout,560102,Bengaluru,OUT04,WEB,2026-01-02,False,,LAPSED
+CUST1172,Faras Nair,9923773849,customer1172@gmail.com,Whitefield,560066,Bengaluru,OUT01,APP,2026-06-08,False,,ONE_TIME
+CUST1173,Vinaya Chandran,9206038695,customer1173@gmail.com,BTM Layout,560076,Bengaluru,OUT02,AGGREGATOR,2026-01-20,True,,REGULAR
+CUST1174,Baljiwan Raj,9395381824,customer1174@gmail.com,Electronic City,560100,Bengaluru,OUT02,APP,2025-01-23,False,,ONE_TIME
+CUST1175,Gaurika Pall,9751118062,customer1175@gmail.com,HSR Layout,560102,Bengaluru,OUT02,APP,2026-08-07,False,,REGULAR
+CUST1176,Omaja Dara,9833370527,customer1176@gmail.com,HSR Layout,560102,Bengaluru,OUT01,POS,2026-07-31,True,,OCCASIONAL
+CUST1177,Advay Raja,9561989113,customer1177@gmail.com,Bellandur,560103,Bengaluru,OUT01,WEB,2025-01-06,False,,ONE_TIME
+CUST1178,Eiravati Zacharia,9139284972,customer1178@gmail.com,Bellandur,560103,Bengaluru,OUT01,POS,2025-12-30,False,,ONE_TIME
+CUST1179,Yadavi Kant,9198966437,customer1179@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2025-03-17,False,,ONE_TIME
+CUST1180,Sanaya Thaman,9454314196,customer1180@gmail.com,Koramangala,560034,Bengaluru,OUT03,APP,2025-02-01,False,,ONE_TIME
+CUST1181,Bimala Ramesh,9909366001,customer1181@gmail.com,Whitefield,560066,Bengaluru,OUT02,POS,2025-03-13,False,,OCCASIONAL
+CUST1182,Fitan Soni,9148146257,customer1182@gmail.com,HSR Layout,560102,Bengaluru,OUT04,POS,2026-01-04,False,,ONE_TIME
+CUST1183,Mohini Lala,9991163171,customer1183@gmail.com,Koramangala,560034,Bengaluru,OUT05,APP,2025-01-28,False,,CRM_ONLY
+CUST1184,Kalpit Deshmukh,9737938622,customer1184@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2025-11-01,True,,CRM_ONLY
+CUST1185,Vinaya Rana,9615603468,customer1185@gmail.com,HSR Layout,560102,Bengaluru,OUT03,APP,2026-03-01,True,,ONE_TIME
+CUST1186,Yatin Kibe,9245940090,customer1186@gmail.com,Whitefield,560066,Bengaluru,OUT04,AGGREGATOR,2025-01-19,True,,ONE_TIME
+CUST1187,Ekiya Chakraborty,9788100133,customer1187@gmail.com,HSR Layout,560102,Bengaluru,OUT05,APP,2025-02-16,True,,LAPSED
+CUST1188,Pallavi Pau,9947697524,customer1188@gmail.com,HSR Layout,560102,Bengaluru,OUT03,AGGREGATOR,2025-07-31,False,,OCCASIONAL
+CUST1189,Hemangini Bajwa,9129261995,customer1189@gmail.com,Indiranagar,560038,Bengaluru,OUT05,WEB,2026-05-22,False,,OCCASIONAL
+CUST1190,Inaya Sathe,9939857668,customer1190@gmail.com,Whitefield,560066,Bengaluru,OUT03,AGGREGATOR,2026-02-09,True,,OCCASIONAL
+CUST1191,Chaitanya Kaur,9386926928,customer1191@gmail.com,Bellandur,560103,Bengaluru,OUT02,POS,2025-04-18,True,,LAPSED
+CUST1192,Nachiket Chada,9526412438,customer1192@gmail.com,Electronic City,560100,Bengaluru,OUT01,WEB,2025-02-16,True,,ONE_TIME
+CUST1193,Xavier Divan,9062340762,customer1193@gmail.com,Bellandur,560103,Bengaluru,OUT03,AGGREGATOR,2026-07-31,True,,OCCASIONAL
+CUST1194,Akshay Oza,9324320160,customer1194@gmail.com,Indiranagar,560038,Bengaluru,OUT04,WEB,2026-03-30,True,,OCCASIONAL
+CUST1195,Dalaja Sengupta,9076325653,customer1195@gmail.com,HSR Layout,560102,Bengaluru,OUT05,WEB,2025-10-25,False,,REGULAR
+CUST1196,Shaurya Yogi,9531401241,customer1196@gmail.com,Koramangala,560034,Bengaluru,OUT01,AGGREGATOR,2025-04-27,True,,OCCASIONAL
+CUST1197,Vasudha Dhaliwal,9161022796,customer1197@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2026-03-31,False,,ONE_TIME
+CUST1198,Krisha Vyas,9094048279,customer1198@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2024-12-30,False,,ONE_TIME
+CUST1199,Darpan Mander,9609695453,customer1199@gmail.com,HSR Layout,560102,Bengaluru,OUT05,WEB,2025-04-19,True,,ONE_TIME
+CUST1200,Chatresh Shroff,9107319676,customer1200@gmail.com,Whitefield,560066,Bengaluru,OUT02,POS,2026-03-03,True,,LAPSED
+CUST1201,Ekalinga Rama,9010874395,customer1201@gmail.com,Bellandur,560103,Bengaluru,OUT03,AGGREGATOR,2026-03-07,True,,CRM_ONLY
+CUST1202,Hritik Bahl,9704533644,customer1202@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2025-06-22,False,,OCCASIONAL
+CUST1203,Vihaan Rai,9808336080,customer1203@gmail.com,Marathahalli,560037,Bengaluru,OUT02,WEB,2025-11-20,False,,REGULAR
+CUST1204,Diya Sundaram,9640795694,customer1204@gmail.com,Indiranagar,560038,Bengaluru,OUT05,WEB,2026-07-29,True,,LAPSED
+CUST1205,Quincy Issac,9533034031,customer1205@gmail.com,Whitefield,560066,Bengaluru,OUT04,AGGREGATOR,2025-11-15,True,,LAPSED
+CUST1206,Anthony Baral,9420325887,customer1206@gmail.com,Marathahalli,560037,Bengaluru,OUT03,WEB,2025-05-22,False,,OCCASIONAL
+CUST1207,Gauri Suri,9629789227,customer1207@gmail.com,Indiranagar,560038,Bengaluru,OUT03,POS,2025-09-01,False,,OCCASIONAL
+CUST1208,Andrew Palan,9562689252,customer1208@gmail.com,Electronic City,560100,Bengaluru,OUT04,WEB,2026-03-24,True,,REGULAR
+CUST1209,Chasmum Keer,9566510346,customer1209@gmail.com,Bellandur,560103,Bengaluru,OUT02,WEB,2026-10-28,True,,ONE_TIME
+CUST1210,David Kurian,9210851614,customer1210@gmail.com,Koramangala,560034,Bengaluru,OUT04,WEB,2026-08-07,False,,REGULAR
+CUST1211,Ati Kar,9851673458,customer1211@gmail.com,Whitefield,560066,Bengaluru,OUT01,APP,2025-03-16,True,,OCCASIONAL
+CUST1212,Laksh Chahal,9024391658,customer1212@gmail.com,Whitefield,560066,Bengaluru,OUT03,POS,2026-04-24,True,,OCCASIONAL
+CUST1213,Omisha Khosla,9728333733,customer1213@gmail.com,BTM Layout,560076,Bengaluru,OUT04,POS,2026-01-05,False,,ONE_TIME
+CUST1214,Devika Narayan,9905207516,customer1214@gmail.com,Marathahalli,560037,Bengaluru,OUT04,APP,2025-10-10,True,,ONE_TIME
+CUST1215,Samuel Devi,9095028149,customer1215@gmail.com,Whitefield,560066,Bengaluru,OUT01,APP,2026-01-10,True,,OCCASIONAL
+CUST1216,Lakshit More,9322213674,customer1216@gmail.com,Marathahalli,560037,Bengaluru,OUT05,POS,2026-03-26,True,,ONE_TIME
+CUST1217,Qushi Dhillon,9599371835,customer1217@gmail.com,Koramangala,560034,Bengaluru,OUT02,POS,2026-03-04,False,,ONE_TIME
+CUST1218,Eesha Bir,9424102315,customer1218@gmail.com,BTM Layout,560076,Bengaluru,OUT01,APP,2025-12-25,True,,ONE_TIME
+CUST1219,Qarin Nadkarni,9862317777,customer1219@gmail.com,HSR Layout,560102,Bengaluru,OUT02,APP,2026-07-10,True,,REGULAR
+CUST1220,Ayushman Nagar,9621149282,customer1220@gmail.com,HSR Layout,560102,Bengaluru,OUT02,WEB,2026-08-08,False,,OCCASIONAL
+CUST1221,Nisha Mitter,9406644908,customer1221@gmail.com,Whitefield,560066,Bengaluru,OUT04,WEB,2025-10-06,False,,OCCASIONAL
+CUST1222,Max Guha,9271620997,customer1222@gmail.com,Electronic City,560100,Bengaluru,OUT04,APP,2025-02-12,True,,ONE_TIME
+CUST1223,Atharv Loke,9029705497,customer1223@gmail.com,Koramangala,560034,Bengaluru,OUT01,AGGREGATOR,2026-01-27,True,,REGULAR
+CUST1224,Vincent Kashyap,9961034848,customer1224@gmail.com,Bellandur,560103,Bengaluru,OUT01,AGGREGATOR,2026-03-26,False,,OCCASIONAL
+CUST1225,Fariq Sood,9321768903,customer1225@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2025-03-03,True,,ONE_TIME
+CUST1226,Kashvi Gour,9741591309,customer1226@gmail.com,BTM Layout,560076,Bengaluru,OUT04,AGGREGATOR,2026-07-19,False,,LAPSED
+CUST1227,Urvi Devan,9797122159,customer1227@gmail.com,Whitefield,560066,Bengaluru,OUT01,APP,2025-03-24,True,,ONE_TIME
+CUST1228,Bachittar Rege,9005906958,customer1228@gmail.com,Koramangala,560034,Bengaluru,OUT01,AGGREGATOR,2026-05-19,True,,LAPSED
+CUST1229,Anamika Sachar,9846795356,customer1229@gmail.com,Electronic City,560100,Bengaluru,OUT03,APP,2025-05-04,False,,OCCASIONAL
+CUST1230,Samarth Bhatti,9781119972,customer1230@gmail.com,Bellandur,560103,Bengaluru,OUT02,APP,2025-04-02,True,,ONE_TIME
+CUST1231,Vrishti Nair,9321333856,customer1231@gmail.com,HSR Layout,560102,Bengaluru,OUT02,POS,2026-07-29,True,,ONE_TIME
+CUST1232,Prisha Ravel,9223883845,customer1232@gmail.com,BTM Layout,560076,Bengaluru,OUT01,WEB,2026-05-27,False,,LAPSED
+CUST1233,Dhriti Ramesh,9018635368,customer1233@gmail.com,HSR Layout,560102,Bengaluru,OUT04,AGGREGATOR,2026-02-01,False,,ONE_TIME
+CUST1234,Ikbal Seth,9693629532,customer1234@gmail.com,Whitefield,560066,Bengaluru,OUT04,AGGREGATOR,2025-10-15,False,,ONE_TIME
+CUST1235,Yatan Venkataraman,9319500351,customer1235@gmail.com,Whitefield,560066,Bengaluru,OUT01,WEB,2025-12-11,True,,LOYAL
+CUST1236,Lila Varty,9120997213,customer1236@gmail.com,Marathahalli,560037,Bengaluru,OUT02,AGGREGATOR,2026-05-19,True,,ONE_TIME
+CUST1237,Ranveer Manne,9471487690,customer1237@gmail.com,Marathahalli,560037,Bengaluru,OUT01,WEB,2025-10-03,False,,LAPSED
+CUST1238,Bhavika Shenoy,9606317258,customer1238@gmail.com,Koramangala,560034,Bengaluru,OUT03,APP,2025-03-26,True,,LAPSED
+CUST1239,Chatura Varughese,9061191075,customer1239@gmail.com,Indiranagar,560038,Bengaluru,OUT03,APP,2026-08-24,False,,ONE_TIME
+CUST1240,Siya Chana,9559207135,customer1240@gmail.com,Koramangala,560034,Bengaluru,OUT04,WEB,2026-04-19,False,,ONE_TIME
+CUST1241,Pranit Deshmukh,9786035594,customer1241@gmail.com,Bellandur,560103,Bengaluru,OUT02,WEB,2025-09-01,False,,REGULAR
+CUST1242,Shravya Bakshi,9796287714,customer1242@gmail.com,Whitefield,560066,Bengaluru,OUT02,WEB,2025-04-04,True,,ONE_TIME
+CUST1243,Suhani Chana,9119811060,customer1243@gmail.com,Whitefield,560066,Bengaluru,OUT05,WEB,2025-05-24,True,,ONE_TIME
+CUST1244,Jatin Chand,9717995880,customer1244@gmail.com,Bellandur,560103,Bengaluru,OUT02,AGGREGATOR,2025-02-17,False,,REGULAR
+CUST1245,Janani Chada,9556517024,customer1245@gmail.com,Marathahalli,560037,Bengaluru,OUT01,APP,2025-12-01,True,,OCCASIONAL
+CUST1246,Yasti Dutta,9031135103,customer1246@gmail.com,Koramangala,560034,Bengaluru,OUT03,APP,2025-08-22,False,,ONE_TIME
+CUST1247,Caleb Garde,9252795148,customer1247@gmail.com,Whitefield,560066,Bengaluru,OUT05,POS,2026-08-30,True,,LAPSED
+CUST1248,Nicholas Dhillon,9454879815,customer1248@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2025-04-04,True,,OCCASIONAL
+CUST1249,Oni Morar,9249031658,customer1249@gmail.com,Marathahalli,560037,Bengaluru,OUT02,AGGREGATOR,2025-07-04,False,,ONE_TIME
+CUST1250,Bhavya Golla,9143700151,customer1250@gmail.com,HSR Layout,560102,Bengaluru,OUT05,APP,2025-02-20,True,,LOYAL
+CUST1251,Samaksh Aggarwal,9687284685,customer1251@gmail.com,BTM Layout,560076,Bengaluru,OUT01,AGGREGATOR,2026-02-08,False,,ONE_TIME
+CUST1252,Advik Shanker,9400778169,customer1252@gmail.com,Indiranagar,560038,Bengaluru,OUT03,APP,2025-11-13,True,,OCCASIONAL
+CUST1253,Abdul Tak,9644445194,customer1253@gmail.com,HSR Layout,560102,Bengaluru,OUT05,WEB,2025-05-15,False,,OCCASIONAL
+CUST1254,Sudiksha Rout,9616981339,customer1254@gmail.com,Marathahalli,560037,Bengaluru,OUT05,AGGREGATOR,2025-10-05,True,,OCCASIONAL
+CUST1255,Yash Mall,9638143559,customer1255@gmail.com,BTM Layout,560076,Bengaluru,OUT03,APP,2026-02-06,False,,ONE_TIME
+CUST1256,Chandran Goyal,9660421802,customer1256@gmail.com,Bellandur,560103,Bengaluru,OUT02,AGGREGATOR,2025-03-13,False,,ONE_TIME
+CUST1257,Balhaar Dhillon,9590464555,customer1257@gmail.com,Electronic City,560100,Bengaluru,OUT04,WEB,2026-07-20,False,,LOYAL
+CUST1258,Garima Chahal,9682291653,customer1258@gmail.com,Marathahalli,560037,Bengaluru,OUT04,APP,2025-01-03,False,,ONE_TIME
+CUST1259,Pranav Edwin,9856275592,customer1259@gmail.com,Koramangala,560034,Bengaluru,OUT03,WEB,2026-03-15,False,,ONE_TIME
+CUST1260,Tamanna Parsa,9066530918,customer1260@gmail.com,Koramangala,560034,Bengaluru,OUT02,AGGREGATOR,2026-09-13,True,,ONE_TIME
+CUST1261,Chandani Naidu,9904590528,customer1261@gmail.com,BTM Layout,560076,Bengaluru,OUT05,POS,2025-08-14,True,,LAPSED
+CUST1262,Ekansh Sane,9085160465,customer1262@gmail.com,HSR Layout,560102,Bengaluru,OUT05,AGGREGATOR,2026-07-13,False,,REGULAR
+CUST1263,Brinda Sinha,9871392197,customer1263@gmail.com,Koramangala,560034,Bengaluru,OUT01,POS,2025-03-04,True,,ONE_TIME
+CUST1264,Forum Vyas,9033618732,customer1264@gmail.com,BTM Layout,560076,Bengaluru,OUT04,WEB,2025-09-15,True,,ONE_TIME
+CUST1265,Shaurya Bhardwaj,9571458945,customer1265@gmail.com,Bellandur,560103,Bengaluru,OUT01,POS,2025-02-14,False,,OCCASIONAL
+CUST1266,Veda Mani,9188062360,customer1266@gmail.com,Electronic City,560100,Bengaluru,OUT03,WEB,2025-09-24,False,,REGULAR
+CUST1267,Aashi Vora,9150469598,customer1267@gmail.com,BTM Layout,560076,Bengaluru,OUT02,WEB,2026-01-06,True,,OCCASIONAL
+CUST1268,Kai Taneja,9371335819,customer1268@gmail.com,Whitefield,560066,Bengaluru,OUT02,APP,2025-11-28,True,,OCCASIONAL
+CUST1269,Waida Gole,9632664044,customer1269@gmail.com,Marathahalli,560037,Bengaluru,OUT03,WEB,2026-08-10,False,,LAPSED
+CUST1270,Bina Hari,9324188534,customer1270@gmail.com,Indiranagar,560038,Bengaluru,OUT02,WEB,2024-12-01,False,,OCCASIONAL
+CUST1271,Udyati Dalal,9721880736,customer1271@gmail.com,Indiranagar,560038,Bengaluru,OUT01,AGGREGATOR,2026-04-30,True,,REGULAR
+CUST1272,Oeshi Sachdev,9966417552,customer1272@gmail.com,BTM Layout,560076,Bengaluru,OUT05,WEB,2024-12-31,False,,ONE_TIME
+CUST1273,Simon Apte,9515363734,customer1273@gmail.com,BTM Layout,560076,Bengaluru,OUT04,WEB,2026-02-21,True,,LAPSED
+CUST1274,Aachal Bir,9409563524,customer1274@gmail.com,Electronic City,560100,Bengaluru,OUT04,APP,2025-07-03,False,,LAPSED
+CUST1275,Abeer Comar,9631457717,customer1275@gmail.com,Bellandur,560103,Bengaluru,OUT01,WEB,2026-03-25,False,,ONE_TIME
+CUST1276,Meghana Balakrishnan,9794286025,customer1276@gmail.com,Koramangala,560034,Bengaluru,OUT02,APP,2026-07-05,True,,OCCASIONAL
+CUST1277,Ganga Nigam,9548028561,customer1277@gmail.com,Koramangala,560034,Bengaluru,OUT05,AGGREGATOR,2026-09-06,True,,OCCASIONAL
+CUST1278,Urvi Banik,9853151251,customer1278@gmail.com,Indiranagar,560038,Bengaluru,OUT03,APP,2026-02-24,True,,OCCASIONAL
+CUST1279,Nachiket Sharma,9433697485,customer1279@gmail.com,Indiranagar,560038,Bengaluru,OUT05,POS,2026-08-16,False,,LOYAL
+CUST1280,Turvi Sachdev,9442847431,customer1280@gmail.com,Marathahalli,560037,Bengaluru,OUT05,POS,2026-09-10,False,,REGULAR
+CUST1281,Chandani Mutti,9281623729,customer1281@gmail.com,Koramangala,560034,Bengaluru,OUT05,POS,2025-12-23,True,,LOYAL
+CUST1282,Sathvik Narula,9155455297,customer1282@gmail.com,Whitefield,560066,Bengaluru,OUT01,POS,2026-06-12,False,,LAPSED
+CUST1283,Dominic Dixit,9622637556,customer1283@gmail.com,Bellandur,560103,Bengaluru,OUT05,WEB,2025-06-14,False,,ONE_TIME
+CUST1284,Harinakshi Prashad,9193746571,customer1284@gmail.com,Indiranagar,560038,Bengaluru,OUT05,POS,2026-02-11,True,,LAPSED
+CUST1285,Lopa Grover,9145768888,customer1285@gmail.com,Electronic City,560100,Bengaluru,OUT05,APP,2026-01-20,False,,OCCASIONAL
+CUST1286,Divya Balay,9849759230,customer1286@gmail.com,Electronic City,560100,Bengaluru,OUT02,AGGREGATOR,2025-06-08,False,,ONE_TIME
+CUST1287,Watika Khanna,9719911205,customer1287@gmail.com,BTM Layout,560076,Bengaluru,OUT04,POS,2025-08-17,True,,CRM_ONLY
+CUST1288,Tarak Vohra,9569809308,customer1288@gmail.com,Whitefield,560066,Bengaluru,OUT01,AGGREGATOR,2025-06-29,False,,REGULAR
+CUST1289,Kavya Barad,9531895270,customer1289@gmail.com,BTM Layout,560076,Bengaluru,OUT05,POS,2026-05-28,False,,CRM_ONLY
+CUST1290,Sachi Toor,9908313715,customer1290@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2024-12-17,True,,OCCASIONAL
+CUST1291,Xiti Dube,9893631700,customer1291@gmail.com,BTM Layout,560076,Bengaluru,OUT05,POS,2025-04-12,True,,OCCASIONAL
+CUST1292,Dayita Narang,9038272036,customer1292@gmail.com,Bellandur,560103,Bengaluru,OUT02,AGGREGATOR,2025-03-10,False,,REGULAR
+CUST1293,Zaitra Deo,9142374237,customer1293@gmail.com,Koramangala,560034,Bengaluru,OUT01,WEB,2025-04-22,False,,OCCASIONAL
+CUST1294,Tripti Ram,9998439426,customer1294@gmail.com,Marathahalli,560037,Bengaluru,OUT04,APP,2026-04-13,False,,LOYAL
+CUST1295,Aayush Mukhopadhyay,9537132966,customer1295@gmail.com,HSR Layout,560102,Bengaluru,OUT04,AGGREGATOR,2026-09-13,True,,OCCASIONAL
+CUST1296,Gauri Sibal,9485473092,customer1296@gmail.com,Indiranagar,560038,Bengaluru,OUT04,WEB,2026-08-14,False,,ONE_TIME
+CUST1297,Devika Bajaj,9074019496,customer1297@gmail.com,HSR Layout,560102,Bengaluru,OUT03,WEB,2026-01-08,False,,REGULAR
+CUST1298,Shaurya Nagi,9803115042,customer1298@gmail.com,Electronic City,560100,Bengaluru,OUT02,AGGREGATOR,2025-04-19,False,,ONE_TIME
+CUST1299,Aradhana Walia,9218822217,customer1299@gmail.com,HSR Layout,560102,Bengaluru,OUT05,WEB,2025-07-11,True,,OCCASIONAL
+CUST1300,Jacob Mahajan,9955042798,customer1300@gmail.com,Koramangala,560034,Bengaluru,OUT05,APP,2025-03-14,True,,ONE_TIME
+CUST1301,Ishwar Aurora,9572642391,customer1301@gmail.com,HSR Layout,560102,Bengaluru,OUT03,AGGREGATOR,2026-10-01,True,,ONE_TIME
+CUST1302,Samuel Palla,9812164551,customer1302@gmail.com,Indiranagar,560038,Bengaluru,OUT04,WEB,2025-12-19,True,,ONE_TIME
+CUST1303,Lohit Mander,9295795246,customer1303@gmail.com,BTM Layout,560076,Bengaluru,OUT05,APP,2026-01-05,True,,REGULAR
+CUST1304,Ekavir Mukhopadhyay,9224022009,customer1304@gmail.com,BTM Layout,560076,Bengaluru,OUT02,AGGREGATOR,2026-02-02,True,,ONE_TIME
+CUST1305,Sachi Bedi,9111210261,customer1305@gmail.com,HSR Layout,560102,Bengaluru,OUT01,POS,2025-03-01,False,,LOYAL
+CUST1306,Chandresh Cherian,9412207457,customer1306@gmail.com,Indiranagar,560038,Bengaluru,OUT05,APP,2025-08-25,True,,ONE_TIME
+CUST1307,Pooja Ramanathan,9292506739,customer1307@gmail.com,Whitefield,560066,Bengaluru,OUT02,WEB,2025-04-04,False,,ONE_TIME
+CUST1308,Ishani Muni,9075132941,customer1308@gmail.com,BTM Layout,560076,Bengaluru,OUT01,AGGREGATOR,2025-07-20,False,,OCCASIONAL
+CUST1309,Farhan Shroff,9710866105,customer1309@gmail.com,Koramangala,560034,Bengaluru,OUT01,APP,2026-01-01,False,,REGULAR
+CUST1310,Upadhriti Chatterjee,9346241361,customer1310@gmail.com,Whitefield,560066,Bengaluru,OUT01,POS,2025-10-14,False,,ONE_TIME
+CUST1311,Upma Kata,9728415195,customer1311@gmail.com,Koramangala,560034,Bengaluru,OUT03,AGGREGATOR,2026-09-24,False,,OCCASIONAL
+CUST1312,Aarna Patla,9600237904,customer1312@gmail.com,Bellandur,560103,Bengaluru,OUT01,APP,2025-08-31,True,,ONE_TIME
+CUST1313,Ekta Setty,9610285740,customer1313@gmail.com,Marathahalli,560037,Bengaluru,OUT04,APP,2025-11-06,True,,ONE_TIME
+CUST1314,Vaishnavi Chowdhury,9182872414,customer1314@gmail.com,Whitefield,560066,Bengaluru,OUT05,POS,2025-08-03,False,,OCCASIONAL
+CUST1315,Onkar Mandal,9843491238,customer1315@gmail.com,Whitefield,560066,Bengaluru,OUT02,WEB,2026-05-21,True,,OCCASIONAL
+CUST1316,Yashoda Chauhan,9031192099,customer1316@gmail.com,Koramangala,560034,Bengaluru,OUT05,WEB,2025-09-09,False,,REGULAR
+CUST1317,Eshana Bobal,9748830646,customer1317@gmail.com,BTM Layout,560076,Bengaluru,OUT01,APP,2026-06-07,True,,LAPSED
+CUST1318,Nandini Sachdev,9404870919,customer1318@gmail.com,BTM Layout,560076,Bengaluru,OUT05,WEB,2025-05-16,True,,OCCASIONAL
+CUST1319,Nathan Subramaniam,9311639581,customer1319@gmail.com,Marathahalli,560037,Bengaluru,OUT05,AGGREGATOR,2025-08-25,False,,ONE_TIME
+CUST1320,Sathvik Sankar,9788257954,customer1320@gmail.com,HSR Layout,560102,Bengaluru,OUT04,AGGREGATOR,2026-06-02,True,,REGULAR
+CUST1321,Hema Keer,9952407469,customer1321@gmail.com,Indiranagar,560038,Bengaluru,OUT05,POS,2025-03-31,False,,CRM_ONLY
+CUST1322,Vidhi Contractor,9281404779,customer1322@gmail.com,HSR Layout,560102,Bengaluru,OUT04,APP,2026-01-18,True,,ONE_TIME
+CUST1323,Eshana Chatterjee,9792244951,customer1323@gmail.com,Marathahalli,560037,Bengaluru,OUT03,WEB,2026-06-28,False,,ONE_TIME
+CUST1324,Darika Ravi,9170017491,customer1324@gmail.com,Koramangala,560034,Bengaluru,OUT03,WEB,2025-01-17,True,,LAPSED
+CUST1325,Ladli Narang,9870053779,customer1325@gmail.com,Bellandur,560103,Bengaluru,OUT02,POS,2025-11-11,True,,REGULAR
+CUST1326,Gautam Kalla,9057502405,customer1326@gmail.com,Indiranagar,560038,Bengaluru,OUT04,APP,2026-06-24,True,,OCCASIONAL
+CUST1327,Manan Dixit,9149755777,customer1327@gmail.com,Koramangala,560034,Bengaluru,OUT04,POS,2025-10-13,False,,OCCASIONAL
+CUST1328,Madhavi Sekhon,9399985422,customer1328@gmail.com,Koramangala,560034,Bengaluru,OUT01,WEB,2025-04-15,True,,LAPSED
+CUST1329,Chandani Modi,9210890083,customer1329@gmail.com,BTM Layout,560076,Bengaluru,OUT03,WEB,2026-09-03,True,,OCCASIONAL
+CUST1330,Hemangini Chakraborty,9793912803,customer1330@gmail.com,BTM Layout,560076,Bengaluru,OUT02,WEB,2026-01-11,False,,OCCASIONAL
+CUST1331,Joshua Menon,9443552824,customer1331@gmail.com,Bellandur,560103,Bengaluru,OUT02,POS,2025-01-12,True,,ONE_TIME
+CUST1332,Aadi Parmer,9018787505,customer1332@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2025-02-14,False,,ONE_TIME
+CUST1333,Azaan Keer,9918155023,customer1333@gmail.com,Whitefield,560066,Bengaluru,OUT04,APP,2025-09-28,False,,ONE_TIME
+CUST1334,Eesha Raja,9613929021,customer1334@gmail.com,Indiranagar,560038,Bengaluru,OUT05,APP,2025-09-10,False,,ONE_TIME
+CUST1335,Siddharth Ghose,9114016352,customer1335@gmail.com,Marathahalli,560037,Bengaluru,OUT01,POS,2025-10-28,True,,OCCASIONAL
+CUST1336,Leena Parsa,9410400554,customer1336@gmail.com,Koramangala,560034,Bengaluru,OUT01,APP,2026-07-10,True,,CRM_ONLY
+CUST1337,Bhavya Dass,9917943162,customer1337@gmail.com,BTM Layout,560076,Bengaluru,OUT01,AGGREGATOR,2025-03-03,False,,ONE_TIME
+CUST1338,Amol Dhawan,9439779230,customer1338@gmail.com,Electronic City,560100,Bengaluru,OUT02,APP,2026-04-18,False,,ONE_TIME
+CUST1339,Rajeshri Deshpande,9426391023,customer1339@gmail.com,HSR Layout,560102,Bengaluru,OUT03,AGGREGATOR,2025-01-28,True,,ONE_TIME
+CUST1340,Tamanna Sandal,9239095131,customer1340@gmail.com,Whitefield,560066,Bengaluru,OUT04,APP,2026-02-09,False,,OCCASIONAL
+CUST1341,Yashodhara Samra,9403489979,customer1341@gmail.com,Whitefield,560066,Bengaluru,OUT03,POS,2025-12-21,False,,CRM_ONLY
+CUST1342,Leena Pant,9845587240,customer1342@gmail.com,Whitefield,560066,Bengaluru,OUT05,POS,2025-05-07,True,,OCCASIONAL
+CUST1343,Abhimanyu Tara,9309155431,customer1343@gmail.com,HSR Layout,560102,Bengaluru,OUT03,WEB,2026-07-15,True,,OCCASIONAL
+CUST1344,Yachana Luthra,9334731107,customer1344@gmail.com,Marathahalli,560037,Bengaluru,OUT03,WEB,2025-09-13,True,,ONE_TIME
+CUST1345,Bahadurjit Barad,9351962287,customer1345@gmail.com,Indiranagar,560038,Bengaluru,OUT05,AGGREGATOR,2026-01-01,True,,OCCASIONAL
+CUST1346,Isaiah Subramaniam,9501284335,customer1346@gmail.com,Electronic City,560100,Bengaluru,OUT05,APP,2026-10-04,True,,CRM_ONLY
+CUST1347,Lucky Vyas,9528594808,customer1347@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2026-10-19,True,,OCCASIONAL
+CUST1348,Udyati Varughese,9183628181,customer1348@gmail.com,Marathahalli,560037,Bengaluru,OUT01,WEB,2025-01-23,False,,LAPSED
+CUST1349,Yatan Sodhi,9094178392,customer1349@gmail.com,Koramangala,560034,Bengaluru,OUT02,POS,2026-02-14,False,,ONE_TIME
+CUST1350,Devika Bera,9556908002,customer1350@gmail.com,Bellandur,560103,Bengaluru,OUT01,APP,2026-08-24,True,,OCCASIONAL
+CUST1351,Upasna Setty,9740875078,customer1351@gmail.com,Marathahalli,560037,Bengaluru,OUT02,WEB,2025-11-23,True,,ONE_TIME
+CUST1352,Garima Sama,9725294589,customer1352@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2025-08-04,False,,ONE_TIME
+CUST1353,Bimala Ganesh,9331141584,customer1353@gmail.com,Koramangala,560034,Bengaluru,OUT04,APP,2024-12-24,False,,REGULAR
+CUST1354,Abha Bhat,9502144557,customer1354@gmail.com,Bellandur,560103,Bengaluru,OUT02,APP,2026-02-13,True,,CRM_ONLY
+CUST1355,Charan Manne,9685924113,customer1355@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2026-06-19,False,,OCCASIONAL
+CUST1356,Bhavini Sundaram,9519120757,customer1356@gmail.com,Bellandur,560103,Bengaluru,OUT05,POS,2025-01-26,True,,CRM_ONLY
+CUST1357,Arunima Krishnan,9128172319,customer1357@gmail.com,Indiranagar,560038,Bengaluru,OUT04,POS,2025-03-02,False,,OCCASIONAL
+CUST1358,Anvi Kurian,9675826086,customer1358@gmail.com,BTM Layout,560076,Bengaluru,OUT01,AGGREGATOR,2024-12-09,True,,OCCASIONAL
+CUST1359,Owen Dora,9289378137,customer1359@gmail.com,Marathahalli,560037,Bengaluru,OUT03,APP,2026-03-06,False,,OCCASIONAL
+CUST1360,Parth Lal,9040109852,customer1360@gmail.com,Whitefield,560066,Bengaluru,OUT03,APP,2026-05-31,True,,CRM_ONLY
+CUST1361,Vedhika Golla,9685285209,customer1361@gmail.com,Marathahalli,560037,Bengaluru,OUT05,POS,2026-06-12,True,,ONE_TIME
+CUST1362,Hemal Chad,9321304385,customer1362@gmail.com,Marathahalli,560037,Bengaluru,OUT03,AGGREGATOR,2026-10-08,True,,OCCASIONAL
+CUST1363,Warhi Sachar,9286330001,customer1363@gmail.com,Electronic City,560100,Bengaluru,OUT04,AGGREGATOR,2026-05-23,False,,LAPSED
+CUST1364,Ria Ganesh,9715878145,customer1364@gmail.com,BTM Layout,560076,Bengaluru,OUT01,APP,2025-04-26,True,,OCCASIONAL
+CUST1365,Chatura Lalla,9993023553,customer1365@gmail.com,Electronic City,560100,Bengaluru,OUT02,AGGREGATOR,2026-05-12,True,,LAPSED
+CUST1366,Charles Ganesh,9784231747,customer1366@gmail.com,BTM Layout,560076,Bengaluru,OUT03,AGGREGATOR,2025-10-20,False,,CRM_ONLY
+CUST1367,Charvi Soni,9400140513,customer1367@gmail.com,Electronic City,560100,Bengaluru,OUT04,APP,2026-05-06,False,,CRM_ONLY
+CUST1368,Ladli Ramakrishnan,9600395782,customer1368@gmail.com,Indiranagar,560038,Bengaluru,OUT03,WEB,2025-10-28,False,,ONE_TIME
+CUST1369,Radhika Arora,9631127641,customer1369@gmail.com,Bellandur,560103,Bengaluru,OUT02,WEB,2025-06-20,True,,CRM_ONLY
+CUST1370,Lavanya Mutti,9441486198,customer1370@gmail.com,HSR Layout,560102,Bengaluru,OUT03,APP,2026-10-04,False,,REGULAR
+CUST1371,Gunbir Wali,9463184540,customer1371@gmail.com,Koramangala,560034,Bengaluru,OUT03,AGGREGATOR,2026-02-19,True,,OCCASIONAL
+CUST1372,Anjali Nayak,9167723058,customer1372@gmail.com,Whitefield,560066,Bengaluru,OUT04,APP,2025-06-07,False,,REGULAR
+CUST1373,Aadhya Raman,9793842016,customer1373@gmail.com,BTM Layout,560076,Bengaluru,OUT04,AGGREGATOR,2025-10-18,True,,OCCASIONAL
+CUST1374,Robert Venkatesh,9758432407,customer1374@gmail.com,Koramangala,560034,Bengaluru,OUT02,WEB,2025-07-24,True,,OCCASIONAL
+CUST1375,Dhriti Anne,9848717171,customer1375@gmail.com,Whitefield,560066,Bengaluru,OUT04,POS,2026-03-15,True,,OCCASIONAL
+CUST1376,Advik Sabharwal,9788646911,customer1376@gmail.com,Electronic City,560100,Bengaluru,OUT02,WEB,2025-02-06,True,,OCCASIONAL
+CUST1377,Sanaya Panchal,9284501145,customer1377@gmail.com,HSR Layout,560102,Bengaluru,OUT05,APP,2025-05-02,True,,ONE_TIME
+CUST1378,Zayan Hans,9014955092,customer1378@gmail.com,Marathahalli,560037,Bengaluru,OUT03,AGGREGATOR,2024-12-23,True,,ONE_TIME
+CUST1379,Dakshesh Kalla,9058487980,customer1379@gmail.com,HSR Layout,560102,Bengaluru,OUT04,POS,2026-09-26,False,,OCCASIONAL
+CUST1380,Jagdish Chadha,9692118193,customer1380@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2026-07-22,True,,OCCASIONAL
+CUST1381,Keya Goyal,9574255903,customer1381@gmail.com,BTM Layout,560076,Bengaluru,OUT03,POS,2026-08-19,True,,OCCASIONAL
+CUST1382,Zehaan Menon,9866936261,customer1382@gmail.com,Whitefield,560066,Bengaluru,OUT04,APP,2025-10-22,True,,ONE_TIME
+CUST1383,Sudiksha Malhotra,9158262780,customer1383@gmail.com,Marathahalli,560037,Bengaluru,OUT04,AGGREGATOR,2026-05-22,False,,LOYAL
+CUST1384,Aarini Edwin,9684163246,customer1384@gmail.com,BTM Layout,560076,Bengaluru,OUT01,AGGREGATOR,2026-05-30,True,,ONE_TIME
+CUST1385,David Raja,9553079780,customer1385@gmail.com,Koramangala,560034,Bengaluru,OUT05,POS,2025-08-29,True,,ONE_TIME
+CUST1386,Aarna Lanka,9581010382,customer1386@gmail.com,HSR Layout,560102,Bengaluru,OUT05,POS,2025-04-03,False,,ONE_TIME
+CUST1387,Vyanjana Iyer,9250283120,customer1387@gmail.com,Whitefield,560066,Bengaluru,OUT02,WEB,2026-01-31,True,,LAPSED
+CUST1388,Vyanjana Chopra,9089839182,customer1388@gmail.com,BTM Layout,560076,Bengaluru,OUT03,WEB,2025-03-10,True,,CRM_ONLY
+CUST1389,Tejas Cherian,9245556217,customer1389@gmail.com,HSR Layout,560102,Bengaluru,OUT02,WEB,2026-08-30,True,,REGULAR
+CUST1390,Harshil Banerjee,9314053756,customer1390@gmail.com,Indiranagar,560038,Bengaluru,OUT02,WEB,2025-01-20,False,,ONE_TIME
+CUST1391,Sanaya Bahl,9080773966,customer1391@gmail.com,Koramangala,560034,Bengaluru,OUT01,APP,2026-08-19,True,,LAPSED
+CUST1392,Aadi Barad,9940452001,customer1392@gmail.com,Electronic City,560100,Bengaluru,OUT01,APP,2026-03-10,False,,OCCASIONAL
+CUST1393,Max Narayan,9390130242,customer1393@gmail.com,Marathahalli,560037,Bengaluru,OUT02,AGGREGATOR,2026-08-25,False,,OCCASIONAL
+CUST1394,Yutika Swaminathan,9418633810,customer1394@gmail.com,Marathahalli,560037,Bengaluru,OUT01,AGGREGATOR,2025-10-30,True,,LAPSED
+CUST1395,Ekaraj Zachariah,9051752821,customer1395@gmail.com,Indiranagar,560038,Bengaluru,OUT01,WEB,2025-05-07,True,,ONE_TIME
+CUST1396,Vasatika Dara,9833271512,customer1396@gmail.com,Koramangala,560034,Bengaluru,OUT05,AGGREGATOR,2026-01-01,False,,ONE_TIME
+CUST1397,Gauri Mitter,9941493781,customer1397@gmail.com,Indiranagar,560038,Bengaluru,OUT05,APP,2025-09-06,False,,OCCASIONAL
+CUST1398,Jasmit Warrior,9667511907,customer1398@gmail.com,Bellandur,560103,Bengaluru,OUT04,POS,2026-07-20,False,,REGULAR
+CUST1399,Faris Sharaf,9435987594,customer1399@gmail.com,Indiranagar,560038,Bengaluru,OUT03,POS,2026-05-16,True,,ONE_TIME
+CUST1400,Samaksh Goda,9376928357,customer1400@gmail.com,HSR Layout,560102,Bengaluru,OUT05,APP,2025-12-23,False,,OCCASIONAL
+CUST1401,Rayaan Mistry,9674417246,customer1401@gmail.com,Whitefield,560066,Bengaluru,OUT03,WEB,2026-04-01,True,,ONE_TIME
+CUST1402,Jagrati Sur,9863373518,customer1402@gmail.com,Koramangala,560034,Bengaluru,OUT01,APP,2025-01-28,False,,LAPSED
+CUST1403,Ranveer Dey,9766182145,customer1403@gmail.com,Electronic City,560100,Bengaluru,OUT02,POS,2024-12-24,True,,LAPSED
+CUST1404,William Suresh,9811905100,customer1404@gmail.com,Marathahalli,560037,Bengaluru,OUT04,APP,2025-08-29,False,,CRM_ONLY
+CUST1405,Xalak Walla,9040988054,customer1405@gmail.com,Whitefield,560066,Bengaluru,OUT01,AGGREGATOR,2026-10-06,False,,ONE_TIME
+CUST1406,Amol Bansal,9602070232,customer1406@gmail.com,Whitefield,560066,Bengaluru,OUT02,APP,2025-07-25,False,,OCCASIONAL
+CUST1407,Brijesh Ravi,9809286405,customer1407@gmail.com,Bellandur,560103,Bengaluru,OUT04,POS,2025-02-20,False,,LAPSED
+CUST1408,Manthan Kaul,9349780983,customer1408@gmail.com,HSR Layout,560102,Bengaluru,OUT05,WEB,2026-09-08,True,,ONE_TIME
+CUST1409,Lohit Suresh,9034144412,customer1409@gmail.com,Indiranagar,560038,Bengaluru,OUT02,APP,2026-03-02,False,,REGULAR
+CUST1410,Chakradev Kibe,9167279297,customer1410@gmail.com,Marathahalli,560037,Bengaluru,OUT03,WEB,2026-04-04,False,,OCCASIONAL
+CUST1411,Akshay Gera,9174463398,customer1411@gmail.com,Koramangala,560034,Bengaluru,OUT04,APP,2026-02-15,False,,OCCASIONAL
+CUST1412,Gunbir Shan,9619888481,customer1412@gmail.com,Bellandur,560103,Bengaluru,OUT01,POS,2026-01-31,False,,LAPSED
+CUST1413,Hitesh Comar,9651601542,customer1413@gmail.com,Electronic City,560100,Bengaluru,OUT01,AGGREGATOR,2025-11-13,True,,LAPSED
+CUST1414,Dev Jain,9237753259,customer1414@gmail.com,Whitefield,560066,Bengaluru,OUT03,WEB,2025-09-24,False,,OCCASIONAL
+CUST1415,Ekta Dara,9737452414,customer1415@gmail.com,Electronic City,560100,Bengaluru,OUT01,POS,2026-10-14,True,,OCCASIONAL
+CUST1416,Ekanta Kala,9528637207,customer1416@gmail.com,HSR Layout,560102,Bengaluru,OUT03,POS,2026-05-18,True,,ONE_TIME
+CUST1417,Gautami Bhatnagar,9525243867,customer1417@gmail.com,Electronic City,560100,Bengaluru,OUT02,AGGREGATOR,2025-02-22,False,,CRM_ONLY
+CUST1418,Ojasvi Ganguly,9243354688,customer1418@gmail.com,Electronic City,560100,Bengaluru,OUT04,AGGREGATOR,2026-04-01,True,,ONE_TIME
+CUST1419,Reva Kohli,9632589068,customer1419@gmail.com,Indiranagar,560038,Bengaluru,OUT05,WEB,2026-09-08,True,,REGULAR
+CUST1420,Kiaan Chaudhry,9914651730,customer1420@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2026-06-06,True,,OCCASIONAL
+CUST1421,Nakul Babu,9224808222,customer1421@gmail.com,Marathahalli,560037,Bengaluru,OUT05,APP,2026-08-07,True,,REGULAR
+CUST1422,Abeer Amble,9044284795,customer1422@gmail.com,Whitefield,560066,Bengaluru,OUT02,APP,2025-04-04,False,,OCCASIONAL
+CUST1423,Bhanumati Saha,9489676746,customer1423@gmail.com,Marathahalli,560037,Bengaluru,OUT03,APP,2026-03-30,False,,LAPSED
+CUST1424,Jonathan Jhaveri,9680424386,customer1424@gmail.com,Bellandur,560103,Bengaluru,OUT04,POS,2025-03-10,False,,LAPSED
+CUST1425,Shravya Sabharwal,9768865114,customer1425@gmail.com,Electronic City,560100,Bengaluru,OUT05,AGGREGATOR,2025-05-16,True,,REGULAR
+CUST1426,Baljiwan Gole,9547031007,customer1426@gmail.com,Koramangala,560034,Bengaluru,OUT04,APP,2026-04-16,True,,ONE_TIME
+CUST1427,Charvi Pall,9756655111,customer1427@gmail.com,BTM Layout,560076,Bengaluru,OUT02,APP,2025-09-19,False,,CRM_ONLY
+CUST1428,Rehaan Dalal,9079583242,customer1428@gmail.com,Koramangala,560034,Bengaluru,OUT02,APP,2026-10-21,True,,ONE_TIME
+CUST1429,Janaki Zacharia,9623666135,customer1429@gmail.com,Marathahalli,560037,Bengaluru,OUT04,POS,2025-11-20,False,,ONE_TIME
+CUST1430,Sathvik Malhotra,9503513959,customer1430@gmail.com,Electronic City,560100,Bengaluru,OUT02,WEB,2025-01-06,True,,ONE_TIME
+CUST1431,Manthan Som,9867680714,customer1431@gmail.com,Koramangala,560034,Bengaluru,OUT04,AGGREGATOR,2025-11-13,False,,OCCASIONAL
+CUST1432,Caleb Bhagat,9663657903,customer1432@gmail.com,Electronic City,560100,Bengaluru,OUT05,APP,2026-02-24,True,,ONE_TIME
+CUST1433,Shaurya Saran,9314049942,customer1433@gmail.com,Bellandur,560103,Bengaluru,OUT01,APP,2025-05-24,True,,ONE_TIME
+CUST1434,Caleb Chawla,9555890111,customer1434@gmail.com,Marathahalli,560037,Bengaluru,OUT05,APP,2026-05-02,False,,OCCASIONAL
+CUST1435,Nakul Balakrishnan,9883960155,customer1435@gmail.com,BTM Layout,560076,Bengaluru,OUT05,APP,2025-11-04,False,,LAPSED
+CUST1436,Ekavir Keer,9604096783,customer1436@gmail.com,Indiranagar,560038,Bengaluru,OUT02,AGGREGATOR,2026-04-18,False,,ONE_TIME
+CUST1437,Oni Issac,9300106468,customer1437@gmail.com,Marathahalli,560037,Bengaluru,OUT02,WEB,2026-05-06,False,,ONE_TIME
+CUST1438,Victor Choudhary,9235612968,customer1438@gmail.com,Koramangala,560034,Bengaluru,OUT01,APP,2025-07-16,True,,ONE_TIME
+CUST1439,Warjas Sachar,9726626340,customer1439@gmail.com,Indiranagar,560038,Bengaluru,OUT02,APP,2026-07-31,False,,ONE_TIME
+CUST1440,Thomas Borah,9305248906,customer1440@gmail.com,Bellandur,560103,Bengaluru,OUT01,APP,2025-10-25,False,,OCCASIONAL
+CUST1441,Chatura Sarin,9238833272,customer1441@gmail.com,Indiranagar,560038,Bengaluru,OUT05,AGGREGATOR,2025-03-11,False,,REGULAR
+CUST1442,Pranav Ram,9720247885,customer1442@gmail.com,Indiranagar,560038,Bengaluru,OUT03,AGGREGATOR,2025-08-18,False,,OCCASIONAL
+CUST1443,Rishi Parmer,9239411143,customer1443@gmail.com,Bellandur,560103,Bengaluru,OUT05,AGGREGATOR,2026-10-13,False,,LAPSED
+CUST1444,Gautami Datta,9515549891,customer1444@gmail.com,Koramangala,560034,Bengaluru,OUT03,APP,2024-12-22,False,,ONE_TIME
+CUST1445,Avni Deshpande,9195133995,customer1445@gmail.com,Marathahalli,560037,Bengaluru,OUT02,APP,2025-02-15,False,,REGULAR
+CUST1446,Tara Sahota,9399961969,customer1446@gmail.com,HSR Layout,560102,Bengaluru,OUT02,WEB,2025-03-29,False,,ONE_TIME
+CUST1447,Thomas Merchant,9835741943,customer1447@gmail.com,HSR Layout,560102,Bengaluru,OUT03,APP,2026-01-26,True,,REGULAR
+CUST1448,Victor Chadha,9582623679,customer1448@gmail.com,Indiranagar,560038,Bengaluru,OUT02,APP,2025-09-14,False,,ONE_TIME
+CUST1449,Tarak Solanki,9000266438,customer1449@gmail.com,Indiranagar,560038,Bengaluru,OUT03,APP,2026-07-08,True,,REGULAR
+CUST1450,Akshay Sangha,9875212841,customer1450@gmail.com,Bellandur,560103,Bengaluru,OUT02,POS,2026-04-29,False,,OCCASIONAL
+CUST1451,Yug Narang,9683179193,customer1451@gmail.com,Whitefield,560066,Bengaluru,OUT01,APP,2025-09-29,True,,ONE_TIME
+CUST1452,Manthan Ahluwalia,9325446862,customer1452@gmail.com,Marathahalli,560037,Bengaluru,OUT02,POS,2025-09-18,False,,ONE_TIME
+CUST1453,Banjeet Singhal,9410436064,customer1453@gmail.com,Marathahalli,560037,Bengaluru,OUT05,WEB,2026-04-27,False,,LAPSED
+CUST1454,Pavani Wali,9179678029,customer1454@gmail.com,Bellandur,560103,Bengaluru,OUT03,POS,2025-09-02,True,,OCCASIONAL
+CUST1455,Sneha Tandon,9396468004,customer1455@gmail.com,HSR Layout,560102,Bengaluru,OUT02,POS,2025-05-17,False,,OCCASIONAL
+CUST1456,Niharika Kamdar,9932056913,customer1456@gmail.com,Indiranagar,560038,Bengaluru,OUT05,APP,2025-03-02,False,,LAPSED
+CUST1457,William Chana,9141788382,customer1457@gmail.com,Koramangala,560034,Bengaluru,OUT03,AGGREGATOR,2024-12-11,False,,ONE_TIME
+CUST1458,Neel Sharaf,9075873090,customer1458@gmail.com,Bellandur,560103,Bengaluru,OUT04,WEB,2026-07-23,True,,ONE_TIME
+CUST1459,Suhani Sheth,9767696890,customer1459@gmail.com,HSR Layout,560102,Bengaluru,OUT02,WEB,2026-05-24,True,,REGULAR
+CUST1460,Qasim Prabhakar,9239085303,customer1460@gmail.com,Indiranagar,560038,Bengaluru,OUT01,WEB,2026-02-11,False,,ONE_TIME
+CUST1461,Ekavir Rajan,9276626904,customer1461@gmail.com,Bellandur,560103,Bengaluru,OUT01,POS,2026-08-17,False,,ONE_TIME
+CUST1462,Bachittar Minhas,9028038120,customer1462@gmail.com,HSR Layout,560102,Bengaluru,OUT05,APP,2025-09-24,True,,ONE_TIME
+CUST1463,Sarthak Buch,9056531972,customer1463@gmail.com,BTM Layout,560076,Bengaluru,OUT05,AGGREGATOR,2026-02-07,False,,ONE_TIME
+CUST1464,Christopher Varma,9660451363,customer1464@gmail.com,Marathahalli,560037,Bengaluru,OUT03,AGGREGATOR,2026-09-22,True,,ONE_TIME
+CUST1465,Charan Choudhry,9873429642,customer1465@gmail.com,Koramangala,560034,Bengaluru,OUT05,POS,2025-08-25,False,,ONE_TIME
+CUST1466,Banjeet Pau,9459590197,customer1466@gmail.com,Indiranagar,560038,Bengaluru,OUT05,WEB,2025-08-13,True,,LAPSED
+CUST1467,Samarth Devi,9018131323,customer1467@gmail.com,Koramangala,560034,Bengaluru,OUT03,APP,2026-10-17,False,,REGULAR
+CUST1468,Ishaan Sridhar,9261609761,customer1468@gmail.com,Koramangala,560034,Bengaluru,OUT03,APP,2026-04-30,False,,LAPSED
+CUST1469,Umang Nagi,9649324678,customer1469@gmail.com,Whitefield,560066,Bengaluru,OUT02,POS,2025-08-03,False,,REGULAR
+CUST1470,Yahvi Sampath,9727857547,customer1470@gmail.com,Marathahalli,560037,Bengaluru,OUT04,APP,2025-06-12,False,,OCCASIONAL
+CUST1471,Kashish Pai,9137302070,customer1471@gmail.com,Electronic City,560100,Bengaluru,OUT01,APP,2025-10-12,False,,ONE_TIME
+CUST1472,Upma Wali,9454234383,customer1472@gmail.com,Koramangala,560034,Bengaluru,OUT04,AGGREGATOR,2026-03-19,True,,REGULAR
+CUST1473,Siya Pillai,9400780620,customer1473@gmail.com,Indiranagar,560038,Bengaluru,OUT01,APP,2026-06-12,True,,REGULAR
+CUST1474,Raghav Shankar,9590761163,customer1474@gmail.com,HSR Layout,560102,Bengaluru,OUT04,WEB,2025-01-30,False,,ONE_TIME
+CUST1475,Praneel Mani,9638589065,customer1475@gmail.com,Koramangala,560034,Bengaluru,OUT02,AGGREGATOR,2026-10-01,False,,ONE_TIME
+CUST1476,Ikbal Gala,9999622690,customer1476@gmail.com,Electronic City,560100,Bengaluru,OUT05,WEB,2025-06-11,False,,OCCASIONAL
+CUST1477,Watika Dora,9920561536,customer1477@gmail.com,HSR Layout,560102,Bengaluru,OUT03,WEB,2026-08-04,False,,REGULAR
+CUST1478,Chaaya Saha,9348561443,customer1478@gmail.com,Marathahalli,560037,Bengaluru,OUT04,POS,2026-10-09,True,,ONE_TIME
+CUST1479,Urvi Palan,9948834428,customer1479@gmail.com,Whitefield,560066,Bengaluru,OUT04,AGGREGATOR,2025-09-20,True,,ONE_TIME
+CUST1480,Bishakha Gulati,9139330960,customer1480@gmail.com,HSR Layout,560102,Bengaluru,OUT01,AGGREGATOR,2025-01-13,False,,REGULAR
+CUST1481,Zinal Nayak,9830553132,customer1481@gmail.com,BTM Layout,560076,Bengaluru,OUT03,AGGREGATOR,2025-09-14,False,,ONE_TIME
+CUST1482,Eta Sunder,9032726399,customer1482@gmail.com,Koramangala,560034,Bengaluru,OUT03,AGGREGATOR,2026-01-19,True,,OCCASIONAL
+CUST1483,Tanvi Modi,9577965473,customer1483@gmail.com,Marathahalli,560037,Bengaluru,OUT05,APP,2026-01-01,False,,OCCASIONAL
+CUST1484,Onveer Lad,9385136264,customer1484@gmail.com,Koramangala,560034,Bengaluru,OUT03,AGGREGATOR,2025-05-07,True,,LAPSED
+CUST1485,Bhavya Batta,9799688028,customer1485@gmail.com,Indiranagar,560038,Bengaluru,OUT05,APP,2025-03-13,True,,ONE_TIME
+CUST1486,Tamanna Ganesan,9034281762,customer1486@gmail.com,Whitefield,560066,Bengaluru,OUT02,AGGREGATOR,2026-02-06,False,,ONE_TIME
+CUST1487,Bhavika Gopal,9215121389,customer1487@gmail.com,Marathahalli,560037,Bengaluru,OUT05,APP,2026-10-12,False,,REGULAR
+CUST1488,Neel Khanna,9142917860,customer1488@gmail.com,HSR Layout,560102,Bengaluru,OUT02,POS,2025-02-19,True,,ONE_TIME
+CUST1489,Jonathan Sastry,9290627522,customer1489@gmail.com,Electronic City,560100,Bengaluru,OUT04,POS,2025-05-31,True,,OCCASIONAL
+CUST1490,Samesh Banerjee,9806330861,customer1490@gmail.com,Marathahalli,560037,Bengaluru,OUT01,AGGREGATOR,2026-03-10,False,,OCCASIONAL
+CUST1491,Manbir Pradhan,9466291087,customer1491@gmail.com,HSR Layout,560102,Bengaluru,OUT02,APP,2025-10-09,True,,LAPSED
+CUST1492,Charvi Dara,9746794429,customer1492@gmail.com,Marathahalli,560037,Bengaluru,OUT05,POS,2026-09-05,False,,OCCASIONAL
+CUST1493,Xalak Dhillon,9424942327,customer1493@gmail.com,BTM Layout,560076,Bengaluru,OUT05,WEB,2026-09-24,True,,LAPSED
+CUST1494,Nachiket Agrawal,9671270477,customer1494@gmail.com,Whitefield,560066,Bengaluru,OUT04,WEB,2026-10-10,True,,LAPSED
+CUST1495,Chakrika Som,9684754439,customer1495@gmail.com,Marathahalli,560037,Bengaluru,OUT02,POS,2026-08-19,True,,LAPSED
+CUST1496,Riya Nigam,9248638849,customer1496@gmail.com,Electronic City,560100,Bengaluru,OUT04,POS,2026-03-27,False,,ONE_TIME
+CUST1497,Banjeet Dewan,9525625257,customer1497@gmail.com,Bellandur,560103,Bengaluru,OUT05,WEB,2026-03-19,True,,CRM_ONLY
+CUST1498,Darika Bakshi,9295078802,customer1498@gmail.com,HSR Layout,560102,Bengaluru,OUT02,AGGREGATOR,2025-09-07,False,,ONE_TIME
+CUST1499,Sanaya Parikh,9217923115,customer1499@gmail.com,Indiranagar,560038,Bengaluru,OUT01,WEB,2025-02-02,False,,ONE_TIME
+CUST1500,Robert Vyas,9532006469,customer1500@gmail.com,Whitefield,560066,Bengaluru,OUT02,APP,2025-05-04,False,,ONE_TIME

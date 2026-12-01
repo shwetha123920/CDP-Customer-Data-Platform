@@ -1,0 +1,13 @@
+validation_check,status,details
+Original customers,PASS,Found 1500
+Customer source records,PASS,Found 2310
+Orders,PASS,Found 6330
+Complaint tickets,PASS,Found 450
+Duplicate order IDs,PASS,Unique IDs: 6330
+Duplicate source record IDs,PASS,Unique IDs: 2310
+Order items linked to valid orders,PASS,Orphan item rows: 0
+Order source references,PASS,Invalid references: 0
+Customer 360 matches Golden Records,PASS,"Customer 360: 1542, Golden: 1542"
+Golden customer IDs are unique,PASS,Unique IDs: 1542
+No missing order totals,PASS,Missing totals: 0
+Order dates are valid,PASS,Invalid dates: 0

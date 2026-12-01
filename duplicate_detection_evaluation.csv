@@ -1,0 +1,10 @@
+Metric,Value
+Actual duplicate pairs,1095.0
+Detected candidate pairs,6133.0
+Correct candidate pairs,1095.0
+Incorrect candidate pairs,5038.0
+Missed duplicate pairs,0.0
+Candidate recall (%),100.0
+Candidate precision (%),17.85
+Automatic merge precision (%),100.0
+Automatic merge recall (%),93.61
