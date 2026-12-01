@@ -55,7 +55,7 @@ def health():
 
 @app.get("/customers")
 def get_customers():
-    return records(customer_360.head(100))
+    return records(customer_360)
 
 
 @app.get("/customers/search/{name}")
