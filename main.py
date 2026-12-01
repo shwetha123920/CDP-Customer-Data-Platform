@@ -6,6 +6,15 @@ import pandas as pd
 import numpy as np
 
 app = FastAPI(title="CDP Customer Data Platform")
+from fastapi.middleware.cors import CORSMiddleware
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 BASE = Path(__file__).resolve().parent
 OUTPUT = BASE
