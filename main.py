@@ -69,11 +69,8 @@ class NewCustomer(BaseModel):
 
 
 def records(df):
-    result = df.copy()
-    result["match_index"] = result.index
-
-    return result.astype(object).where(
-        pd.notna(result), None
+    return df.astype(object).where(
+        pd.notna(df), None
     ).to_dict("records")
 
 
