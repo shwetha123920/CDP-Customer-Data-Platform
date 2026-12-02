@@ -484,16 +484,16 @@ def get_segment(segment_name: str):
 
     return records(result)
 
-
 @app.get("/reviews/pending")
 def pending_reviews():
 
     result = review_queue[
         review_queue["review_status"] == "PENDING"
-    ]
+    ].copy()
+
+    result["match_index"] = result.index
 
     return records(result)
-
 
 # ---------------- NEW CUSTOMER INGESTION API ----------------
 
